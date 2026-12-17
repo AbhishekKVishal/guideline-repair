@@ -1,0 +1,75 @@
+{
+  "model": "tfidf",
+  "python_labels": "auto",
+  "rules": 34,
+  "python_rules": 34,
+  "javascript_rules": 0,
+  "training_functions": 26914,
+  "synthetic_python_functions": 2227,
+  "synthetic_javascript_functions": 0,
+  "train_seconds": 66.7,
+  "test": [
+    {
+      "set": "python_held_out_projects",
+      "rules_scored": 22,
+      "macro_precision": 0.1830154980259482,
+      "macro_recall": 0.3275338681740265,
+      "macro_f1": 0.20916686315651775,
+      "support_weighted_f1": 0.27264259632957966
+    },
+    {
+      "set": "python_held_out_projects_recorded_issues",
+      "rules_scored": 22,
+      "macro_precision": 0.16989682625626304,
+      "macro_recall": 0.32240048291418877,
+      "macro_f1": 0.19586203879591801,
+      "support_weighted_f1": 0.2409407240214197
+    },
+    {
+      "set": "javascript_real_held_out",
+      "rules_scored": 0
+    }
+  ],
+  "corpus": [
+    {
+      "language": "javascript",
+      "origin": "real",
+      "split": "test",
+      "functions": 400,
+      "with_issues": 263,
+      "with_recorded_issues": 263
+    },
+    {
+      "language": "python",
+      "origin": "dataset",
+      "split": "test",
+      "functions": 4386,
+      "with_issues": 755,
+      "with_recorded_issues": 684
+    },
+    {
+      "language": "python",
+      "origin": "dataset",
+      "split": "train",
+      "functions": 24687,
+      "with_issues": 4465,
+      "with_recorded_issues": 3890
+    },
+    {
+      "language": "python",
+      "origin": "dataset",
+      "split": "validation",
+      "functions": 2046,
+      "with_issues": 450,
+      "with_recorded_issues": 400
+    },
+    {
+      "language": "python",
+      "origin": "synthetic",
+      "split": "train",
+      "functions": 2227,
+      "with_issues": 1016,
+      "with_recorded_issues": 1016
+    }
+  ]
+}

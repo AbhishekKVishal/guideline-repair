@@ -1,0 +1,11 @@
+[project]
+name = "dummy-ticketing-service"
+version = "0.1.0"
+description = "A small event-ticketing service with deliberate coding-guideline violations and security problems, held out to evaluate guideline repair."
+requires-python = ">=3.11"
+authors = [{ name = "Abhishek Vishal" }]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q"

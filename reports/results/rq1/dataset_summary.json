@@ -1,0 +1,26 @@
+{
+  "findings": 5231,
+  "functions": 4730,
+  "projects": {
+    "scrapy": 1908,
+    "seaborn": 1035,
+    "poetry": 808,
+    "django-rest-framework": 565,
+    "jinja": 357,
+    "click": 245,
+    "cookiecutter": 194,
+    "requests": 119
+  },
+  "rules": 93,
+  "positive_rate": 0.303766010323074,
+  "positive_rate_by_project": {
+    "click": 0.2857,
+    "cookiecutter": 0.4588,
+    "django-rest-framework": 0.0761,
+    "jinja": 0.1709,
+    "poetry": 0.1819,
+    "requests": 0.1008,
+    "scrapy": 0.468,
+    "seaborn": 0.2647
+  }
+}

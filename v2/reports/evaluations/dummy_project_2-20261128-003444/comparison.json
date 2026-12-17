@@ -1,0 +1,425 @@
+{
+  "issues_before": 70,
+  "issues_after": 0,
+  "issues_fixed": 70,
+  "issues_introduced": 0,
+  "reduction_percent": 100.0,
+  "measures": {
+    "ncloc": {
+      "before": "617",
+      "after": "633"
+    },
+    "code_smells": {
+      "before": "55",
+      "after": "0"
+    },
+    "bugs": {
+      "before": "0",
+      "after": "0"
+    },
+    "vulnerabilities": {
+      "before": "15",
+      "after": "0"
+    },
+    "security_hotspots": {
+      "before": "0",
+      "after": "0"
+    },
+    "complexity": {
+      "before": "214",
+      "after": "224"
+    },
+    "cognitive_complexity": {
+      "before": "220",
+      "after": "164"
+    },
+    "duplicated_lines_density": {
+      "before": "0.0",
+      "after": "0.0"
+    },
+    "sqale_index": {
+      "before": "423",
+      "after": "0"
+    },
+    "sqale_rating": {
+      "before": "1.0",
+      "after": "1.0"
+    },
+    "reliability_rating": {
+      "before": "1.0",
+      "after": "1.0"
+    },
+    "security_rating": {
+      "before": "4.0",
+      "after": "1.0"
+    }
+  },
+  "by_rule": [
+    {
+      "rule": "python:S112",
+      "before": 6,
+      "after": 0,
+      "change": -6
+    },
+    {
+      "rule": "python:S1066",
+      "before": 5,
+      "after": 0,
+      "change": -5
+    },
+    {
+      "rule": "python:S116",
+      "before": 4,
+      "after": 0,
+      "change": -4
+    },
+    {
+      "rule": "python:S117",
+      "before": 4,
+      "after": 0,
+      "change": -4
+    },
+    {
+      "rule": "javascript:S3504",
+      "before": 3,
+      "after": 0,
+      "change": -3
+    },
+    {
+      "rule": "python:S3776",
+      "before": 3,
+      "after": 0,
+      "change": -3
+    },
+    {
+      "rule": "javascript:S3358",
+      "before": 2,
+      "after": 0,
+      "change": -2
+    },
+    {
+      "rule": "javascript:S3696",
+      "before": 2,
+      "after": 0,
+      "change": -2
+    },
+    {
+      "rule": "javascript:S4138",
+      "before": 2,
+      "after": 0,
+      "change": -2
+    },
+    {
+      "rule": "javascript:S6644",
+      "before": 2,
+      "after": 0,
+      "change": -2
+    },
+    {
+      "rule": "javascript:S7773",
+      "before": 2,
+      "after": 0,
+      "change": -2
+    },
+    {
+      "rule": "python:S4830",
+      "before": 2,
+      "after": 0,
+      "change": -2
+    },
+    {
+      "rule": "python:S5527",
+      "before": 2,
+      "after": 0,
+      "change": -2
+    },
+    {
+      "rule": "javascript:S107",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "javascript:S1125",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "javascript:S1481",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "javascript:S1523",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "javascript:S1854",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "javascript:S2245",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "javascript:S3776",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "javascript:S4624",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "javascript:S4790",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "javascript:S5542",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "javascript:S7719",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "javascript:S7765",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "javascript:S8786",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "python:S100",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "python:S1135",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "python:S1172",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "python:S125",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "python:S1481",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "python:S1871",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "python:S2053",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "python:S2068",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "python:S2245",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "python:S2612",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "python:S3358",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "python:S3457",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "python:S4423",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "python:S4790",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "python:S5445",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "python:S5754",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "python:S5806",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "python:S9409",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    }
+  ],
+  "by_file": [
+    {
+      "file": "clinic/patients.py",
+      "before": 12,
+      "after": 0,
+      "change": -12
+    },
+    {
+      "file": "clinic/scheduling.py",
+      "before": 10,
+      "after": 0,
+      "change": -10
+    },
+    {
+      "file": "web/forms.js",
+      "before": 10,
+      "after": 0,
+      "change": -10
+    },
+    {
+      "file": "clinic/billing.py",
+      "before": 9,
+      "after": 0,
+      "change": -9
+    },
+    {
+      "file": "web/calendar.js",
+      "before": 7,
+      "after": 0,
+      "change": -7
+    },
+    {
+      "file": "clinic/reminders.py",
+      "before": 6,
+      "after": 0,
+      "change": -6
+    },
+    {
+      "file": "clinic/accounts.py",
+      "before": 5,
+      "after": 0,
+      "change": -5
+    },
+    {
+      "file": "web/session.js",
+      "before": 5,
+      "after": 0,
+      "change": -5
+    },
+    {
+      "file": "web/api.js",
+      "before": 4,
+      "after": 0,
+      "change": -4
+    },
+    {
+      "file": "clinic/exports.py",
+      "before": 2,
+      "after": 0,
+      "change": -2
+    }
+  ],
+  "by_type": [
+    {
+      "type": "CODE_SMELL",
+      "before": 55,
+      "after": 0,
+      "change": -55
+    },
+    {
+      "type": "VULNERABILITY",
+      "before": 15,
+      "after": 0,
+      "change": -15
+    }
+  ],
+  "by_severity": [
+    {
+      "severity": "MAJOR",
+      "before": 29,
+      "after": 0,
+      "change": -29
+    },
+    {
+      "severity": "MINOR",
+      "before": 21,
+      "after": 0,
+      "change": -21
+    },
+    {
+      "severity": "CRITICAL",
+      "before": 19,
+      "after": 0,
+      "change": -19
+    },
+    {
+      "severity": "INFO",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    }
+  ]
+}

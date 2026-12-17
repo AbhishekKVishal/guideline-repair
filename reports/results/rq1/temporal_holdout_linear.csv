@@ -1,0 +1,9 @@
+project,test_records,test_positive_rate,auroc,scorable
+click,52,0.0,,False
+cookiecutter,52,0.0,,False
+django-rest-framework,134,0.0,,False
+jinja,104,0.0,,False
+poetry,226,0.14601769911504425,0.6826032344167059,True
+requests,28,0.0,,False
+scrapy,507,0.13214990138067062,0.5638568521031206,True
+seaborn,302,0.152317880794702,0.5024626358695652,True

@@ -1,0 +1,299 @@
+{
+  "issues_before": 38,
+  "issues_after": 1,
+  "issues_fixed": 38,
+  "issues_introduced": 1,
+  "reduction_percent": 97.4,
+  "measures": {
+    "ncloc": {
+      "before": "453",
+      "after": "464"
+    },
+    "code_smells": {
+      "before": "38",
+      "after": "1"
+    },
+    "bugs": {
+      "before": "0",
+      "after": "0"
+    },
+    "vulnerabilities": {
+      "before": "0",
+      "after": "0"
+    },
+    "security_hotspots": {
+      "before": "0",
+      "after": "0"
+    },
+    "complexity": {
+      "before": "143",
+      "after": "151"
+    },
+    "cognitive_complexity": {
+      "before": "168",
+      "after": "137"
+    },
+    "duplicated_lines_density": {
+      "before": "0.0",
+      "after": "0.0"
+    },
+    "sqale_index": {
+      "before": "278",
+      "after": "2"
+    },
+    "sqale_rating": {
+      "before": "1.0",
+      "after": "1.0"
+    },
+    "reliability_rating": {
+      "before": "1.0",
+      "after": "1.0"
+    },
+    "security_rating": {
+      "before": "1.0",
+      "after": "1.0"
+    }
+  },
+  "by_rule": [
+    {
+      "rule": "python:S117",
+      "before": 9,
+      "after": 0,
+      "change": -9
+    },
+    {
+      "rule": "javascript:S1481",
+      "before": 2,
+      "after": 0,
+      "change": -2
+    },
+    {
+      "rule": "javascript:S6660",
+      "before": 2,
+      "after": 0,
+      "change": -2
+    },
+    {
+      "rule": "python:S1066",
+      "before": 2,
+      "after": 0,
+      "change": -2
+    },
+    {
+      "rule": "python:S1192",
+      "before": 2,
+      "after": 0,
+      "change": -2
+    },
+    {
+      "rule": "python:S1481",
+      "before": 2,
+      "after": 0,
+      "change": -2
+    },
+    {
+      "rule": "javascript:S107",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "javascript:S1126",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "javascript:S1854",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "javascript:S2486",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "javascript:S3358",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "javascript:S3504",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "javascript:S3696",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "javascript:S3776",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "javascript:S4138",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "javascript:S4165",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "javascript:S6582",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "javascript:S7778",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "python:S112",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "python:S1135",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "python:S1172",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "python:S1871",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "python:S1940",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "python:S3776",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "python:S5754",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "python:S9154",
+      "before": 0,
+      "after": 1,
+      "change": 1
+    }
+  ],
+  "by_file": [
+    {
+      "file": "web/checkout.js",
+      "before": 9,
+      "after": 0,
+      "change": -9
+    },
+    {
+      "file": "inventory/catalog.py",
+      "before": 8,
+      "after": 0,
+      "change": -8
+    },
+    {
+      "file": "inventory/orders.py",
+      "before": 6,
+      "after": 0,
+      "change": -6
+    },
+    {
+      "file": "web/cart.js",
+      "before": 4,
+      "after": 0,
+      "change": -4
+    },
+    {
+      "file": "inventory/pricing.py",
+      "before": 3,
+      "after": 0,
+      "change": -3
+    },
+    {
+      "file": "inventory/validation.py",
+      "before": 3,
+      "after": 0,
+      "change": -3
+    },
+    {
+      "file": "web/format.js",
+      "before": 3,
+      "after": 0,
+      "change": -3
+    },
+    {
+      "file": "inventory/reports.py",
+      "before": 2,
+      "after": 1,
+      "change": -1
+    }
+  ],
+  "by_type": [
+    {
+      "type": "CODE_SMELL",
+      "before": 38,
+      "after": 1,
+      "change": -37
+    }
+  ],
+  "by_severity": [
+    {
+      "severity": "MINOR",
+      "before": 19,
+      "after": 1,
+      "change": -18
+    },
+    {
+      "severity": "MAJOR",
+      "before": 12,
+      "after": 0,
+      "change": -12
+    },
+    {
+      "severity": "CRITICAL",
+      "before": 6,
+      "after": 0,
+      "change": -6
+    },
+    {
+      "severity": "INFO",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    }
+  ]
+}

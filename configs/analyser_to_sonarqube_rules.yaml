@@ -1,0 +1,37 @@
+# Maps the tool's analyser rules to the SonarQube rule the ranking model was trained on.
+# The model learned from SonarQube history, while the tool runs ruff, bandit and radon.
+# Only same-concept pairs are listed; an unmapped rule falls back to the model's severity,
+# type and code features, which is a known weakness measured in the report.
+ruff:
+  N801: python:S101      # class naming
+  N802: python:S1542     # function naming
+  N803: python:S117      # argument naming
+  N806: python:S117      # local variable naming
+  N815: python:S116      # field naming
+  F401: python:S1128     # unused import
+  F841: python:S1481     # unused local variable
+  ARG001: python:S1172   # unused function argument
+  ARG002: python:S1172   # unused method argument
+  ARG003: python:S1172   # unused class-method argument
+  ARG004: python:S1172   # unused static-method argument
+  ARG005: python:S1172   # unused lambda argument
+  C901: python:S3776     # complexity
+  PLR0913: python:S107   # too many parameters
+  SIM102: python:S1066   # collapsible if
+  ERA001: python:S125    # commented-out code
+  TRY002: python:S112    # generic exception raised
+  A001: python:S5806     # shadows a builtin (variable)
+  A002: python:S5806     # shadows a builtin (argument)
+  SIM201: python:S1940   # not (a == b)
+  SIM202: python:S1940   # not (a != b)
+  E711: python:S5727     # comparison to None
+radon:
+  RADON-CC: python:S3776 # complexity (cyclomatic standing in for cognitive)
+
+# Issue types for rules outside the mapping, following SonarQube's categories.
+default_issue_type:
+  ruff: CODE_SMELL
+  radon: CODE_SMELL
+  bandit: VULNERABILITY
+  eslint: CODE_SMELL
+  sonarqube: CODE_SMELL

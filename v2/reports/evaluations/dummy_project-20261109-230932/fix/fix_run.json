@@ -1,0 +1,792 @@
+{
+  "project": "dummy_project-20261109-230932",
+  "started": "2026-11-09T23:10:06",
+  "report_dir": "C:\\Projects\\Course projecs\\Applications of NLP\\Project\\v2\\reports\\evaluations\\dummy_project-20261109-230932\\fix",
+  "seconds": 434.3,
+  "tests_before": true,
+  "tests_after": true,
+  "status_counts": {
+    "no_issues": 1,
+    "fixed": 8
+  },
+  "model_issues": 25,
+  "llm_issues": 42,
+  "usage": {
+    "calls": 17,
+    "prompt_tokens": 19776,
+    "output_tokens": 60599,
+    "seconds": 421.96595800010255,
+    "cached_calls": 0
+  },
+  "files": [
+    {
+      "path": "inventory/__init__.py",
+      "language": "python",
+      "status": "no_issues",
+      "model_issues": [],
+      "llm_issues": [],
+      "attempts": 0,
+      "rejections": [],
+      "usage": {
+        "calls": 1,
+        "prompt_tokens": 233,
+        "output_tokens": 230,
+        "seconds": 3.712830300035421,
+        "cached_calls": 0
+      },
+      "note": ""
+    },
+    {
+      "path": "inventory/catalog.py",
+      "language": "python",
+      "status": "fixed",
+      "model_issues": [
+        {
+          "rule_id": "python:S1172",
+          "message": "Unused function parameters should be removed",
+          "source": "model",
+          "line": 20,
+          "end_line": 27,
+          "symbol": "Catalog.add_product",
+          "confidence": 0.806
+        },
+        {
+          "rule_id": "python:S100",
+          "message": "Method names should comply with a naming convention",
+          "source": "model",
+          "line": 29,
+          "end_line": 32,
+          "symbol": "Catalog.get",
+          "confidence": 0.654
+        },
+        {
+          "rule_id": "python:S100",
+          "message": "Method names should comply with a naming convention",
+          "source": "model",
+          "line": 34,
+          "end_line": 37,
+          "symbol": "Catalog.remove",
+          "confidence": 0.503
+        },
+        {
+          "rule_id": "python:S100",
+          "message": "Method names should comply with a naming convention",
+          "source": "model",
+          "line": 39,
+          "end_line": 46,
+          "symbol": "Catalog.restock",
+          "confidence": 0.758
+        },
+        {
+          "rule_id": "python:S100",
+          "message": "Method names should comply with a naming convention",
+          "source": "model",
+          "line": 48,
+          "end_line": 57,
+          "symbol": "Catalog.search",
+          "confidence": 0.606
+        },
+        {
+          "rule_id": "python:S117",
+          "message": "Local variable and function parameter names should comply with a naming convention",
+          "source": "model",
+          "line": 48,
+          "end_line": 57,
+          "symbol": "Catalog.search",
+          "confidence": 0.625
+        },
+        {
+          "rule_id": "python:S1763",
+          "message": "All code should be reachable",
+          "source": "model",
+          "line": 48,
+          "end_line": 57,
+          "symbol": "Catalog.search",
+          "confidence": 0.569
+        },
+        {
+          "rule_id": "python:S100",
+          "message": "Method names should comply with a naming convention",
+          "source": "model",
+          "line": 59,
+          "end_line": 65,
+          "symbol": "Catalog.low_stock",
+          "confidence": 0.581
+        }
+      ],
+      "llm_issues": [
+        {
+          "rule_id": "python:S117",
+          "message": "Local variable 'newProduct' should follow snake_case naming convention.",
+          "source": "llm",
+          "line": 25,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S1192",
+          "message": "Define a constant instead of duplicating the literal 'unknown product: ' 3 times.",
+          "source": "llm",
+          "line": 31,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S117",
+          "message": "Local variable 'productItem' should follow snake_case naming convention.",
+          "source": "llm",
+          "line": 44,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S1066",
+          "message": "Merge collapsible 'if' statements.",
+          "source": "llm",
+          "line": 53,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S125",
+          "message": "Remove this commented out code.",
+          "source": "llm",
+          "line": 56,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S1481",
+          "message": "Remove the unused local variable 'count'.",
+          "source": "llm",
+          "line": 60,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S117",
+          "message": "Local variable 'lowItems' should follow snake_case naming convention.",
+          "source": "llm",
+          "line": 61,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "E713",
+          "message": "Test for membership should be 'not in'.",
+          "source": "llm",
+          "line": 70,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        }
+      ],
+      "attempts": 1,
+      "rejections": [],
+      "usage": {
+        "calls": 2,
+        "prompt_tokens": 3150,
+        "output_tokens": 7560,
+        "seconds": 49.02961140003754,
+        "cached_calls": 0
+      },
+      "note": ""
+    },
+    {
+      "path": "inventory/orders.py",
+      "language": "python",
+      "status": "fixed",
+      "model_issues": [
+        {
+          "rule_id": "python:S112",
+          "message": "\"Exception\" and \"BaseException\" should not be raised",
+          "source": "model",
+          "line": 22,
+          "end_line": 62,
+          "symbol": "OrderProcessor.place_order",
+          "confidence": 0.566
+        },
+        {
+          "rule_id": "python:S1172",
+          "message": "Unused function parameters should be removed",
+          "source": "model",
+          "line": 22,
+          "end_line": 62,
+          "symbol": "OrderProcessor.place_order",
+          "confidence": 0.585
+        },
+        {
+          "rule_id": "python:S3776",
+          "message": "Cognitive Complexity of functions should not be too high",
+          "source": "model",
+          "line": 22,
+          "end_line": 62,
+          "symbol": "OrderProcessor.place_order",
+          "confidence": 0.992
+        },
+        {
+          "rule_id": "python:S1542",
+          "message": "Function names should comply with a naming convention",
+          "source": "model",
+          "line": 64,
+          "end_line": 77,
+          "symbol": "OrderProcessor.cancel",
+          "confidence": 0.679
+        },
+        {
+          "rule_id": "python:S5754",
+          "message": "\"SystemExit\" should be re-raised",
+          "source": "model",
+          "line": 64,
+          "end_line": 77,
+          "symbol": "OrderProcessor.cancel",
+          "confidence": 1.0
+        }
+      ],
+      "llm_issues": [
+        {
+          "rule_id": "python:S1172",
+          "message": "Remove the unused function parameter 'notes'.",
+          "source": "llm",
+          "line": 20,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S5706",
+          "message": "Do not use bare 'except'; specify the exception type to catch.",
+          "source": "llm",
+          "line": 60,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S1066",
+          "message": "Merge this 'if' statement with the enclosing one.",
+          "source": "llm",
+          "line": 74,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S117",
+          "message": "Rename variable 'Result' to comply with the snake_case naming convention.",
+          "source": "llm",
+          "line": 80,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        }
+      ],
+      "attempts": 1,
+      "rejections": [],
+      "usage": {
+        "calls": 2,
+        "prompt_tokens": 3424,
+        "output_tokens": 19717,
+        "seconds": 132.89776369999163,
+        "cached_calls": 0
+      },
+      "note": ""
+    },
+    {
+      "path": "inventory/pricing.py",
+      "language": "python",
+      "status": "fixed",
+      "model_issues": [
+        {
+          "rule_id": "python:S905",
+          "message": "Non-empty statements should change control flow or have at least one side-effect",
+          "source": "model",
+          "line": 6,
+          "end_line": 13,
+          "symbol": "calculate_price",
+          "confidence": 0.802
+        },
+        {
+          "rule_id": "python:S1134",
+          "message": "Track uses of \"FIXME\" tags",
+          "source": "model",
+          "line": 16,
+          "end_line": 31,
+          "symbol": "shipping_cost",
+          "confidence": 0.962
+        },
+        {
+          "rule_id": "python:S1135",
+          "message": "Track uses of \"TODO\" tags",
+          "source": "model",
+          "line": 16,
+          "end_line": 31,
+          "symbol": "shipping_cost",
+          "confidence": 0.997
+        },
+        {
+          "rule_id": "python:S1172",
+          "message": "Unused function parameters should be removed",
+          "source": "model",
+          "line": 16,
+          "end_line": 31,
+          "symbol": "shipping_cost",
+          "confidence": 0.612
+        },
+        {
+          "rule_id": "python:S1244",
+          "message": "Floating point numbers should not be tested for equality",
+          "source": "model",
+          "line": 16,
+          "end_line": 31,
+          "symbol": "shipping_cost",
+          "confidence": 0.547
+        },
+        {
+          "rule_id": "python:S905",
+          "message": "Non-empty statements should change control flow or have at least one side-effect",
+          "source": "model",
+          "line": 43,
+          "end_line": 51,
+          "symbol": "bulk_discount",
+          "confidence": 0.68
+        }
+      ],
+      "llm_issues": [
+        {
+          "rule_id": "python:S117",
+          "message": "Rename variable 'taxRate' to match the snake_case naming convention.",
+          "source": "llm",
+          "line": 10,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S1871",
+          "message": "This branch has the same implementation as the branch on line 19.",
+          "source": "llm",
+          "line": 23,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S1871",
+          "message": "This branch has the same implementation as the branch on line 54.",
+          "source": "llm",
+          "line": 56,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        }
+      ],
+      "attempts": 1,
+      "rejections": [],
+      "usage": {
+        "calls": 2,
+        "prompt_tokens": 2955,
+        "output_tokens": 5834,
+        "seconds": 41.57311529997969,
+        "cached_calls": 0
+      },
+      "note": ""
+    },
+    {
+      "path": "inventory/reports.py",
+      "language": "python",
+      "status": "fixed",
+      "model_issues": [
+        {
+          "rule_id": "python:S5806",
+          "message": "Builtins should not be shadowed by local variables",
+          "source": "model",
+          "line": 8,
+          "end_line": 28,
+          "symbol": "sales_summary",
+          "confidence": 0.425
+        },
+        {
+          "rule_id": "python:S108",
+          "message": "Nested blocks of code should not be left empty",
+          "source": "model",
+          "line": 31,
+          "end_line": 46,
+          "symbol": "stock_report",
+          "confidence": 0.989
+        },
+        {
+          "rule_id": "python:S1481",
+          "message": "Unused local variables should be removed",
+          "source": "model",
+          "line": 31,
+          "end_line": 46,
+          "symbol": "stock_report",
+          "confidence": 0.582
+        },
+        {
+          "rule_id": "python:S5754",
+          "message": "\"SystemExit\" should be re-raised",
+          "source": "model",
+          "line": 31,
+          "end_line": 46,
+          "symbol": "stock_report",
+          "confidence": 0.166
+        },
+        {
+          "rule_id": "python:S5799",
+          "message": "Implicit string and byte concatenations should not be confusing",
+          "source": "model",
+          "line": 74,
+          "end_line": 81,
+          "symbol": "order_status_text",
+          "confidence": 0.626
+        }
+      ],
+      "llm_issues": [
+        {
+          "rule_id": "python:S1128",
+          "message": "Remove the unused import 'os'.",
+          "source": "llm",
+          "line": 4,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S1128",
+          "message": "Remove the unused import 'sys'.",
+          "source": "llm",
+          "line": 5,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S117",
+          "message": "Rename variable 'byCustomer' to match the snake_case naming convention.",
+          "source": "llm",
+          "line": 11,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S2486",
+          "message": "Generic exceptions should not be ignored.",
+          "source": "llm",
+          "line": 44,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S125",
+          "message": "Remove this commented-out code.",
+          "source": "llm",
+          "line": 62,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S1125",
+          "message": "Remove the redundant comparison to 'True'.",
+          "source": "llm",
+          "line": 67,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S1192",
+          "message": "Define a constant instead of duplicating this literal 'Order ' 4 times.",
+          "source": "llm",
+          "line": 76,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        }
+      ],
+      "attempts": 1,
+      "rejections": [],
+      "usage": {
+        "calls": 2,
+        "prompt_tokens": 3180,
+        "output_tokens": 7523,
+        "seconds": 51.98544890002813,
+        "cached_calls": 0
+      },
+      "note": ""
+    },
+    {
+      "path": "inventory/validation.py",
+      "language": "python",
+      "status": "fixed",
+      "model_issues": [
+        {
+          "rule_id": "python:S1763",
+          "message": "All code should be reachable",
+          "source": "model",
+          "line": 23,
+          "end_line": 30,
+          "symbol": "parse_quantity",
+          "confidence": 0.611
+        }
+      ],
+      "llm_issues": [
+        {
+          "rule_id": "python:S1066",
+          "message": "Merge this if statement with the enclosing one.",
+          "source": "llm",
+          "line": 18,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S117",
+          "message": "Rename variable 'Sku' to match the naming convention for local variables.",
+          "source": "llm",
+          "line": 34,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S1481",
+          "message": "Remove the unused local variable 'unused_length'.",
+          "source": "llm",
+          "line": 44,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        }
+      ],
+      "attempts": 1,
+      "rejections": [],
+      "usage": {
+        "calls": 2,
+        "prompt_tokens": 1748,
+        "output_tokens": 5041,
+        "seconds": 37.01561780000338,
+        "cached_calls": 0
+      },
+      "note": ""
+    },
+    {
+      "path": "web/cart.js",
+      "language": "javascript",
+      "status": "fixed",
+      "model_issues": [],
+      "llm_issues": [
+        {
+          "rule_id": "eslint:no-var",
+          "message": "Unexpected var, use let or const instead.",
+          "source": "llm",
+          "line": 3,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:eqeqeq",
+          "message": "Expected '===' and instead saw '=='.",
+          "source": "llm",
+          "line": 12,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:eqeqeq",
+          "message": "Expected '!==' and instead saw '!='.",
+          "source": "llm",
+          "line": 16,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:no-unused-vars",
+          "message": "'removed' is defined but never used.",
+          "source": "llm",
+          "line": 26,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:eqeqeq",
+          "message": "Expected '===' and instead saw '=='.",
+          "source": "llm",
+          "line": 44,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:no-nested-ternary",
+          "message": "Do not nest ternary expressions.",
+          "source": "llm",
+          "line": 44,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "javascript:S1126",
+          "message": "Return of boolean literal should be simplified by returning the condition directly.",
+          "source": "llm",
+          "line": 50,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "javascript:S1488",
+          "message": "Immediately return this expression instead of assigning it to the temporary variable 'result'.",
+          "source": "llm",
+          "line": 62,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        }
+      ],
+      "attempts": 1,
+      "rejections": [],
+      "usage": {
+        "calls": 2,
+        "prompt_tokens": 1935,
+        "output_tokens": 4859,
+        "seconds": 32.54208980000112,
+        "cached_calls": 0
+      },
+      "note": ""
+    },
+    {
+      "path": "web/checkout.js",
+      "language": "javascript",
+      "status": "fixed",
+      "model_issues": [],
+      "llm_issues": [
+        {
+          "rule_id": "eslint:no-throw-literal",
+          "message": "Throw an Error object instead of a string literal.",
+          "source": "llm",
+          "line": 6,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "sonarjs:S1066",
+          "message": "Merge this if statement with the nested one.",
+          "source": "llm",
+          "line": 11,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:max-params",
+          "message": "Function 'shippingOption' has 8 parameters, which exceeds the default limit.",
+          "source": "llm",
+          "line": 18,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "sonarjs:S1192",
+          "message": "Define a constant instead of duplicating this literal 'payment pending' 3 times.",
+          "source": "llm",
+          "line": 59,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:no-empty",
+          "message": "Empty catch block statement.",
+          "source": "llm",
+          "line": 61,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:no-var",
+          "message": "Unexpected var, use let or const instead.",
+          "source": "llm",
+          "line": 67,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:eqeqeq",
+          "message": "Expected '!==' and instead saw '!='.",
+          "source": "llm",
+          "line": 70,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        }
+      ],
+      "attempts": 1,
+      "rejections": [],
+      "usage": {
+        "calls": 2,
+        "prompt_tokens": 2064,
+        "output_tokens": 7347,
+        "seconds": 54.399546000000555,
+        "cached_calls": 0
+      },
+      "note": ""
+    },
+    {
+      "path": "web/format.js",
+      "language": "javascript",
+      "status": "fixed",
+      "model_issues": [],
+      "llm_issues": [
+        {
+          "rule_id": "eslint:no-unused-vars",
+          "message": "'weekday' is assigned a value but never used.",
+          "source": "llm",
+          "line": 14,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "javascript:S125",
+          "message": "Remove this commented out code.",
+          "source": "llm",
+          "line": 26,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        }
+      ],
+      "attempts": 1,
+      "rejections": [],
+      "usage": {
+        "calls": 2,
+        "prompt_tokens": 1087,
+        "output_tokens": 2488,
+        "seconds": 18.809934800025076,
+        "cached_calls": 0
+      },
+      "note": ""
+    }
+  ]
+}

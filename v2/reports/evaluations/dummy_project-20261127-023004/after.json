@@ -1,0 +1,34 @@
+{
+  "project_key": "dummy_project-after",
+  "label": "after",
+  "scanned_at": "2026-11-27T02:39:08",
+  "sonarqube_version": "26.10.0.133078",
+  "profiles": {
+    "py": "Sonar way comprehensive",
+    "js": "Sonar way comprehensive"
+  },
+  "measures": {
+    "bugs": "0",
+    "complexity": "151",
+    "reliability_rating": "1.0",
+    "code_smells": "1",
+    "duplicated_lines_density": "0.0",
+    "cognitive_complexity": "137",
+    "security_rating": "1.0",
+    "ncloc": "464",
+    "vulnerabilities": "0",
+    "security_hotspots": "0",
+    "sqale_index": "2",
+    "sqale_rating": "1.0"
+  },
+  "issues": [
+    {
+      "rule": "python:S9154",
+      "file": "inventory/reports.py",
+      "line": 42,
+      "severity": "MINOR",
+      "type": "CODE_SMELL",
+      "message": "Combine these nested \"with\" statements into a single \"with\" with multiple contexts."
+    }
+  ]
+}

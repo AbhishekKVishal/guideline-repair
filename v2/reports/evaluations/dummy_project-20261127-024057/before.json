@@ -1,0 +1,330 @@
+{
+  "project_key": "dummy_project-before",
+  "label": "before",
+  "scanned_at": "2026-11-27T02:41:37",
+  "sonarqube_version": "26.10.0.133078",
+  "profiles": {
+    "py": "Sonar way comprehensive",
+    "js": "Sonar way comprehensive"
+  },
+  "measures": {
+    "bugs": "0",
+    "complexity": "143",
+    "reliability_rating": "1.0",
+    "code_smells": "38",
+    "duplicated_lines_density": "0.0",
+    "cognitive_complexity": "168",
+    "security_rating": "1.0",
+    "ncloc": "453",
+    "vulnerabilities": "0",
+    "security_hotspots": "0",
+    "sqale_index": "278",
+    "sqale_rating": "1.0"
+  },
+  "issues": [
+    {
+      "rule": "python:S117",
+      "file": "inventory/catalog.py",
+      "line": 25,
+      "severity": "MINOR",
+      "type": "CODE_SMELL",
+      "message": "Rename this local variable \"newProduct\" to match the regular expression ^[_a-z][a-z0-9_]*$."
+    },
+    {
+      "rule": "python:S1192",
+      "file": "inventory/catalog.py",
+      "line": 31,
+      "severity": "CRITICAL",
+      "type": "CODE_SMELL",
+      "message": "Define a constant instead of duplicating this literal \"unknown product: \" 3 times."
+    },
+    {
+      "rule": "python:S117",
+      "file": "inventory/catalog.py",
+      "line": 44,
+      "severity": "MINOR",
+      "type": "CODE_SMELL",
+      "message": "Rename this local variable \"productItem\" to match the regular expression ^[_a-z][a-z0-9_]*$."
+    },
+    {
+      "rule": "python:S117",
+      "file": "inventory/catalog.py",
+      "line": 48,
+      "severity": "MINOR",
+      "type": "CODE_SMELL",
+      "message": "Rename this parameter \"maxPrice\" to match the regular expression ^[_a-z][a-z0-9_]*$."
+    },
+    {
+      "rule": "python:S117",
+      "file": "inventory/catalog.py",
+      "line": 50,
+      "severity": "MINOR",
+      "type": "CODE_SMELL",
+      "message": "Rename this local variable \"lowerText\" to match the regular expression ^[_a-z][a-z0-9_]*$."
+    },
+    {
+      "rule": "python:S1481",
+      "file": "inventory/catalog.py",
+      "line": 60,
+      "severity": "MINOR",
+      "type": "CODE_SMELL",
+      "message": "Remove the unused local variable \"count\"."
+    },
+    {
+      "rule": "python:S117",
+      "file": "inventory/catalog.py",
+      "line": 61,
+      "severity": "MINOR",
+      "type": "CODE_SMELL",
+      "message": "Rename this local variable \"lowItems\" to match the regular expression ^[_a-z][a-z0-9_]*$."
+    },
+    {
+      "rule": "python:S1940",
+      "file": "inventory/catalog.py",
+      "line": 70,
+      "severity": "MINOR",
+      "type": "CODE_SMELL",
+      "message": "Use the opposite operator (\"not in\") instead."
+    },
+    {
+      "rule": "python:S1172",
+      "file": "inventory/orders.py",
+      "line": 22,
+      "severity": "MAJOR",
+      "type": "CODE_SMELL",
+      "message": "Remove the unused function parameter \"notes\"."
+    },
+    {
+      "rule": "python:S3776",
+      "file": "inventory/orders.py",
+      "line": 22,
+      "severity": "CRITICAL",
+      "type": "CODE_SMELL",
+      "message": "Refactor this function to reduce its Cognitive Complexity from 30 to the 15 allowed."
+    },
+    {
+      "rule": "python:S112",
+      "file": "inventory/orders.py",
+      "line": 24,
+      "severity": "MAJOR",
+      "type": "CODE_SMELL",
+      "message": "Replace this generic exception class with a more specific one."
+    },
+    {
+      "rule": "python:S5754",
+      "file": "inventory/orders.py",
+      "line": 67,
+      "severity": "CRITICAL",
+      "type": "CODE_SMELL",
+      "message": "Specify an exception class to catch or reraise the exception"
+    },
+    {
+      "rule": "python:S1066",
+      "file": "inventory/orders.py",
+      "line": 82,
+      "severity": "MAJOR",
+      "type": "CODE_SMELL",
+      "message": "Merge this if statement with the enclosing one."
+    },
+    {
+      "rule": "python:S117",
+      "file": "inventory/orders.py",
+      "line": 88,
+      "severity": "MINOR",
+      "type": "CODE_SMELL",
+      "message": "Rename this local variable \"Result\" to match the regular expression ^[_a-z][a-z0-9_]*$."
+    },
+    {
+      "rule": "python:S117",
+      "file": "inventory/pricing.py",
+      "line": 10,
+      "severity": "MINOR",
+      "type": "CODE_SMELL",
+      "message": "Rename this local variable \"taxRate\" to match the regular expression ^[_a-z][a-z0-9_]*$."
+    },
+    {
+      "rule": "python:S1135",
+      "file": "inventory/pricing.py",
+      "line": 17,
+      "severity": "INFO",
+      "type": "CODE_SMELL",
+      "message": "Complete the task associated to this \"TODO\" comment."
+    },
+    {
+      "rule": "python:S1871",
+      "file": "inventory/pricing.py",
+      "line": 24,
+      "severity": "MAJOR",
+      "type": "CODE_SMELL",
+      "message": "Either merge this branch with the identical one on line \"19\" or change one of the implementations."
+    },
+    {
+      "rule": "python:S117",
+      "file": "inventory/reports.py",
+      "line": 11,
+      "severity": "MINOR",
+      "type": "CODE_SMELL",
+      "message": "Rename this local variable \"byCustomer\" to match the regular expression ^[_a-z][a-z0-9_]*$."
+    },
+    {
+      "rule": "python:S1192",
+      "file": "inventory/reports.py",
+      "line": 76,
+      "severity": "CRITICAL",
+      "type": "CODE_SMELL",
+      "message": "Define a constant instead of duplicating this literal \"Order \" 4 times."
+    },
+    {
+      "rule": "python:S1066",
+      "file": "inventory/validation.py",
+      "line": 18,
+      "severity": "MAJOR",
+      "type": "CODE_SMELL",
+      "message": "Merge this if statement with the enclosing one."
+    },
+    {
+      "rule": "python:S117",
+      "file": "inventory/validation.py",
+      "line": 34,
+      "severity": "MINOR",
+      "type": "CODE_SMELL",
+      "message": "Rename this local variable \"Sku\" to match the regular expression ^[_a-z][a-z0-9_]*$."
+    },
+    {
+      "rule": "python:S1481",
+      "file": "inventory/validation.py",
+      "line": 44,
+      "severity": "MINOR",
+      "type": "CODE_SMELL",
+      "message": "Remove the unused local variable \"unused_length\"."
+    },
+    {
+      "rule": "javascript:S4138",
+      "file": "web/cart.js",
+      "line": 11,
+      "severity": "MINOR",
+      "type": "CODE_SMELL",
+      "message": "Expected a `for-of` loop instead of a `for` loop with this simple iteration."
+    },
+    {
+      "rule": "javascript:S1481",
+      "file": "web/cart.js",
+      "line": 26,
+      "severity": "MINOR",
+      "type": "CODE_SMELL",
+      "message": "Remove the declaration of the unused 'removed' variable."
+    },
+    {
+      "rule": "javascript:S3358",
+      "file": "web/cart.js",
+      "line": 44,
+      "severity": "MAJOR",
+      "type": "CODE_SMELL",
+      "message": "Extract this nested ternary operation into an independent statement."
+    },
+    {
+      "rule": "javascript:S1126",
+      "file": "web/cart.js",
+      "line": 50,
+      "severity": "MINOR",
+      "type": "CODE_SMELL",
+      "message": "Replace this if-then-else flow by a single return statement."
+    },
+    {
+      "rule": "javascript:S3696",
+      "file": "web/checkout.js",
+      "line": 6,
+      "severity": "MAJOR",
+      "type": "CODE_SMELL",
+      "message": "Expected an error object to be thrown."
+    },
+    {
+      "rule": "javascript:S107",
+      "file": "web/checkout.js",
+      "line": 19,
+      "severity": "MAJOR",
+      "type": "CODE_SMELL",
+      "message": "Function 'shippingOption' has too many parameters (8). Maximum allowed is 7."
+    },
+    {
+      "rule": "javascript:S3776",
+      "file": "web/checkout.js",
+      "line": 19,
+      "severity": "CRITICAL",
+      "type": "CODE_SMELL",
+      "message": "Refactor this function to reduce its Cognitive Complexity from 21 to the 15 allowed."
+    },
+    {
+      "rule": "javascript:S6660",
+      "file": "web/checkout.js",
+      "line": 25,
+      "severity": "MAJOR",
+      "type": "CODE_SMELL",
+      "message": "'If' statement should not be the only statement in 'else' block"
+    },
+    {
+      "rule": "javascript:S6660",
+      "file": "web/checkout.js",
+      "line": 32,
+      "severity": "MAJOR",
+      "type": "CODE_SMELL",
+      "message": "'If' statement should not be the only statement in 'else' block"
+    },
+    {
+      "rule": "javascript:S4165",
+      "file": "web/checkout.js",
+      "line": 33,
+      "severity": "MAJOR",
+      "type": "CODE_SMELL",
+      "message": "Review this redundant assignment: \"cost\" already holds the assigned value along all execution paths."
+    },
+    {
+      "rule": "javascript:S2486",
+      "file": "web/checkout.js",
+      "line": 63,
+      "severity": "MINOR",
+      "type": "CODE_SMELL",
+      "message": "Handle this exception, don't catch it at all, or explain in a comment why it is ignored."
+    },
+    {
+      "rule": "javascript:S3504",
+      "file": "web/checkout.js",
+      "line": 69,
+      "severity": "CRITICAL",
+      "type": "CODE_SMELL",
+      "message": "Unexpected var, use let or const instead."
+    },
+    {
+      "rule": "javascript:S7778",
+      "file": "web/checkout.js",
+      "line": 71,
+      "severity": "MINOR",
+      "type": "CODE_SMELL",
+      "message": "Do not call `Array#push()` multiple times."
+    },
+    {
+      "rule": "javascript:S1481",
+      "file": "web/format.js",
+      "line": 14,
+      "severity": "MINOR",
+      "type": "CODE_SMELL",
+      "message": "Remove the declaration of the unused 'weekday' variable."
+    },
+    {
+      "rule": "javascript:S1854",
+      "file": "web/format.js",
+      "line": 14,
+      "severity": "MAJOR",
+      "type": "CODE_SMELL",
+      "message": "Remove this useless assignment to variable \"weekday\"."
+    },
+    {
+      "rule": "javascript:S6582",
+      "file": "web/format.js",
+      "line": 19,
+      "severity": "MINOR",
+      "type": "CODE_SMELL",
+      "message": "Prefer using an optional chain expression instead, as it's more concise and easier to read."
+    }
+  ]
+}

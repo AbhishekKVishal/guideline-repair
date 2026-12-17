@@ -1,0 +1,170 @@
+{
+  "project_key": "dummy_project_2-after",
+  "label": "after",
+  "scanned_at": "2026-11-27T06:29:43",
+  "sonarqube_version": "26.10.0.133078",
+  "profiles": {
+    "py": "Sonar way comprehensive",
+    "js": "Sonar way comprehensive"
+  },
+  "measures": {
+    "bugs": "0",
+    "complexity": "219",
+    "reliability_rating": "1.0",
+    "code_smells": "14",
+    "duplicated_lines_density": "0.0",
+    "cognitive_complexity": "169",
+    "security_rating": "4.0",
+    "ncloc": "609",
+    "vulnerabilities": "4",
+    "security_hotspots": "0",
+    "sqale_index": "45",
+    "sqale_rating": "1.0"
+  },
+  "issues": [
+    {
+      "rule": "python:S2068",
+      "file": "clinic/accounts.py",
+      "line": 7,
+      "severity": "MAJOR",
+      "type": "VULNERABILITY",
+      "message": "\"password\" detected here, review this potentially hard-coded credential."
+    },
+    {
+      "rule": "python:S2053",
+      "file": "clinic/accounts.py",
+      "line": 21,
+      "severity": "CRITICAL",
+      "type": "VULNERABILITY",
+      "message": "Make this salt unpredictable."
+    },
+    {
+      "rule": "python:S4790",
+      "file": "clinic/accounts.py",
+      "line": 31,
+      "severity": "CRITICAL",
+      "type": "VULNERABILITY",
+      "message": "Make sure that hashing data is safe here."
+    },
+    {
+      "rule": "python:S2245",
+      "file": "clinic/accounts.py",
+      "line": 36,
+      "severity": "MAJOR",
+      "type": "VULNERABILITY",
+      "message": "Make sure that using this pseudorandom number generator is safe here."
+    },
+    {
+      "rule": "python:S3358",
+      "file": "clinic/billing.py",
+      "line": 8,
+      "severity": "MAJOR",
+      "type": "CODE_SMELL",
+      "message": "Extract this nested conditional expression into an independent statement."
+    },
+    {
+      "rule": "python:S5806",
+      "file": "clinic/billing.py",
+      "line": 12,
+      "severity": "MAJOR",
+      "type": "CODE_SMELL",
+      "message": "Rename this variable; it shadows a builtin."
+    },
+    {
+      "rule": "python:S9409",
+      "file": "clinic/billing.py",
+      "line": 69,
+      "severity": "MINOR",
+      "type": "CODE_SMELL",
+      "message": "Use \"list.extend()\" instead of consecutive \"append()\" calls."
+    },
+    {
+      "rule": "python:S116",
+      "file": "clinic/patients.py",
+      "line": 12,
+      "severity": "MINOR",
+      "type": "CODE_SMELL",
+      "message": "Rename this field \"patientId\" to match the regular expression ^[_a-z][_a-z0-9]*$."
+    },
+    {
+      "rule": "python:S116",
+      "file": "clinic/patients.py",
+      "line": 13,
+      "severity": "MINOR",
+      "type": "CODE_SMELL",
+      "message": "Rename this field \"firstName\" to match the regular expression ^[_a-z][_a-z0-9]*$."
+    },
+    {
+      "rule": "python:S116",
+      "file": "clinic/patients.py",
+      "line": 14,
+      "severity": "MINOR",
+      "type": "CODE_SMELL",
+      "message": "Rename this field \"lastName\" to match the regular expression ^[_a-z][_a-z0-9]*$."
+    },
+    {
+      "rule": "python:S116",
+      "file": "clinic/patients.py",
+      "line": 15,
+      "severity": "MINOR",
+      "type": "CODE_SMELL",
+      "message": "Rename this field \"birthDate\" to match the regular expression ^[_a-z][_a-z0-9]*$."
+    },
+    {
+      "rule": "python:S100",
+      "file": "clinic/patients.py",
+      "line": 20,
+      "severity": "MINOR",
+      "type": "CODE_SMELL",
+      "message": "Rename method \"fullName\" to match the regular expression ^[a-z_][a-z0-9_]*$."
+    },
+    {
+      "rule": "javascript:S7773",
+      "file": "web/api.js",
+      "line": 34,
+      "severity": "MINOR",
+      "type": "CODE_SMELL",
+      "message": "Prefer `Number.parseInt` over `parseInt`."
+    },
+    {
+      "rule": "javascript:S7773",
+      "file": "web/api.js",
+      "line": 35,
+      "severity": "MINOR",
+      "type": "CODE_SMELL",
+      "message": "Prefer `Number.isNaN` over `isNaN`."
+    },
+    {
+      "rule": "javascript:S7765",
+      "file": "web/api.js",
+      "line": 42,
+      "severity": "MINOR",
+      "type": "CODE_SMELL",
+      "message": "Use `.includes()`, rather than `.indexOf()`, when checking for existence."
+    },
+    {
+      "rule": "javascript:S7719",
+      "file": "web/calendar.js",
+      "line": 18,
+      "severity": "MINOR",
+      "type": "CODE_SMELL",
+      "message": "Unnecessary `.getTime()` call."
+    },
+    {
+      "rule": "javascript:S7771",
+      "file": "web/session.js",
+      "line": 36,
+      "severity": "MINOR",
+      "type": "CODE_SMELL",
+      "message": "Prefer negative index over length minus index for `subarray`."
+    },
+    {
+      "rule": "javascript:S7771",
+      "file": "web/session.js",
+      "line": 37,
+      "severity": "MINOR",
+      "type": "CODE_SMELL",
+      "message": "Prefer negative index over length minus index for `subarray`."
+    }
+  ]
+}

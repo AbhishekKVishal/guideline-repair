@@ -1,0 +1,307 @@
+{
+  "model": "gemini-3.8-flash",
+  "pairs_total": 964,
+  "pairs_per_rule": {
+    "python:S100": 47,
+    "python:S107": 40,
+    "python:S108": 40,
+    "python:S112": 40,
+    "python:S1134": 40,
+    "python:S1135": 40,
+    "python:S1143": 40,
+    "python:S117": 40,
+    "python:S1172": 40,
+    "python:S1186": 1,
+    "python:S1192": 42,
+    "python:S1226": 40,
+    "python:S1244": 45,
+    "python:S1481": 40,
+    "python:S1542": 47,
+    "python:S1763": 40,
+    "python:S1940": 45,
+    "python:S3626": 47,
+    "python:S3776": 47,
+    "python:S5603": 40,
+    "python:S5754": 40,
+    "python:S5799": 45,
+    "python:S5806": 40,
+    "python:S905": 38
+  },
+  "this_run": [
+    {
+      "rule": "python:S100",
+      "batches": 7,
+      "generated": 56,
+      "kept": 47,
+      "verdicts": {
+        "confirmed": 47,
+        "not_violating": 9
+      },
+      "prompt_tokens": 2841,
+      "output_tokens": 32857
+    },
+    {
+      "rule": "python:S107",
+      "batches": 5,
+      "generated": 40,
+      "kept": 40,
+      "verdicts": {
+        "confirmed": 40
+      },
+      "prompt_tokens": 2309,
+      "output_tokens": 35706
+    },
+    {
+      "rule": "python:S108",
+      "batches": 5,
+      "generated": 40,
+      "kept": 40,
+      "verdicts": {
+        "confirmed": 40
+      },
+      "prompt_tokens": 1959,
+      "output_tokens": 25260
+    },
+    {
+      "rule": "python:S112",
+      "batches": 5,
+      "generated": 40,
+      "kept": 40,
+      "verdicts": {
+        "confirmed": 40
+      },
+      "prompt_tokens": 2104,
+      "output_tokens": 21957
+    },
+    {
+      "rule": "python:S1134",
+      "batches": 5,
+      "generated": 40,
+      "kept": 40,
+      "verdicts": {
+        "confirmed": 40
+      },
+      "prompt_tokens": 1819,
+      "output_tokens": 18557
+    },
+    {
+      "rule": "python:S1135",
+      "batches": 5,
+      "generated": 40,
+      "kept": 40,
+      "verdicts": {
+        "confirmed": 40
+      },
+      "prompt_tokens": 2009,
+      "output_tokens": 26040
+    },
+    {
+      "rule": "python:S1143",
+      "batches": 5,
+      "generated": 40,
+      "kept": 40,
+      "verdicts": {
+        "confirmed": 40
+      },
+      "prompt_tokens": 2189,
+      "output_tokens": 31511
+    },
+    {
+      "rule": "python:S117",
+      "batches": 5,
+      "generated": 40,
+      "kept": 40,
+      "verdicts": {
+        "confirmed": 40
+      },
+      "prompt_tokens": 2114,
+      "output_tokens": 21437
+    },
+    {
+      "rule": "python:S1172",
+      "batches": 5,
+      "generated": 40,
+      "kept": 40,
+      "verdicts": {
+        "confirmed": 40
+      },
+      "prompt_tokens": 2244,
+      "output_tokens": 22250
+    },
+    {
+      "rule": "python:S1186",
+      "batches": 10,
+      "generated": 80,
+      "kept": 1,
+      "verdicts": {
+        "not_violating": 79,
+        "confirmed": 1
+      },
+      "prompt_tokens": 4179,
+      "output_tokens": 30422
+    },
+    {
+      "rule": "python:S1192",
+      "batches": 8,
+      "generated": 48,
+      "kept": 42,
+      "verdicts": {
+        "confirmed": 42,
+        "not_violating": 2,
+        "not_compliant": 4
+      },
+      "prompt_tokens": 2864,
+      "output_tokens": 52709
+    },
+    {
+      "rule": "python:S1226",
+      "batches": 5,
+      "generated": 40,
+      "kept": 40,
+      "verdicts": {
+        "confirmed": 40
+      },
+      "prompt_tokens": 1809,
+      "output_tokens": 46057
+    },
+    {
+      "rule": "python:S1244",
+      "batches": 6,
+      "generated": 48,
+      "kept": 45,
+      "verdicts": {
+        "confirmed": 45,
+        "not_violating": 3
+      },
+      "prompt_tokens": 2699,
+      "output_tokens": 23640
+    },
+    {
+      "rule": "python:S1481",
+      "batches": 5,
+      "generated": 40,
+      "kept": 40,
+      "verdicts": {
+        "confirmed": 40
+      },
+      "prompt_tokens": 2174,
+      "output_tokens": 27923
+    },
+    {
+      "rule": "python:S1542",
+      "batches": 6,
+      "generated": 48,
+      "kept": 47,
+      "verdicts": {
+        "confirmed": 47,
+        "not_violating": 1
+      },
+      "prompt_tokens": 2687,
+      "output_tokens": 20900
+    },
+    {
+      "rule": "python:S1763",
+      "batches": 5,
+      "generated": 40,
+      "kept": 40,
+      "verdicts": {
+        "confirmed": 40
+      },
+      "prompt_tokens": 1899,
+      "output_tokens": 24644
+    },
+    {
+      "rule": "python:S1940",
+      "batches": 6,
+      "generated": 48,
+      "kept": 45,
+      "verdicts": {
+        "confirmed": 45,
+        "not_violating": 3
+      },
+      "prompt_tokens": 2183,
+      "output_tokens": 24486
+    },
+    {
+      "rule": "python:S3626",
+      "batches": 6,
+      "generated": 48,
+      "kept": 47,
+      "verdicts": {
+        "confirmed": 47,
+        "not_violating": 1
+      },
+      "prompt_tokens": 2807,
+      "output_tokens": 22493
+    },
+    {
+      "rule": "python:S3776",
+      "batches": 6,
+      "generated": 48,
+      "kept": 47,
+      "verdicts": {
+        "confirmed": 47,
+        "not_violating": 1
+      },
+      "prompt_tokens": 2543,
+      "output_tokens": 42194
+    },
+    {
+      "rule": "python:S5603",
+      "batches": 6,
+      "generated": 40,
+      "kept": 40,
+      "verdicts": {
+        "confirmed": 40
+      },
+      "prompt_tokens": 2621,
+      "output_tokens": 29613
+    },
+    {
+      "rule": "python:S5754",
+      "batches": 5,
+      "generated": 40,
+      "kept": 40,
+      "verdicts": {
+        "confirmed": 40
+      },
+      "prompt_tokens": 2184,
+      "output_tokens": 18732
+    },
+    {
+      "rule": "python:S5799",
+      "batches": 6,
+      "generated": 48,
+      "kept": 45,
+      "verdicts": {
+        "confirmed": 45,
+        "duplicate": 3
+      },
+      "prompt_tokens": 2675,
+      "output_tokens": 30757
+    },
+    {
+      "rule": "python:S5806",
+      "batches": 5,
+      "generated": 40,
+      "kept": 40,
+      "verdicts": {
+        "confirmed": 40
+      },
+      "prompt_tokens": 2169,
+      "output_tokens": 22065
+    },
+    {
+      "rule": "python:S905",
+      "batches": 10,
+      "generated": 64,
+      "kept": 38,
+      "verdicts": {
+        "confirmed": 38,
+        "not_violating": 26
+      },
+      "prompt_tokens": 4459,
+      "output_tokens": 49094
+    }
+  ]
+}

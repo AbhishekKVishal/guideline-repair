@@ -1,0 +1,215 @@
+﻿.\.venv\Scripts\python.exe : Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to 
+enable higher rate limits and faster downloads.
+At line:1 char:302
++ ... tch {} } }; .\.venv\Scripts\python.exe -W ignore scripts\run_rq1_rank ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Warning: You ar...ster downloads.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+Loading weights:   0%|          | 0/101 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 101/101 [00:00<00:00, 24167.08it/s]
+[transformers] [1mRobertaForSequenceClassification LOAD REPORT[0m from: huggingface/CodeBERTa-small-v1
+Key                         | Status     | 
+----------------------------+------------+-
+lm_head.bias                | UNEXPECTED | 
+lm_head.dense.bias          | UNEXPECTED | 
+roberta.pooler.dense.bias   | UNEXPECTED | 
+lm_head.decoder.bias        | UNEXPECTED | 
+lm_head.layer_norm.weight   | UNEXPECTED | 
+roberta.pooler.dense.weight | UNEXPECTED | 
+lm_head.dense.weight        | UNEXPECTED | 
+lm_head.layer_norm.bias     | UNEXPECTED | 
+lm_head.decoder.weight      | UNEXPECTED | 
+classifier.dense.weight     | MISSING    | 
+classifier.dense.bias       | MISSING    | 
+classifier.out_proj.bias    | MISSING    | 
+classifier.out_proj.weight  | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your 
+downstream task.
+code model: finished fold click in 681s
+
+Loading weights:   0%|          | 0/101 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 101/101 [00:00<00:00, 15644.03it/s]
+[transformers] [1mRobertaForSequenceClassification LOAD REPORT[0m from: huggingface/CodeBERTa-small-v1
+Key                         | Status     | 
+----------------------------+------------+-
+lm_head.bias                | UNEXPECTED | 
+lm_head.dense.bias          | UNEXPECTED | 
+roberta.pooler.dense.bias   | UNEXPECTED | 
+lm_head.decoder.bias        | UNEXPECTED | 
+lm_head.layer_norm.weight   | UNEXPECTED | 
+roberta.pooler.dense.weight | UNEXPECTED | 
+lm_head.dense.weight        | UNEXPECTED | 
+lm_head.layer_norm.bias     | UNEXPECTED | 
+lm_head.decoder.weight      | UNEXPECTED | 
+classifier.dense.weight     | MISSING    | 
+classifier.dense.bias       | MISSING    | 
+classifier.out_proj.bias    | MISSING    | 
+classifier.out_proj.weight  | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your 
+downstream task.
+code model: finished fold cookiecutter in 619s
+
+Loading weights:   0%|          | 0/101 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 101/101 [00:00<00:00, 20158.21it/s]
+[transformers] [1mRobertaForSequenceClassification LOAD REPORT[0m from: huggingface/CodeBERTa-small-v1
+Key                         | Status     | 
+----------------------------+------------+-
+lm_head.bias                | UNEXPECTED | 
+lm_head.dense.bias          | UNEXPECTED | 
+roberta.pooler.dense.bias   | UNEXPECTED | 
+lm_head.decoder.bias        | UNEXPECTED | 
+lm_head.layer_norm.weight   | UNEXPECTED | 
+roberta.pooler.dense.weight | UNEXPECTED | 
+lm_head.dense.weight        | UNEXPECTED | 
+lm_head.layer_norm.bias     | UNEXPECTED | 
+lm_head.decoder.weight      | UNEXPECTED | 
+classifier.dense.weight     | MISSING    | 
+classifier.dense.bias       | MISSING    | 
+classifier.out_proj.bias    | MISSING    | 
+classifier.out_proj.weight  | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your 
+downstream task.
+code model: finished fold django-rest-framework in 598s
+
+Loading weights:   0%|          | 0/101 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 101/101 [00:00<00:00, 20901.16it/s]
+[transformers] [1mRobertaForSequenceClassification LOAD REPORT[0m from: huggingface/CodeBERTa-small-v1
+Key                         | Status     | 
+----------------------------+------------+-
+lm_head.bias                | UNEXPECTED | 
+lm_head.dense.bias          | UNEXPECTED | 
+roberta.pooler.dense.bias   | UNEXPECTED | 
+lm_head.decoder.bias        | UNEXPECTED | 
+lm_head.layer_norm.weight   | UNEXPECTED | 
+roberta.pooler.dense.weight | UNEXPECTED | 
+lm_head.dense.weight        | UNEXPECTED | 
+lm_head.layer_norm.bias     | UNEXPECTED | 
+lm_head.decoder.weight      | UNEXPECTED | 
+classifier.dense.weight     | MISSING    | 
+classifier.dense.bias       | MISSING    | 
+classifier.out_proj.bias    | MISSING    | 
+classifier.out_proj.weight  | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your 
+downstream task.
+code model: finished fold jinja in 612s
+
+Loading weights:   0%|          | 0/101 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 101/101 [00:00<00:00, 21252.43it/s]
+[transformers] [1mRobertaForSequenceClassification LOAD REPORT[0m from: huggingface/CodeBERTa-small-v1
+Key                         | Status     | 
+----------------------------+------------+-
+lm_head.bias                | UNEXPECTED | 
+lm_head.dense.bias          | UNEXPECTED | 
+roberta.pooler.dense.bias   | UNEXPECTED | 
+lm_head.decoder.bias        | UNEXPECTED | 
+lm_head.layer_norm.weight   | UNEXPECTED | 
+roberta.pooler.dense.weight | UNEXPECTED | 
+lm_head.dense.weight        | UNEXPECTED | 
+lm_head.layer_norm.bias     | UNEXPECTED | 
+lm_head.decoder.weight      | UNEXPECTED | 
+classifier.dense.weight     | MISSING    | 
+classifier.dense.bias       | MISSING    | 
+classifier.out_proj.bias    | MISSING    | 
+classifier.out_proj.weight  | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your 
+downstream task.
+code model: finished fold poetry in 552s
+
+Loading weights:   0%|          | 0/101 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 101/101 [00:00<00:00, 21746.65it/s]
+[transformers] [1mRobertaForSequenceClassification LOAD REPORT[0m from: huggingface/CodeBERTa-small-v1
+Key                         | Status     | 
+----------------------------+------------+-
+lm_head.bias                | UNEXPECTED | 
+lm_head.dense.bias          | UNEXPECTED | 
+roberta.pooler.dense.bias   | UNEXPECTED | 
+lm_head.decoder.bias        | UNEXPECTED | 
+lm_head.layer_norm.weight   | UNEXPECTED | 
+roberta.pooler.dense.weight | UNEXPECTED | 
+lm_head.dense.weight        | UNEXPECTED | 
+lm_head.layer_norm.bias     | UNEXPECTED | 
+lm_head.decoder.weight      | UNEXPECTED | 
+classifier.dense.weight     | MISSING    | 
+classifier.dense.bias       | MISSING    | 
+classifier.out_proj.bias    | MISSING    | 
+classifier.out_proj.weight  | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your 
+downstream task.
+code model: finished fold requests in 646s
+
+Loading weights:   0%|          | 0/101 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 101/101 [00:00<00:00, 22989.35it/s]
+[transformers] [1mRobertaForSequenceClassification LOAD REPORT[0m from: huggingface/CodeBERTa-small-v1
+Key                         | Status     | 
+----------------------------+------------+-
+lm_head.bias                | UNEXPECTED | 
+lm_head.dense.bias          | UNEXPECTED | 
+roberta.pooler.dense.bias   | UNEXPECTED | 
+lm_head.decoder.bias        | UNEXPECTED | 
+lm_head.layer_norm.weight   | UNEXPECTED | 
+roberta.pooler.dense.weight | UNEXPECTED | 
+lm_head.dense.weight        | UNEXPECTED | 
+lm_head.layer_norm.bias     | UNEXPECTED | 
+lm_head.decoder.weight      | UNEXPECTED | 
+classifier.dense.weight     | MISSING    | 
+classifier.dense.bias       | MISSING    | 
+classifier.out_proj.bias    | MISSING    | 
+classifier.out_proj.weight  | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your 
+downstream task.
+code model: finished fold scrapy in 419s
+
+Loading weights:   0%|          | 0/101 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 101/101 [00:00<00:00, 27472.42it/s]
+[transformers] [1mRobertaForSequenceClassification LOAD REPORT[0m from: huggingface/CodeBERTa-small-v1
+Key                         | Status     | 
+----------------------------+------------+-
+lm_head.bias                | UNEXPECTED | 
+lm_head.dense.bias          | UNEXPECTED | 
+roberta.pooler.dense.bias   | UNEXPECTED | 
+lm_head.decoder.bias        | UNEXPECTED | 
+lm_head.layer_norm.weight   | UNEXPECTED | 
+roberta.pooler.dense.weight | UNEXPECTED | 
+lm_head.dense.weight        | UNEXPECTED | 
+lm_head.layer_norm.bias     | UNEXPECTED | 
+lm_head.decoder.weight      | UNEXPECTED | 
+classifier.dense.weight     | MISSING    | 
+classifier.dense.bias       | MISSING    | 
+classifier.out_proj.bias    | MISSING    | 
+classifier.out_proj.weight  | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your 
+downstream task.
+code model: finished fold seaborn in 489s
+                 rung  records  mean_project_auroc  auroc_ci95_low  auroc_ci95_high  mean_project_precision_at_20pct  mean_project_f1  rule_macro_f1  train_seconds_total  predict_ms_per_record
+    severity_baseline     5231               0.511           0.485            0.538                            0.244            0.177          0.167                 0.01                  0.001
+  rule_prior_baseline     5231               0.550           0.525            0.576                            0.288            0.204          0.204                 0.02                  0.001
+   regularised_linear     5231               0.561           0.530            0.589                            0.289            0.218          0.191                 6.97                  0.107
+    gradient_boosting     5231               0.518           0.491            0.546                            0.247            0.148          0.186                26.47                  0.106
+fine_tuned_code_model     5231               0.564           0.533            0.594                            0.285            0.286          0.269              4615.19                 22.685
+Results written to C:\Projects\Course projecs\Applications of NLP\Project\reports\results\rq1

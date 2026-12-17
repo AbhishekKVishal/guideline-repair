@@ -1,0 +1,53 @@
+# Settings shared by the experiments. Everything an experiment depends on lives here
+# so a reported number can be traced back to one configuration.
+
+random_seed: 20261107
+
+# The eight subject projects for label mining and repair evaluation. Static selection:
+# in the dataset with at least 8 releases, small enough to scan repeatedly, and mostly
+# pure Python. Test-suite runnability still has to be confirmed by
+# scripts/prepare_subject_projects.py before RQ3.
+subject_projects:
+  - click
+  - jinja
+  - requests
+  - cookiecutter
+  - seaborn
+  - django-rest-framework
+  - scrapy
+  - poetry
+
+rq1:
+  # Leave-one-project-out: every project is tested on a model that never saw it.
+  linear_regularisation_c: 1.0
+  tfidf_max_features: 20000
+  # Stratified subsample per test fold; Gemini quotas rule out prompting every record.
+  llm_records_per_project: 40
+  # Pretrained model for the fine-tuned rung, chosen to be trainable on a CPU.
+  code_model: huggingface/CodeBERTa-small-v1
+  # The median function is 163 tokens, so this truncates a little over half of them.
+  code_model_max_tokens: 128
+  code_model_epochs: 2
+  code_model_batch_size: 16
+  # Lower layers stay frozen; a full fine-tune was projected at over four hours on this CPU.
+  code_model_trainable_layers: 2
+  code_model_learning_rate: 3.0e-5
+
+rq2:
+  rules_config: javascript_rules.yaml
+  pairs_per_rule: 60
+  evaluation_functions: 400
+  # Hold-out repositories are never used for training.
+  increment_sizes: [0, 25, 50, 100, 200, 400]
+
+rq3:
+  runs_per_configuration: 3
+  # LLM budget cap: repair targets per project, sampled identically for every configuration.
+  files_per_project: 12
+  # The router sends this share of a project's findings to the LLM.
+  routed_fraction: 0.5
+
+rq4:
+  # Share of each project's findings sent to the LLM, highest-scored first. Fractions rather
+  # than absolute score thresholds, because scores are not comparable between projects.
+  routed_fractions: [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9]

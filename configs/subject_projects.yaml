@@ -1,0 +1,82 @@
+# Candidate subject projects for label mining (RQ1) and repair evaluation (RQ3).
+# A project is only used if its test suite actually runs here; see
+# reports/results/subject_project_test_baselines.json for what each one achieved.
+#
+#   install: pip arguments for the project's isolated virtual environment
+#   test_arguments: arguments passed to pytest from the project root
+#   source_roots: the production code that repair is allowed to touch
+
+python_version: "3.13"
+
+candidates:
+  click:
+    url: https://github.com/pallets/click.git
+    install: ["-e", ".", "pytest"]
+    test_arguments: ["tests"]
+    source_roots: ["src/click"]
+
+  jinja:
+    url: https://github.com/pallets/jinja.git
+    install: ["-e", ".", "pytest", "trio"]
+    test_arguments: ["tests"]
+    source_roots: ["src/jinja2"]
+
+  requests:
+    url: https://github.com/psf/requests.git
+    install: ["-e", ".[socks]", "pytest", "pytest-mock", "pytest-httpbin==2.0.0", "httpbin==0.10.2", "trustme", "werkzeug<3"]
+    test_arguments: ["tests"]
+    source_roots: ["src/requests", "requests"]
+
+  cookiecutter:
+    url: https://github.com/cookiecutter/cookiecutter.git
+    install: ["-e", ".", "pytest", "pytest-mock", "freezegun"]
+    test_arguments: ["tests"]
+    source_roots: ["cookiecutter"]
+
+  seaborn:
+    url: https://github.com/mwaskom/seaborn.git
+    install: ["-e", ".", "pytest", "pandas<3", "numpy<2.4", "matplotlib<3.11"]
+    test_arguments: ["tests", "-x", "--maxfail=400"]
+    source_roots: ["seaborn"]
+
+  django-rest-framework:
+    url: https://github.com/encode/django-rest-framework.git
+    install: ["-e", ".", "pytest", "pytest-django", "django<5.2", "pytz", "setuptools<81"]
+    test_arguments: ["tests"]
+    source_roots: ["rest_framework"]
+
+  scrapy:
+    url: https://github.com/scrapy/scrapy.git
+    install: ["-e", ".", "pytest", "testfixtures", "pexpect", "sybil", "pyftpdlib", "attrs", "setuptools<81"]
+    test_arguments: ["tests", "--maxfail=400"]
+    source_roots: ["scrapy"]
+
+  poetry:
+    url: https://github.com/python-poetry/poetry.git
+    install: ["-e", ".", "pytest", "pytest-mock", "pytest-xdist", "deepdiff", "httpretty", "cachy"]
+    test_arguments: ["tests", "--maxfail=400"]
+    source_roots: ["src/poetry"]
+
+  flask-restful:
+    url: https://github.com/flask-restful/flask-restful.git
+    install: ["-e", ".", "pytest", "mock", "blinker", "flask<2.3", "werkzeug<2.3", "pytz", "setuptools<81"]
+    test_arguments: ["tests"]
+    source_roots: ["flask_restful"]
+
+  credstash:
+    url: https://github.com/fugue/credstash.git
+    install: ["-e", ".", "pytest", "mock", "setuptools<81"]
+    test_arguments: ["tests"]
+    source_roots: ["credstash.py"]
+
+  gunicorn:
+    url: https://github.com/benoitc/gunicorn.git
+    install: ["-e", ".", "pytest", "pytest-cov", "aiohttp"]
+    test_arguments: ["tests"]
+    source_roots: ["gunicorn"]
+
+  mopidy:
+    url: https://github.com/mopidy/mopidy.git
+    install: ["-e", ".", "pytest", "responses", "setuptools<81"]
+    test_arguments: ["tests"]
+    source_roots: ["mopidy"]

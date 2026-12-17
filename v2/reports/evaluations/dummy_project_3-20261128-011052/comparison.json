@@ -1,0 +1,347 @@
+{
+  "issues_before": 51,
+  "issues_after": 0,
+  "issues_fixed": 51,
+  "issues_introduced": 0,
+  "reduction_percent": 100.0,
+  "measures": {
+    "ncloc": {
+      "before": "574",
+      "after": "619"
+    },
+    "code_smells": {
+      "before": "43",
+      "after": "0"
+    },
+    "bugs": {
+      "before": "0",
+      "after": "0"
+    },
+    "vulnerabilities": {
+      "before": "8",
+      "after": "0"
+    },
+    "security_hotspots": {
+      "before": "0",
+      "after": "0"
+    },
+    "complexity": {
+      "before": "179",
+      "after": "188"
+    },
+    "cognitive_complexity": {
+      "before": "141",
+      "after": "129"
+    },
+    "duplicated_lines_density": {
+      "before": "0.0",
+      "after": "0.0"
+    },
+    "sqale_index": {
+      "before": "313",
+      "after": "0"
+    },
+    "sqale_rating": {
+      "before": "1.0",
+      "after": "1.0"
+    },
+    "reliability_rating": {
+      "before": "1.0",
+      "after": "1.0"
+    },
+    "security_rating": {
+      "before": "4.0",
+      "after": "1.0"
+    }
+  },
+  "by_rule": [
+    {
+      "rule": "javascript:S7781",
+      "before": 8,
+      "after": 0,
+      "change": -8
+    },
+    {
+      "rule": "python:S112",
+      "before": 5,
+      "after": 0,
+      "change": -5
+    },
+    {
+      "rule": "javascript:S3504",
+      "before": 3,
+      "after": 0,
+      "change": -3
+    },
+    {
+      "rule": "python:S4790",
+      "before": 3,
+      "after": 0,
+      "change": -3
+    },
+    {
+      "rule": "javascript:S7740",
+      "before": 2,
+      "after": 0,
+      "change": -2
+    },
+    {
+      "rule": "python:S1066",
+      "before": 2,
+      "after": 0,
+      "change": -2
+    },
+    {
+      "rule": "python:S3358",
+      "before": 2,
+      "after": 0,
+      "change": -2
+    },
+    {
+      "rule": "javascript:S1125",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "javascript:S1874",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "javascript:S2245",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "javascript:S2870",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "javascript:S3358",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "javascript:S3696",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "javascript:S3776",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "javascript:S4138",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "javascript:S4165",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "javascript:S4790",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "javascript:S6661",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "javascript:S7741",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "javascript:S7754",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "javascript:S7758",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "javascript:S7765",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "javascript:S7766",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "javascript:S7772",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "python:S100",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "python:S116",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "python:S1172",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "python:S1481",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "python:S2245",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "python:S2612",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "python:S3776",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "python:S5443",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "rule": "python:S8521",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    }
+  ],
+  "by_file": [
+    {
+      "file": "web/auth.js",
+      "before": 12,
+      "after": 0,
+      "change": -12
+    },
+    {
+      "file": "tickets/events.py",
+      "before": 11,
+      "after": 0,
+      "change": -11
+    },
+    {
+      "file": "web/pricing.js",
+      "before": 8,
+      "after": 0,
+      "change": -8
+    },
+    {
+      "file": "web/seatmap.js",
+      "before": 8,
+      "after": 0,
+      "change": -8
+    },
+    {
+      "file": "tickets/accounts.py",
+      "before": 4,
+      "after": 0,
+      "change": -4
+    },
+    {
+      "file": "tickets/orders.py",
+      "before": 4,
+      "after": 0,
+      "change": -4
+    },
+    {
+      "file": "web/dates.js",
+      "before": 2,
+      "after": 0,
+      "change": -2
+    },
+    {
+      "file": "tickets/reports.py",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    },
+    {
+      "file": "tickets/storage.py",
+      "before": 1,
+      "after": 0,
+      "change": -1
+    }
+  ],
+  "by_type": [
+    {
+      "type": "CODE_SMELL",
+      "before": 43,
+      "after": 0,
+      "change": -43
+    },
+    {
+      "type": "VULNERABILITY",
+      "before": 8,
+      "after": 0,
+      "change": -8
+    }
+  ],
+  "by_severity": [
+    {
+      "severity": "MINOR",
+      "before": 21,
+      "after": 0,
+      "change": -21
+    },
+    {
+      "severity": "MAJOR",
+      "before": 20,
+      "after": 0,
+      "change": -20
+    },
+    {
+      "severity": "CRITICAL",
+      "before": 10,
+      "after": 0,
+      "change": -10
+    }
+  ]
+}

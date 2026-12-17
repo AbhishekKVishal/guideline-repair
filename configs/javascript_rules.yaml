@@ -1,0 +1,59 @@
+# The ~20 published JavaScript rules used for synthetic generation and the transfer study.
+# The rules are real (ESLint and SonarJS specifications); only the examples are synthetic.
+rules:
+  - id: eqeqeq
+    focus: loose equality with == or != where strict comparison was intended
+  - id: no-var
+    focus: declaring variables with var
+  - id: prefer-const
+    focus: let bindings that are never reassigned
+  - id: no-eval
+    focus: calling eval on a string
+  - id: no-throw-literal
+    focus: throwing a string, number or object literal instead of an Error
+  - id: no-shadow
+    focus: an inner variable shadowing one from an outer scope
+  - id: no-param-reassign
+    focus: assigning a new value to a function parameter
+  - id: no-else-return
+    focus: an else block following an if block that always returns
+  - id: no-nested-ternary
+    focus: a ternary expression nested inside another ternary
+  - id: no-unneeded-ternary
+    focus: a ternary that could be a simple boolean or default expression
+  - id: max-depth
+    focus: blocks nested more than four levels deep
+  - id: max-params
+    focus: functions with more than five parameters
+  - id: complexity
+    focus: functions with cyclomatic complexity above fifteen
+  - id: curly
+    focus: if or loop bodies written without braces
+  - id: dot-notation
+    focus: bracket property access with a literal that could be dot notation
+  - id: no-unused-vars
+    focus: local variables or parameters that are never used
+  - id: no-empty
+    focus: empty block statements such as an empty catch
+  - id: sonarjs/cognitive-complexity
+    focus: functions with high cognitive complexity from nested control flow
+  - id: sonarjs/no-duplicate-string
+    focus: the same string literal repeated several times in a function
+  - id: sonarjs/no-collapsible-if
+    focus: an if statement that is the only statement in another if
+
+# Real JavaScript. The evaluation repositories provide the held-out set and are never
+# trained on. Commits are pinned on first clone in data/raw/javascript_repository_pins.json.
+evaluation_repositories:
+  - https://github.com/expressjs/express.git
+  - https://github.com/axios/axios.git
+  - https://github.com/moment/moment.git
+  - https://github.com/caolan/async.git
+  - https://github.com/jashkenas/underscore.git
+training_repositories:
+  - https://github.com/mochajs/mocha.git
+  - https://github.com/jquery/jquery.git
+  - https://github.com/handlebars-lang/handlebars.js.git
+  - https://github.com/tj/commander.js.git
+  - https://github.com/petkaantonov/bluebird.git
+  - https://github.com/lodash/lodash.git

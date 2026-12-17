@@ -1,0 +1,53 @@
+{
+  "model": "tfidf",
+  "rules": 34,
+  "python_rules": 34,
+  "javascript_rules": 0,
+  "training_functions": 24687,
+  "synthetic_javascript_functions": 0,
+  "train_seconds": 91.0,
+  "test": [
+    {
+      "set": "python_held_out_projects",
+      "rules_scored": 22,
+      "macro_precision": 0.21427499631749838,
+      "macro_recall": 0.3183527159170028,
+      "macro_f1": 0.21683643058617202,
+      "support_weighted_f1": 0.23954518978467787
+    },
+    {
+      "set": "javascript_real_held_out",
+      "rules_scored": 0
+    }
+  ],
+  "corpus": [
+    {
+      "language": "javascript",
+      "origin": "real",
+      "split": "test",
+      "functions": 400,
+      "with_issues": 263
+    },
+    {
+      "language": "python",
+      "origin": "dataset",
+      "split": "test",
+      "functions": 4386,
+      "with_issues": 684
+    },
+    {
+      "language": "python",
+      "origin": "dataset",
+      "split": "train",
+      "functions": 24687,
+      "with_issues": 3890
+    },
+    {
+      "language": "python",
+      "origin": "dataset",
+      "split": "validation",
+      "functions": 2046,
+      "with_issues": 400
+    }
+  ]
+}

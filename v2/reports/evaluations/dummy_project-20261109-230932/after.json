@@ -1,0 +1,98 @@
+{
+  "project_key": "dummy_project-after",
+  "label": "after",
+  "scanned_at": "2026-11-09T23:17:46",
+  "sonarqube_version": "26.10.0.133078",
+  "profiles": {
+    "py": "Sonar way comprehensive",
+    "js": "Sonar way comprehensive"
+  },
+  "measures": {
+    "bugs": "0",
+    "complexity": "146",
+    "reliability_rating": "1.0",
+    "code_smells": "9",
+    "duplicated_lines_density": "0.0",
+    "cognitive_complexity": "143",
+    "security_rating": "1.0",
+    "ncloc": "445",
+    "vulnerabilities": "0",
+    "security_hotspots": "0",
+    "sqale_index": "63",
+    "sqale_rating": "1.0"
+  },
+  "issues": [
+    {
+      "rule": "python:S117",
+      "file": "inventory/catalog.py",
+      "line": 50,
+      "severity": "MINOR",
+      "type": "CODE_SMELL",
+      "message": "Rename this parameter \"maxPrice\" to match the regular expression ^[_a-z][a-z0-9_]*$."
+    },
+    {
+      "rule": "javascript:S4138",
+      "file": "web/cart.js",
+      "line": 11,
+      "severity": "MINOR",
+      "type": "CODE_SMELL",
+      "message": "Expected a `for-of` loop instead of a `for` loop with this simple iteration."
+    },
+    {
+      "rule": "javascript:S107",
+      "file": "web/checkout.js",
+      "line": 19,
+      "severity": "MAJOR",
+      "type": "CODE_SMELL",
+      "message": "Function 'shippingOption' has too many parameters (8). Maximum allowed is 7."
+    },
+    {
+      "rule": "javascript:S3776",
+      "file": "web/checkout.js",
+      "line": 19,
+      "severity": "CRITICAL",
+      "type": "CODE_SMELL",
+      "message": "Refactor this function to reduce its Cognitive Complexity from 21 to the 15 allowed."
+    },
+    {
+      "rule": "javascript:S6660",
+      "file": "web/checkout.js",
+      "line": 25,
+      "severity": "MAJOR",
+      "type": "CODE_SMELL",
+      "message": "'If' statement should not be the only statement in 'else' block"
+    },
+    {
+      "rule": "javascript:S6660",
+      "file": "web/checkout.js",
+      "line": 32,
+      "severity": "MAJOR",
+      "type": "CODE_SMELL",
+      "message": "'If' statement should not be the only statement in 'else' block"
+    },
+    {
+      "rule": "javascript:S4165",
+      "file": "web/checkout.js",
+      "line": 33,
+      "severity": "MAJOR",
+      "type": "CODE_SMELL",
+      "message": "Review this redundant assignment: \"cost\" already holds the assigned value along all execution paths."
+    },
+    {
+      "rule": "javascript:S7778",
+      "file": "web/checkout.js",
+      "line": 72,
+      "severity": "MINOR",
+      "type": "CODE_SMELL",
+      "message": "Do not call `Array#push()` multiple times."
+    },
+    {
+      "rule": "javascript:S6582",
+      "file": "web/format.js",
+      "line": 18,
+      "severity": "MINOR",
+      "type": "CODE_SMELL",
+      "message": "Prefer using an optional chain expression instead, as it's more concise and easier to read."
+    }
+  ]
+}

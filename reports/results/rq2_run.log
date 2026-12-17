@@ -1,0 +1,62 @@
+﻿split       repository   
+evaluation  async             498
+            axios             471
+            express           103
+            moment           1556
+            underscore        438
+training    bluebird          809
+            commander.js      245
+            handlebars.js     261
+            jquery            568
+            lodash            113
+            mocha             540
+{
+  "evaluation_functions": 400,
+  "evaluation_repositories": [
+    "async",
+    "axios",
+    "express",
+    "moment",
+    "underscore"
+  ],
+  "real_training_functions": 2536,
+  "real_training_repositories": [
+    "bluebird",
+    "commander.js",
+    "handlebars.js",
+    "jquery",
+    "lodash",
+    "mocha"
+  ],
+  "rule_positives_in_evaluation": {
+    "eqeqeq": 41,
+    "no-var": 151,
+    "prefer-const": 10,
+    "no-eval": 0,
+    "no-throw-literal": 0,
+    "no-shadow": 35,
+    "no-param-reassign": 52,
+    "no-else-return": 45,
+    "no-nested-ternary": 23,
+    "no-unneeded-ternary": 1,
+    "max-depth": 5,
+    "max-params": 7,
+    "complexity": 27,
+    "curly": 53,
+    "dot-notation": 10,
+    "no-unused-vars": 23,
+    "no-empty": 0,
+    "sonarjs/cognitive-complexity": 33,
+    "sonarjs/no-duplicate-string": 6,
+    "sonarjs/no-collapsible-if": 4
+  },
+  "real_only_macro_f1": 0.4118457859874511,
+  "synthetic_available": false
+}
+           arm  macro_f1  rules_scored
+ real_only_100     0.227            15
+ real_only_200     0.295            15
+  real_only_25     0.068            15
+ real_only_400     0.271            15
+  real_only_50     0.140            15
+real_only_full     0.412            15

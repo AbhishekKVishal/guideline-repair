@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+
+# Secrets and login tokens: never commit these
+.env
+client_secret*.json
+token*.json
+.credentials/
+
+# Portable third-party tools (Postgres client, JDK, SonarQube, scanner, ESLint)
+.tools/
+node_modules/
+
+# Large or regenerated data
+data/raw/*
+data/interim/*
+data/processed/*
+!data/**/.gitkeep
+
+# Cloned subject projects, per-run working copies and trained models
+workspace/
+models/*
+!models/.gitkeep
+
+# Version 2: regenerated corpus, LLM cache, trained models and working copies
+v2/data/
+v2/models/
+v2/workspace/
+v2/reports/*.log
+.scannerwork/
+
+# Editor and OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Development dummy projects stay local; only the held-out dummy_project_3 is published
+dummy_project/
+dummy_project_2/
+# Their evaluation runs keep a full copy of the original source; publish the results only
+v2/reports/evaluations/dummy_project-*/fix/originals/
+v2/reports/evaluations/dummy_project_2-*/fix/originals/

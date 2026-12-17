@@ -1,0 +1,1974 @@
+{
+  "project": "dummy_project_2-20261128-003444",
+  "started": "2026-11-28T00:35:37",
+  "report_dir": "C:\\Projects\\Course projecs\\Applications of NLP\\Project\\v2\\reports\\evaluations\\dummy_project_2-20261128-003444\\fix",
+  "seconds": 1074.2,
+  "tests_before": true,
+  "tests_after": true,
+  "status_counts": {
+    "no_issues": 1,
+    "fixed": 10
+  },
+  "model_issues": 21,
+  "llm_issues": 45,
+  "linter_issues": 116,
+  "linter_issues_remaining": 0,
+  "caller_updates": [
+    "tests/test_clinic.py",
+    "tests/web.test.js"
+  ],
+  "usage": {
+    "calls": 25,
+    "prompt_tokens": 50569,
+    "output_tokens": 137302,
+    "seconds": 1001.501002400415,
+    "cached_calls": 0
+  },
+  "files": [
+    {
+      "path": "clinic/__init__.py",
+      "language": "python",
+      "status": "no_issues",
+      "model_issues": [],
+      "llm_issues": [],
+      "linter_issues": [],
+      "remaining_issues": [],
+      "attempts": 0,
+      "rounds": [],
+      "rejections": [],
+      "signature_changes": [],
+      "caller_updates": [],
+      "usage": {
+        "calls": 1,
+        "prompt_tokens": 336,
+        "output_tokens": 459,
+        "seconds": 6.60253329994157,
+        "cached_calls": 0
+      },
+      "note": ""
+    },
+    {
+      "path": "clinic/accounts.py",
+      "language": "python",
+      "status": "fixed",
+      "model_issues": [
+        {
+          "rule_id": "python:S112",
+          "message": "\"Exception\" and \"BaseException\" should not be raised",
+          "source": "model",
+          "line": 40,
+          "end_line": 47,
+          "symbol": "AccountStore.create",
+          "confidence": 0.746
+        },
+        {
+          "rule_id": "python:S5754",
+          "message": "\"SystemExit\" should be re-raised",
+          "source": "model",
+          "line": 66,
+          "end_line": 71,
+          "symbol": "AccountStore.role_for",
+          "confidence": 0.426
+        }
+      ],
+      "llm_issues": [
+        {
+          "rule_id": "python:S2068",
+          "message": "Hard-coded credentials are security-sensitive.",
+          "source": "llm",
+          "line": 7,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S4790",
+          "message": "Weak hashing algorithms such as MD5 should not be used.",
+          "source": "llm",
+          "line": 25,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S2245",
+          "message": "Pseudorandom number generators should not be used for security-sensitive operations.",
+          "source": "llm",
+          "line": 30,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S1192",
+          "message": "Define a constant instead of duplicating this literal 'reception' 3 times.",
+          "source": "llm",
+          "line": 37,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S112",
+          "message": "Generic exceptions such as 'Exception' should not be raised.",
+          "source": "llm",
+          "line": 39,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S5754",
+          "message": "Generic exceptions should not be caught.",
+          "source": "llm",
+          "line": 58,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S1871",
+          "message": "Two branches in a conditional structure should not have exactly the same implementation.",
+          "source": "llm",
+          "line": 68,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        }
+      ],
+      "linter_issues": [
+        {
+          "rule_id": "ruff:S105",
+          "message": "Possible hardcoded password assigned to: \"DB_PASSWORD\"",
+          "source": "linter",
+          "line": 7,
+          "end_line": 7,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S2053",
+          "message": "a password hash (pbkdf2_hmac, scrypt) with a constant salt; generate a random salt per password with os.urandom or secrets and store it with the hash",
+          "source": "linter",
+          "line": 16,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:S324",
+          "message": "Probable use of insecure hash functions in `hashlib`: `md5`",
+          "source": "linter",
+          "line": 26,
+          "end_line": 26,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:S311",
+          "message": "Standard pseudo-random generators are not suitable for cryptographic purposes",
+          "source": "linter",
+          "line": 31,
+          "end_line": 31,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S112",
+          "message": "`raise Exception(...)` or `raise BaseException(...)`",
+          "source": "linter",
+          "line": 42,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:TRY002",
+          "message": "Create your own exception",
+          "source": "linter",
+          "line": 42,
+          "end_line": 42,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:BLE001",
+          "message": "Do not catch blind exception: `Exception`",
+          "source": "linter",
+          "line": 69,
+          "end_line": 69,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:S110",
+          "message": "`try`-`except`-`pass` detected, consider logging the exception",
+          "source": "linter",
+          "line": 69,
+          "end_line": 70,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:SIM116",
+          "message": "Use a dictionary instead of consecutive `if` statements",
+          "source": "linter",
+          "line": 75,
+          "end_line": 82,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:SIM114",
+          "message": "Combine `if` branches using logical `or` operator",
+          "source": "linter",
+          "line": 79,
+          "end_line": 82,
+          "symbol": "",
+          "confidence": null
+        }
+      ],
+      "remaining_issues": [],
+      "attempts": 1,
+      "rounds": [
+        0
+      ],
+      "rejections": [],
+      "signature_changes": [
+        "hash_password(password) -> hash_password(password, salt)"
+      ],
+      "caller_updates": [],
+      "usage": {
+        "calls": 3,
+        "prompt_tokens": 8142,
+        "output_tokens": 22109,
+        "seconds": 156.77715239999816,
+        "cached_calls": 0
+      },
+      "note": ""
+    },
+    {
+      "path": "clinic/billing.py",
+      "language": "python",
+      "status": "fixed",
+      "model_issues": [
+        {
+          "rule_id": "python:S112",
+          "message": "\"Exception\" and \"BaseException\" should not be raised",
+          "source": "model",
+          "line": 13,
+          "end_line": 32,
+          "symbol": "invoice_total",
+          "confidence": 0.617
+        },
+        {
+          "rule_id": "python:S1542",
+          "message": "Function names should comply with a naming convention",
+          "source": "model",
+          "line": 39,
+          "end_line": 44,
+          "symbol": "parse_amount",
+          "confidence": 0.888
+        },
+        {
+          "rule_id": "python:S5754",
+          "message": "\"SystemExit\" should be re-raised",
+          "source": "model",
+          "line": 39,
+          "end_line": 44,
+          "symbol": "parse_amount",
+          "confidence": 1.0
+        },
+        {
+          "rule_id": "python:S112",
+          "message": "\"Exception\" and \"BaseException\" should not be raised",
+          "source": "model",
+          "line": 68,
+          "end_line": 71,
+          "symbol": "Invoice.mark_paid",
+          "confidence": 0.993
+        },
+        {
+          "rule_id": "python:S1481",
+          "message": "Unused local variables should be removed",
+          "source": "model",
+          "line": 73,
+          "end_line": 83,
+          "symbol": "Invoice.render",
+          "confidence": 0.463
+        },
+        {
+          "rule_id": "python:S1763",
+          "message": "All code should be reachable",
+          "source": "model",
+          "line": 73,
+          "end_line": 83,
+          "symbol": "Invoice.render",
+          "confidence": 0.604
+        }
+      ],
+      "llm_issues": [
+        {
+          "rule_id": "python:S1128",
+          "message": "Remove unused import 'math'.",
+          "source": "llm",
+          "line": 3,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S1066",
+          "message": "Merge this 'if' statement with the enclosing condition using 'and'.",
+          "source": "llm",
+          "line": 25,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S1871",
+          "message": "Combine this branch with the preceding one as they have the same implementation.",
+          "source": "llm",
+          "line": 29,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        }
+      ],
+      "linter_issues": [
+        {
+          "rule_id": "ruff:F401",
+          "message": "`math` imported but unused",
+          "source": "linter",
+          "line": 3,
+          "end_line": 3,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S3358",
+          "message": "a conditional expression nested inside another; use an if statement",
+          "source": "linter",
+          "line": 10,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S5806",
+          "message": "a local variable named like a builtin (list, id, type, ...)",
+          "source": "linter",
+          "line": 14,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:A001",
+          "message": "Variable `sum` is shadowing a Python builtin",
+          "source": "linter",
+          "line": 14,
+          "end_line": 14,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:A001",
+          "message": "Variable `sum` is shadowing a Python builtin",
+          "source": "linter",
+          "line": 17,
+          "end_line": 17,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S112",
+          "message": "`raise Exception(...)` or `raise BaseException(...)`",
+          "source": "linter",
+          "line": 19,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:TRY002",
+          "message": "Create your own exception",
+          "source": "linter",
+          "line": 19,
+          "end_line": 19,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:SIM108",
+          "message": "Use ternary operator `patient_share = sum * (1 - coverage) if insured else sum` instead of `if`-`else`-block",
+          "source": "linter",
+          "line": 20,
+          "end_line": 23,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:SIM102",
+          "message": "Use a single `if` statement instead of nested `if` statements",
+          "source": "linter",
+          "line": 24,
+          "end_line": 25,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:SIM114",
+          "message": "Combine `if` branches using logical `or` operator",
+          "source": "linter",
+          "line": 27,
+          "end_line": 30,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:RET504",
+          "message": "Unnecessary assignment to `total` before `return` statement",
+          "source": "linter",
+          "line": 32,
+          "end_line": 32,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S5754",
+          "message": "a bare `except:` or `except BaseException:` that does not re-raise",
+          "source": "linter",
+          "line": 43,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:E722",
+          "message": "Do not use bare `except`",
+          "source": "linter",
+          "line": 43,
+          "end_line": 43,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S112",
+          "message": "`raise Exception(...)` or `raise BaseException(...)`",
+          "source": "linter",
+          "line": 70,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:F541",
+          "message": "f-string without any placeholders",
+          "source": "linter",
+          "line": 70,
+          "end_line": 70,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:TRY002",
+          "message": "Create your own exception",
+          "source": "linter",
+          "line": 70,
+          "end_line": 70,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S9409",
+          "message": "consecutive append() calls on the same list; use one extend() call",
+          "source": "linter",
+          "line": 78,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        }
+      ],
+      "remaining_issues": [],
+      "attempts": 1,
+      "rounds": [
+        0
+      ],
+      "rejections": [],
+      "signature_changes": [],
+      "caller_updates": [],
+      "usage": {
+        "calls": 2,
+        "prompt_tokens": 4772,
+        "output_tokens": 12203,
+        "seconds": 81.62947040027939,
+        "cached_calls": 0
+      },
+      "note": ""
+    },
+    {
+      "path": "clinic/exports.py",
+      "language": "python",
+      "status": "fixed",
+      "model_issues": [],
+      "llm_issues": [
+        {
+          "rule_id": "python:S1128",
+          "message": "Remove unused import 'io'.",
+          "source": "llm",
+          "line": 4,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S1523",
+          "message": "Dynamic code execution via 'eval' is security-sensitive.",
+          "source": "llm",
+          "line": 11,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S5445",
+          "message": "Use of insecure temporary file creation method 'tempfile.mktemp'.",
+          "source": "llm",
+          "line": 40,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S2612",
+          "message": "File permissions set to 0o777 are overly permissive.",
+          "source": "llm",
+          "line": 46,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S4036",
+          "message": "Executing OS commands with 'shell=True' and string concatenation is vulnerable to command injection.",
+          "source": "llm",
+          "line": 52,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        }
+      ],
+      "linter_issues": [
+        {
+          "rule_id": "ruff:F401",
+          "message": "`io` imported but unused",
+          "source": "linter",
+          "line": 4,
+          "end_line": 4,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:S307",
+          "message": "Use of possibly insecure function; consider using `ast.literal_eval`",
+          "source": "linter",
+          "line": 11,
+          "end_line": 11,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:S306",
+          "message": "Use of insecure and deprecated function (`mktemp`)",
+          "source": "linter",
+          "line": 40,
+          "end_line": 40,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:S103",
+          "message": "`os.chmod` setting a permissive mask `0o777` on file or directory",
+          "source": "linter",
+          "line": 46,
+          "end_line": 46,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:S602",
+          "message": "`subprocess` call with `shell=True` identified, security issue",
+          "source": "linter",
+          "line": 52,
+          "end_line": 52,
+          "symbol": "",
+          "confidence": null
+        }
+      ],
+      "remaining_issues": [],
+      "attempts": 1,
+      "rounds": [
+        0
+      ],
+      "rejections": [],
+      "signature_changes": [],
+      "caller_updates": [],
+      "usage": {
+        "calls": 2,
+        "prompt_tokens": 2341,
+        "output_tokens": 7734,
+        "seconds": 65.62151620001532,
+        "cached_calls": 0
+      },
+      "note": ""
+    },
+    {
+      "path": "clinic/patients.py",
+      "language": "python",
+      "status": "fixed",
+      "model_issues": [
+        {
+          "rule_id": "python:S117",
+          "message": "Local variable and function parameter names should comply with a naming convention",
+          "source": "model",
+          "line": 11,
+          "end_line": 18,
+          "symbol": "PatientRecord.__init__",
+          "confidence": 0.665
+        },
+        {
+          "rule_id": "python:S100",
+          "message": "Method names should comply with a naming convention",
+          "source": "model",
+          "line": 35,
+          "end_line": 43,
+          "symbol": "PatientRecord.to_dict",
+          "confidence": 0.527
+        },
+        {
+          "rule_id": "python:S112",
+          "message": "\"Exception\" and \"BaseException\" should not be raised",
+          "source": "model",
+          "line": 46,
+          "end_line": 55,
+          "symbol": "normalise_phone",
+          "confidence": 0.885
+        },
+        {
+          "rule_id": "python:S100",
+          "message": "Method names should comply with a naming convention",
+          "source": "model",
+          "line": 68,
+          "end_line": 74,
+          "symbol": "PatientRegister.add",
+          "confidence": 0.558
+        },
+        {
+          "rule_id": "python:S112",
+          "message": "\"Exception\" and \"BaseException\" should not be raised",
+          "source": "model",
+          "line": 68,
+          "end_line": 74,
+          "symbol": "PatientRegister.add",
+          "confidence": 0.809
+        }
+      ],
+      "llm_issues": [
+        {
+          "rule_id": "python:S1542",
+          "message": "Method name 'fullName' should comply with snake_case naming conventions.",
+          "source": "llm",
+          "line": 20,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S1066",
+          "message": "Merge this 'if' statement with the enclosing one.",
+          "source": "llm",
+          "line": 32,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S5727",
+          "message": "Comparison to None should use 'is' rather than '=='.",
+          "source": "llm",
+          "line": 59,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S125",
+          "message": "Remove this commented-out code.",
+          "source": "llm",
+          "line": 87,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        }
+      ],
+      "linter_issues": [
+        {
+          "rule_id": "python:S117",
+          "message": "a local variable or parameter whose name does not match ^[_a-z][a-z0-9_]*$",
+          "source": "linter",
+          "line": 11,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:N803",
+          "message": "Argument name `patientId` should be lowercase",
+          "source": "linter",
+          "line": 11,
+          "end_line": 11,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:N803",
+          "message": "Argument name `firstName` should be lowercase",
+          "source": "linter",
+          "line": 11,
+          "end_line": 11,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:N803",
+          "message": "Argument name `lastName` should be lowercase",
+          "source": "linter",
+          "line": 11,
+          "end_line": 11,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:N803",
+          "message": "Argument name `birthDate` should be lowercase",
+          "source": "linter",
+          "line": 11,
+          "end_line": 11,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S116",
+          "message": "an instance attribute `self.x = ...` whose name does not match ^[_a-z][_a-z0-9]*$",
+          "source": "linter",
+          "line": 12,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S116",
+          "message": "an instance attribute `self.x = ...` whose name does not match ^[_a-z][_a-z0-9]*$",
+          "source": "linter",
+          "line": 13,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S116",
+          "message": "an instance attribute `self.x = ...` whose name does not match ^[_a-z][_a-z0-9]*$",
+          "source": "linter",
+          "line": 14,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S116",
+          "message": "an instance attribute `self.x = ...` whose name does not match ^[_a-z][_a-z0-9]*$",
+          "source": "linter",
+          "line": 15,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S100",
+          "message": "a method whose name does not match ^[a-z_][a-z0-9_]*$ (e.g. camelCase), in a class without a base class",
+          "source": "linter",
+          "line": 20,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:N802",
+          "message": "Function name `fullName` should be lowercase",
+          "source": "linter",
+          "line": 20,
+          "end_line": 20,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:SIM102",
+          "message": "Use a single `if` statement instead of nested `if` statements",
+          "source": "linter",
+          "line": 31,
+          "end_line": 32,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S112",
+          "message": "`raise Exception(...)` or `raise BaseException(...)`",
+          "source": "linter",
+          "line": 54,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:TRY002",
+          "message": "Create your own exception",
+          "source": "linter",
+          "line": 54,
+          "end_line": 54,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:E711",
+          "message": "Comparison to `None` should be `cond is None`",
+          "source": "linter",
+          "line": 59,
+          "end_line": 59,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S112",
+          "message": "`raise Exception(...)` or `raise BaseException(...)`",
+          "source": "linter",
+          "line": 70,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:TRY002",
+          "message": "Create your own exception",
+          "source": "linter",
+          "line": 70,
+          "end_line": 70,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S1481",
+          "message": "a local variable never read: assigned, unpacked, a loop or comprehension variable, or an `except ... as` name",
+          "source": "linter",
+          "line": 78,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S5806",
+          "message": "a local variable named like a builtin (list, id, type, ...)",
+          "source": "linter",
+          "line": 78,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:A001",
+          "message": "Variable `id` is shadowing a Python builtin",
+          "source": "linter",
+          "line": 78,
+          "end_line": 78,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:B007",
+          "message": "Loop control variable `id` not used within loop body",
+          "source": "linter",
+          "line": 78,
+          "end_line": 78,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:ERA001",
+          "message": "Found commented-out code",
+          "source": "linter",
+          "line": 87,
+          "end_line": 87,
+          "symbol": "",
+          "confidence": null
+        }
+      ],
+      "remaining_issues": [],
+      "attempts": 1,
+      "rounds": [
+        0
+      ],
+      "rejections": [],
+      "signature_changes": [
+        "PatientRecord.__init__(self, patientId, firstName, lastName, birthDate, email, phone) -> PatientRecord.__init__(self, patient_id, first_name, last_name, birth_date, email, phone)",
+        "PatientRecord.fullName renamed to PatientRecord.full_name",
+        "the attribute PatientRecord.birthDate renamed to PatientRecord.birth_date",
+        "the attribute PatientRecord.firstName renamed to PatientRecord.first_name",
+        "the attribute PatientRecord.lastName renamed to PatientRecord.last_name",
+        "the attribute PatientRecord.patientId renamed to PatientRecord.patient_id"
+      ],
+      "caller_updates": [
+        "tests/test_clinic.py"
+      ],
+      "usage": {
+        "calls": 3,
+        "prompt_tokens": 9299,
+        "output_tokens": 14767,
+        "seconds": 100.1845232998021,
+        "cached_calls": 0
+      },
+      "note": ""
+    },
+    {
+      "path": "clinic/reminders.py",
+      "language": "python",
+      "status": "fixed",
+      "model_issues": [
+        {
+          "rule_id": "python:S112",
+          "message": "\"Exception\" and \"BaseException\" should not be raised",
+          "source": "model",
+          "line": 12,
+          "end_line": 25,
+          "symbol": "reminder_text",
+          "confidence": 0.775
+        },
+        {
+          "rule_id": "python:S1542",
+          "message": "Function names should comply with a naming convention",
+          "source": "model",
+          "line": 12,
+          "end_line": 25,
+          "symbol": "reminder_text",
+          "confidence": 0.605
+        }
+      ],
+      "llm_issues": [
+        {
+          "rule_id": "python:S1066",
+          "message": "Merge this 'if' statement with the enclosing one.",
+          "source": "llm",
+          "line": 32,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S4423",
+          "message": "Use a secure TLS version instead of deprecated PROTOCOL_TLSv1.",
+          "source": "llm",
+          "line": 38,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S4830",
+          "message": "Enable certificate validation instead of using an unverified SSL context.",
+          "source": "llm",
+          "line": 50,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        }
+      ],
+      "linter_issues": [
+        {
+          "rule_id": "python:S112",
+          "message": "`raise Exception(...)` or `raise BaseException(...)`",
+          "source": "linter",
+          "line": 25,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:TRY002",
+          "message": "Create your own exception",
+          "source": "linter",
+          "line": 25,
+          "end_line": 25,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:SIM102",
+          "message": "Use a single `if` statement instead of nested `if` statements",
+          "source": "linter",
+          "line": 31,
+          "end_line": 32,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:RET504",
+          "message": "Unnecessary assignment to `context` before `return` statement",
+          "source": "linter",
+          "line": 39,
+          "end_line": 39,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:S323",
+          "message": "Python allows using an insecure context via the `_create_unverified_context` that reverts to the previous behavior that does not validate certificates or perform hostname checks.",
+          "source": "linter",
+          "line": 50,
+          "end_line": 50,
+          "symbol": "",
+          "confidence": null
+        }
+      ],
+      "remaining_issues": [],
+      "attempts": 1,
+      "rounds": [
+        0
+      ],
+      "rejections": [],
+      "signature_changes": [],
+      "caller_updates": [],
+      "usage": {
+        "calls": 2,
+        "prompt_tokens": 2822,
+        "output_tokens": 6990,
+        "seconds": 55.34641350014135,
+        "cached_calls": 0
+      },
+      "note": ""
+    },
+    {
+      "path": "clinic/scheduling.py",
+      "language": "python",
+      "status": "fixed",
+      "model_issues": [
+        {
+          "rule_id": "python:S1172",
+          "message": "Unused function parameters should be removed",
+          "source": "model",
+          "line": 15,
+          "end_line": 22,
+          "symbol": "Appointment.__init__",
+          "confidence": 0.623
+        },
+        {
+          "rule_id": "python:S1172",
+          "message": "Unused function parameters should be removed",
+          "source": "model",
+          "line": 36,
+          "end_line": 58,
+          "symbol": "Schedule.book",
+          "confidence": 0.669
+        },
+        {
+          "rule_id": "python:S1172",
+          "message": "Unused function parameters should be removed",
+          "source": "model",
+          "line": 79,
+          "end_line": 86,
+          "symbol": "Schedule.cancel",
+          "confidence": 0.739
+        },
+        {
+          "rule_id": "python:S3776",
+          "message": "Cognitive Complexity of functions should not be too high",
+          "source": "model",
+          "line": 88,
+          "end_line": 112,
+          "symbol": "Schedule.agenda",
+          "confidence": 0.976
+        },
+        {
+          "rule_id": "python:S1134",
+          "message": "Track uses of \"FIXME\" tags",
+          "source": "model",
+          "line": 114,
+          "end_line": 122,
+          "symbol": "Schedule.utilisation",
+          "confidence": 0.941
+        },
+        {
+          "rule_id": "python:S1135",
+          "message": "Track uses of \"TODO\" tags",
+          "source": "model",
+          "line": 114,
+          "end_line": 122,
+          "symbol": "Schedule.utilisation",
+          "confidence": 0.993
+        }
+      ],
+      "llm_issues": [
+        {
+          "rule_id": "python:S1066",
+          "message": "Merge this 'if' statement with the enclosing one.",
+          "source": "llm",
+          "line": 45,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S1192",
+          "message": "Define a constant instead of duplicating this literal '%Y-%m-%d %H:%M' 3 times.",
+          "source": "llm",
+          "line": 70,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S1172",
+          "message": "Remove the unused function parameter 'reason'.",
+          "source": "llm",
+          "line": 74,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S1125",
+          "message": "Remove the redundant boolean literal comparison.",
+          "source": "llm",
+          "line": 76,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S1481",
+          "message": "Remove the unused local variable 'count'.",
+          "source": "llm",
+          "line": 107,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S1135",
+          "message": "Complete the task associated to this 'TODO' comment.",
+          "source": "llm",
+          "line": 111,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        }
+      ],
+      "linter_issues": [
+        {
+          "rule_id": "python:S3776",
+          "message": "a function with cognitive complexity above 15",
+          "source": "linter",
+          "line": 36,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:C901",
+          "message": "`book` is too complex (11 > 10)",
+          "source": "linter",
+          "line": 36,
+          "end_line": 36,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:SIM102",
+          "message": "Use a single `if` statement instead of nested `if` statements",
+          "source": "linter",
+          "line": 43,
+          "end_line": 44,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S3776",
+          "message": "a function with cognitive complexity above 15",
+          "source": "linter",
+          "line": 60,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:SIM102",
+          "message": "Use a single `if` statement instead of nested `if` statements",
+          "source": "linter",
+          "line": 68,
+          "end_line": 70,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:SIM102",
+          "message": "Use a single `if` statement instead of nested `if` statements",
+          "source": "linter",
+          "line": 69,
+          "end_line": 70,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:SIM102",
+          "message": "Use a single `if` statement instead of nested `if` statements",
+          "source": "linter",
+          "line": 73,
+          "end_line": 74,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S1192",
+          "message": "the same string literal of 6+ characters, not a single identifier-like word, written 3 or more times in a file",
+          "source": "linter",
+          "line": 75,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S1172",
+          "message": "a function or method parameter (including *args/**kwargs) never used in the body; not self, not in special or overriding methods, callbacks or test functions",
+          "source": "linter",
+          "line": 79,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:ARG002",
+          "message": "Unused method argument: `reason`",
+          "source": "linter",
+          "line": 79,
+          "end_line": 79,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:E712",
+          "message": "Avoid equality comparisons to `True`; use `appointment.cancelled:` for truth checks",
+          "source": "linter",
+          "line": 82,
+          "end_line": 82,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S3776",
+          "message": "a function with cognitive complexity above 15",
+          "source": "linter",
+          "line": 88,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:SIM102",
+          "message": "Use a single `if` statement instead of nested `if` statements",
+          "source": "linter",
+          "line": 91,
+          "end_line": 92,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S1481",
+          "message": "a local variable never read: assigned, unpacked, a loop or comprehension variable, or an `except ... as` name",
+          "source": "linter",
+          "line": 117,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:F841",
+          "message": "Local variable `count` is assigned to but never used",
+          "source": "linter",
+          "line": 117,
+          "end_line": 117,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S1135",
+          "message": "a comment containing TODO",
+          "source": "linter",
+          "line": 121,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:FIX002",
+          "message": "Line contains TODO, consider resolving the issue",
+          "source": "linter",
+          "line": 121,
+          "end_line": 121,
+          "symbol": "",
+          "confidence": null
+        }
+      ],
+      "remaining_issues": [],
+      "attempts": 1,
+      "rounds": [
+        0
+      ],
+      "rejections": [],
+      "signature_changes": [
+        "Schedule.cancel(self, patient_id, start, reason) -> Schedule.cancel(self, patient_id, start)"
+      ],
+      "caller_updates": [
+        "tests/test_clinic.py"
+      ],
+      "usage": {
+        "calls": 3,
+        "prompt_tokens": 9232,
+        "output_tokens": 21308,
+        "seconds": 145.78331999992952,
+        "cached_calls": 0
+      },
+      "note": ""
+    },
+    {
+      "path": "web/api.js",
+      "language": "javascript",
+      "status": "fixed",
+      "model_issues": [],
+      "llm_issues": [
+        {
+          "rule_id": "javascript:S4830",
+          "message": "Disabling TLS certificate verification with 'rejectUnauthorized: false' is security-sensitive.",
+          "source": "llm",
+          "line": 14,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "javascript:S4138",
+          "message": "'for..in' should not be used to iterate over an Array; use 'for..of' instead.",
+          "source": "llm",
+          "line": 21,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:radix",
+          "message": "Missing radix parameter in 'parseInt'.",
+          "source": "llm",
+          "line": 35,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:no-else-return",
+          "message": "Unnecessary 'else' after 'return'.",
+          "source": "llm",
+          "line": 38,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:prefer-includes",
+          "message": "Use 'includes()' instead of checking 'indexOf() != -1'.",
+          "source": "llm",
+          "line": 44,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        }
+      ],
+      "linter_issues": [
+        {
+          "rule_id": "eslint:sonarjs/no-nested-template-literals",
+          "message": "Refactor this code to not use nested template literals.",
+          "source": "linter",
+          "line": 30,
+          "end_line": 30,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:eqeqeq",
+          "message": "Expected '===' and instead saw '=='.",
+          "source": "linter",
+          "line": 34,
+          "end_line": 34,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:unicorn/prefer-number-properties",
+          "message": "Prefer `Number.parseInt` over `parseInt`.",
+          "source": "linter",
+          "line": 35,
+          "end_line": 35,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:unicorn/prefer-number-properties",
+          "message": "Prefer `Number.isNaN` over `isNaN`.",
+          "source": "linter",
+          "line": 36,
+          "end_line": 36,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:eqeqeq",
+          "message": "Expected '!==' and instead saw '!='.",
+          "source": "linter",
+          "line": 44,
+          "end_line": 44,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:unicorn/prefer-includes",
+          "message": "Use `.includes()`, rather than `.indexOf()`, when checking for existence.",
+          "source": "linter",
+          "line": 44,
+          "end_line": 44,
+          "symbol": "",
+          "confidence": null
+        }
+      ],
+      "remaining_issues": [],
+      "attempts": 1,
+      "rounds": [
+        0
+      ],
+      "rejections": [],
+      "signature_changes": [],
+      "caller_updates": [],
+      "usage": {
+        "calls": 2,
+        "prompt_tokens": 2474,
+        "output_tokens": 6199,
+        "seconds": 48.0095388002228,
+        "cached_calls": 0
+      },
+      "note": ""
+    },
+    {
+      "path": "web/calendar.js",
+      "language": "javascript",
+      "status": "fixed",
+      "model_issues": [],
+      "llm_issues": [
+        {
+          "rule_id": "eslint:prefer-const",
+          "message": "'slot' is never reassigned. Use 'const' instead.",
+          "source": "llm",
+          "line": 35,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "sonarjs:no-collapsible-if",
+          "message": "Merge this if statement with the nested one.",
+          "source": "llm",
+          "line": 38,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "sonarjs:no-collapsible-if",
+          "message": "Merge this if statement with the nested one.",
+          "source": "llm",
+          "line": 47,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:default-case",
+          "message": "Expected a default case.",
+          "source": "llm",
+          "line": 59,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        }
+      ],
+      "linter_issues": [
+        {
+          "rule_id": "eslint:no-var",
+          "message": "Unexpected var, use let or const instead.",
+          "source": "linter",
+          "line": 10,
+          "end_line": 10,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:no-var",
+          "message": "Unexpected var, use let or const instead.",
+          "source": "linter",
+          "line": 11,
+          "end_line": 11,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:unicorn/consistent-date-clone",
+          "message": "Unnecessary `.getTime()` call.",
+          "source": "linter",
+          "line": 18,
+          "end_line": 18,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:eqeqeq",
+          "message": "Expected '===' and instead saw '=='.",
+          "source": "linter",
+          "line": 23,
+          "end_line": 23,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:no-nested-ternary",
+          "message": "Do not nest ternary expressions.",
+          "source": "linter",
+          "line": 30,
+          "end_line": 30,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:sonarjs/no-nested-conditional",
+          "message": "Extract this nested ternary operation into an independent statement.",
+          "source": "linter",
+          "line": 30,
+          "end_line": 30,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:sonarjs/cognitive-complexity",
+          "message": "Refactor this function to reduce its Cognitive Complexity from 22 to the 15 allowed.",
+          "source": "linter",
+          "line": 33,
+          "end_line": 33,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:prefer-const",
+          "message": "'slot' is never reassigned. Use 'const' instead.",
+          "source": "linter",
+          "line": 36,
+          "end_line": 36,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:@typescript-eslint/prefer-for-of",
+          "message": "Expected a `for-of` loop instead of a `for` loop with this simple iteration.",
+          "source": "linter",
+          "line": 37,
+          "end_line": 47,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:sonarjs/no-collapsible-if",
+          "message": "Merge this if statement with the nested one.",
+          "source": "linter",
+          "line": 39,
+          "end_line": 39,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:sonarjs/no-collapsible-if",
+          "message": "Merge this if statement with the nested one.",
+          "source": "linter",
+          "line": 48,
+          "end_line": 48,
+          "symbol": "",
+          "confidence": null
+        }
+      ],
+      "remaining_issues": [],
+      "attempts": 1,
+      "rounds": [
+        0
+      ],
+      "rejections": [],
+      "signature_changes": [],
+      "caller_updates": [],
+      "usage": {
+        "calls": 2,
+        "prompt_tokens": 2974,
+        "output_tokens": 8915,
+        "seconds": 71.76331900013611,
+        "cached_calls": 0
+      },
+      "note": ""
+    },
+    {
+      "path": "web/forms.js",
+      "language": "javascript",
+      "status": "fixed",
+      "model_issues": [],
+      "llm_issues": [
+        {
+          "rule_id": "javascript:S1066",
+          "message": "Merge this if statement with the nested one.",
+          "source": "llm",
+          "line": 12,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "javascript:S1125",
+          "message": "Remove the redundant boolean literal comparison.",
+          "source": "llm",
+          "line": 36,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:prefer-rest-params",
+          "message": "Use rest parameters instead of 'arguments'.",
+          "source": "llm",
+          "line": 42,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        }
+      ],
+      "linter_issues": [
+        {
+          "rule_id": "eslint:sonarjs/slow-regex",
+          "message": "Make sure the regex used here, which is vulnerable to super-linear runtime due to backtracking, cannot lead to denial of service.",
+          "source": "linter",
+          "line": 3,
+          "end_line": 3,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:no-var",
+          "message": "Unexpected var, use let or const instead.",
+          "source": "linter",
+          "line": 6,
+          "end_line": 6,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:no-throw-literal",
+          "message": "Expected an error object to be thrown.",
+          "source": "linter",
+          "line": 8,
+          "end_line": 8,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:eqeqeq",
+          "message": "Expected '===' and instead saw '=='.",
+          "source": "linter",
+          "line": 10,
+          "end_line": 10,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:eqeqeq",
+          "message": "Expected '===' and instead saw '=='.",
+          "source": "linter",
+          "line": 11,
+          "end_line": 11,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:sonarjs/no-collapsible-if",
+          "message": "Merge this if statement with the nested one.",
+          "source": "linter",
+          "line": 12,
+          "end_line": 12,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:unicorn/prefer-string-replace-all",
+          "message": "Prefer `String#replaceAll()` over `String#replace()`.",
+          "source": "linter",
+          "line": 18,
+          "end_line": 18,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:eqeqeq",
+          "message": "Expected '!==' and instead saw '!='.",
+          "source": "linter",
+          "line": 19,
+          "end_line": 19,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:max-params",
+          "message": "Function 'bookingRequest' has too many parameters (9). Maximum allowed is 7.",
+          "source": "linter",
+          "line": 26,
+          "end_line": 26,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:no-unused-vars",
+          "message": "'unused' is assigned a value but never used.",
+          "source": "linter",
+          "line": 27,
+          "end_line": 27,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:sonarjs/no-dead-store",
+          "message": "Remove this useless assignment to variable \"unused\".",
+          "source": "linter",
+          "line": 27,
+          "end_line": 27,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:no-unneeded-ternary",
+          "message": "Unnecessary use of conditional expression for default assignment.",
+          "source": "linter",
+          "line": 34,
+          "end_line": 34,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:no-unneeded-ternary",
+          "message": "Unnecessary use of boolean literals in conditional expression.",
+          "source": "linter",
+          "line": 35,
+          "end_line": 35,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:eqeqeq",
+          "message": "Expected '===' and instead saw '=='.",
+          "source": "linter",
+          "line": 37,
+          "end_line": 37,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:sonarjs/no-redundant-boolean",
+          "message": "Refactor the code to avoid using this boolean literal.",
+          "source": "linter",
+          "line": 37,
+          "end_line": 37,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:@typescript-eslint/prefer-for-of",
+          "message": "Expected a `for-of` loop instead of a `for` loop with this simple iteration.",
+          "source": "linter",
+          "line": 43,
+          "end_line": 45,
+          "symbol": "",
+          "confidence": null
+        }
+      ],
+      "remaining_issues": [],
+      "attempts": 1,
+      "rounds": [
+        0
+      ],
+      "rejections": [],
+      "signature_changes": [
+        "bookingRequest(patientId, doctor, date, time, minutes, room, urgent, notes, followUp) -> bookingRequest(options)",
+        "summarise() -> summarise(...args)"
+      ],
+      "caller_updates": [
+        "tests/web.test.js"
+      ],
+      "usage": {
+        "calls": 3,
+        "prompt_tokens": 5578,
+        "output_tokens": 23891,
+        "seconds": 168.7279783000704,
+        "cached_calls": 0
+      },
+      "note": ""
+    },
+    {
+      "path": "web/session.js",
+      "language": "javascript",
+      "status": "fixed",
+      "model_issues": [],
+      "llm_issues": [
+        {
+          "rule_id": "sonarjs:S2068",
+          "message": "Hard-coded credentials or secrets should not be stored in source code.",
+          "source": "llm",
+          "line": 5,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "sonarjs:S6437",
+          "message": "Hard-coded cryptographic keys should not be used.",
+          "source": "llm",
+          "line": 6,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "sonarjs:S3329",
+          "message": "Cipher algorithms should not use a static initialization vector (IV).",
+          "source": "llm",
+          "line": 7,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "sonarjs:S2245",
+          "message": "Pseudorandom number generators like Math.random() should not be used in security-sensitive contexts.",
+          "source": "llm",
+          "line": 13,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "sonarjs:S4790",
+          "message": "Weak hashing algorithms like MD5 should not be used.",
+          "source": "llm",
+          "line": 20,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        }
+      ],
+      "linter_issues": [
+        {
+          "rule_id": "eslint:sonarjs/pseudo-random",
+          "message": "Make sure that using this pseudorandom number generator is safe here.",
+          "source": "linter",
+          "line": 13,
+          "end_line": 13,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:sonarjs/hashing",
+          "message": "Make sure this weak hash algorithm is not used in a sensitive context here.",
+          "source": "linter",
+          "line": 20,
+          "end_line": 20,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:eqeqeq",
+          "message": "Expected '===' and instead saw '=='.",
+          "source": "linter",
+          "line": 24,
+          "end_line": 24,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:sonarjs/encryption-secure-mode",
+          "message": "Use a secure mode and padding scheme.",
+          "source": "linter",
+          "line": 28,
+          "end_line": 28,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:no-eval",
+          "message": "eval can be harmful.",
+          "source": "linter",
+          "line": 38,
+          "end_line": 38,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:sonarjs/code-eval",
+          "message": "Make sure that this dynamic injection or execution of code is safe.",
+          "source": "linter",
+          "line": 38,
+          "end_line": 38,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:no-throw-literal",
+          "message": "Expected an error object to be thrown.",
+          "source": "linter",
+          "line": 40,
+          "end_line": 40,
+          "symbol": "",
+          "confidence": null
+        }
+      ],
+      "remaining_issues": [],
+      "attempts": 1,
+      "rounds": [
+        0
+      ],
+      "rejections": [],
+      "signature_changes": [],
+      "caller_updates": [],
+      "usage": {
+        "calls": 2,
+        "prompt_tokens": 2599,
+        "output_tokens": 12727,
+        "seconds": 101.05523719987832,
+        "cached_calls": 0
+      },
+      "note": ""
+    }
+  ]
+}

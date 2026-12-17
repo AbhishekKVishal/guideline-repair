@@ -1,0 +1,434 @@
+{
+  "project_key": "dummy_project_3-before",
+  "label": "before",
+  "scanned_at": "2026-11-28T01:11:31",
+  "sonarqube_version": "26.10.0.133078",
+  "profiles": {
+    "py": "Sonar way comprehensive",
+    "js": "Sonar way comprehensive"
+  },
+  "measures": {
+    "bugs": "0",
+    "complexity": "179",
+    "reliability_rating": "1.0",
+    "code_smells": "43",
+    "duplicated_lines_density": "0.0",
+    "cognitive_complexity": "141",
+    "security_rating": "4.0",
+    "ncloc": "574",
+    "vulnerabilities": "8",
+    "security_hotspots": "0",
+    "sqale_index": "313",
+    "sqale_rating": "1.0"
+  },
+  "issues": [
+    {
+      "rule": "python:S4790",
+      "file": "tickets/accounts.py",
+      "line": 32,
+      "severity": "CRITICAL",
+      "type": "VULNERABILITY",
+      "message": "Make sure that hashing data is safe here."
+    },
+    {
+      "rule": "python:S4790",
+      "file": "tickets/accounts.py",
+      "line": 39,
+      "severity": "CRITICAL",
+      "type": "VULNERABILITY",
+      "message": "Make sure that hashing data is safe here."
+    },
+    {
+      "rule": "python:S2245",
+      "file": "tickets/accounts.py",
+      "line": 57,
+      "severity": "MAJOR",
+      "type": "VULNERABILITY",
+      "message": "Make sure that using this pseudorandom number generator is safe here."
+    },
+    {
+      "rule": "python:S4790",
+      "file": "tickets/accounts.py",
+      "line": 64,
+      "severity": "CRITICAL",
+      "type": "VULNERABILITY",
+      "message": "Make sure that hashing data is safe here."
+    },
+    {
+      "rule": "python:S116",
+      "file": "tickets/events.py",
+      "line": 15,
+      "severity": "MINOR",
+      "type": "CODE_SMELL",
+      "message": "Rename this field \"basePrice\" to match the regular expression ^[_a-z][_a-z0-9]*$."
+    },
+    {
+      "rule": "python:S100",
+      "file": "tickets/events.py",
+      "line": 23,
+      "severity": "MINOR",
+      "type": "CODE_SMELL",
+      "message": "Rename method \"isWeekend\" to match the regular expression ^[a-z_][a-z0-9_]*$."
+    },
+    {
+      "rule": "python:S3776",
+      "file": "tickets/events.py",
+      "line": 26,
+      "severity": "CRITICAL",
+      "type": "CODE_SMELL",
+      "message": "Refactor this function to reduce its Cognitive Complexity from 16 to the 15 allowed."
+    },
+    {
+      "rule": "python:S112",
+      "file": "tickets/events.py",
+      "line": 28,
+      "severity": "MAJOR",
+      "type": "CODE_SMELL",
+      "message": "Replace this generic exception class with a more specific one."
+    },
+    {
+      "rule": "python:S1066",
+      "file": "tickets/events.py",
+      "line": 41,
+      "severity": "MAJOR",
+      "type": "CODE_SMELL",
+      "message": "Merge this if statement with the enclosing one."
+    },
+    {
+      "rule": "python:S1481",
+      "file": "tickets/events.py",
+      "line": 59,
+      "severity": "MINOR",
+      "type": "CODE_SMELL",
+      "message": "Remove the unused local variable \"e\"."
+    },
+    {
+      "rule": "python:S112",
+      "file": "tickets/events.py",
+      "line": 60,
+      "severity": "MAJOR",
+      "type": "CODE_SMELL",
+      "message": "Replace this generic exception class with a more specific one."
+    },
+    {
+      "rule": "python:S1066",
+      "file": "tickets/events.py",
+      "line": 67,
+      "severity": "MAJOR",
+      "type": "CODE_SMELL",
+      "message": "Merge this if statement with the enclosing one."
+    },
+    {
+      "rule": "python:S8521",
+      "file": "tickets/events.py",
+      "line": 75,
+      "severity": "MINOR",
+      "type": "CODE_SMELL",
+      "message": "Remove this unnecessary \"keys()\" call."
+    },
+    {
+      "rule": "python:S3358",
+      "file": "tickets/events.py",
+      "line": 87,
+      "severity": "MAJOR",
+      "type": "CODE_SMELL",
+      "message": "Extract this nested conditional expression into an independent statement."
+    },
+    {
+      "rule": "python:S3358",
+      "file": "tickets/events.py",
+      "line": 87,
+      "severity": "MAJOR",
+      "type": "CODE_SMELL",
+      "message": "Extract this nested conditional expression into an independent statement."
+    },
+    {
+      "rule": "python:S112",
+      "file": "tickets/orders.py",
+      "line": 21,
+      "severity": "MAJOR",
+      "type": "CODE_SMELL",
+      "message": "Replace this generic exception class with a more specific one."
+    },
+    {
+      "rule": "python:S112",
+      "file": "tickets/orders.py",
+      "line": 57,
+      "severity": "MAJOR",
+      "type": "CODE_SMELL",
+      "message": "Replace this generic exception class with a more specific one."
+    },
+    {
+      "rule": "python:S1172",
+      "file": "tickets/orders.py",
+      "line": 64,
+      "severity": "MAJOR",
+      "type": "CODE_SMELL",
+      "message": "Remove the unused function parameter \"reason\"."
+    },
+    {
+      "rule": "python:S112",
+      "file": "tickets/orders.py",
+      "line": 67,
+      "severity": "MAJOR",
+      "type": "CODE_SMELL",
+      "message": "Replace this generic exception class with a more specific one."
+    },
+    {
+      "rule": "python:S5443",
+      "file": "tickets/reports.py",
+      "line": 7,
+      "severity": "CRITICAL",
+      "type": "VULNERABILITY",
+      "message": "Make sure publicly writable directories are used safely here."
+    },
+    {
+      "rule": "python:S2612",
+      "file": "tickets/storage.py",
+      "line": 79,
+      "severity": "MAJOR",
+      "type": "VULNERABILITY",
+      "message": "Make sure this permission is safe."
+    },
+    {
+      "rule": "javascript:S7772",
+      "file": "web/auth.js",
+      "line": 3,
+      "severity": "MINOR",
+      "type": "CODE_SMELL",
+      "message": "Prefer `node:crypto` over `crypto`."
+    },
+    {
+      "rule": "javascript:S7781",
+      "file": "web/auth.js",
+      "line": 8,
+      "severity": "MINOR",
+      "type": "CODE_SMELL",
+      "message": "Prefer `String#replaceAll()` over `String#replace()`."
+    },
+    {
+      "rule": "javascript:S7781",
+      "file": "web/auth.js",
+      "line": 8,
+      "severity": "MINOR",
+      "type": "CODE_SMELL",
+      "message": "Prefer `String#replaceAll()` over `String#replace()`."
+    },
+    {
+      "rule": "javascript:S7781",
+      "file": "web/auth.js",
+      "line": 8,
+      "severity": "MINOR",
+      "type": "CODE_SMELL",
+      "message": "Prefer `String#replaceAll()` over `String#replace()`."
+    },
+    {
+      "rule": "javascript:S7781",
+      "file": "web/auth.js",
+      "line": 18,
+      "severity": "MINOR",
+      "type": "CODE_SMELL",
+      "message": "Prefer `String#replaceAll()` over `String#replace()`."
+    },
+    {
+      "rule": "javascript:S7781",
+      "file": "web/auth.js",
+      "line": 19,
+      "severity": "MINOR",
+      "type": "CODE_SMELL",
+      "message": "Prefer `String#replaceAll()` over `String#replace()`."
+    },
+    {
+      "rule": "javascript:S7781",
+      "file": "web/auth.js",
+      "line": 20,
+      "severity": "MINOR",
+      "type": "CODE_SMELL",
+      "message": "Prefer `String#replaceAll()` over `String#replace()`."
+    },
+    {
+      "rule": "javascript:S7781",
+      "file": "web/auth.js",
+      "line": 27,
+      "severity": "MINOR",
+      "type": "CODE_SMELL",
+      "message": "Prefer `String#replaceAll()` over `String#replace()`."
+    },
+    {
+      "rule": "javascript:S7781",
+      "file": "web/auth.js",
+      "line": 27,
+      "severity": "MINOR",
+      "type": "CODE_SMELL",
+      "message": "Prefer `String#replaceAll()` over `String#replace()`."
+    },
+    {
+      "rule": "javascript:S1874",
+      "file": "web/auth.js",
+      "line": 38,
+      "severity": "MINOR",
+      "type": "CODE_SMELL",
+      "message": "'(from: number, length?: number): string' is deprecated."
+    },
+    {
+      "rule": "javascript:S2245",
+      "file": "web/auth.js",
+      "line": 38,
+      "severity": "MAJOR",
+      "type": "VULNERABILITY",
+      "message": "Make sure that using this pseudorandom number generator is safe here."
+    },
+    {
+      "rule": "javascript:S4790",
+      "file": "web/auth.js",
+      "line": 42,
+      "severity": "CRITICAL",
+      "type": "VULNERABILITY",
+      "message": "Make sure this weak hash algorithm is not used in a sensitive context here."
+    },
+    {
+      "rule": "javascript:S3504",
+      "file": "web/dates.js",
+      "line": 15,
+      "severity": "CRITICAL",
+      "type": "CODE_SMELL",
+      "message": "Unexpected var, use let or const instead."
+    },
+    {
+      "rule": "javascript:S7740",
+      "file": "web/dates.js",
+      "line": 27,
+      "severity": "MAJOR",
+      "type": "CODE_SMELL",
+      "message": "Do not assign `this` to `context`."
+    },
+    {
+      "rule": "javascript:S4165",
+      "file": "web/pricing.js",
+      "line": 23,
+      "severity": "MAJOR",
+      "type": "CODE_SMELL",
+      "message": "Review this redundant assignment: \"discount\" already holds the assigned value along all execution paths."
+    },
+    {
+      "rule": "javascript:S7766",
+      "file": "web/pricing.js",
+      "line": 25,
+      "severity": "MINOR",
+      "type": "CODE_SMELL",
+      "message": "Prefer `Math.min()` to simplify ternary expressions."
+    },
+    {
+      "rule": "javascript:S7754",
+      "file": "web/pricing.js",
+      "line": 33,
+      "severity": "MINOR",
+      "type": "CODE_SMELL",
+      "message": "Prefer `.some(\u2026)` over non-zero length check from `.filter(\u2026)`."
+    },
+    {
+      "rule": "javascript:S1125",
+      "file": "web/pricing.js",
+      "line": 39,
+      "severity": "MINOR",
+      "type": "CODE_SMELL",
+      "message": "Refactor the code to avoid using this boolean literal."
+    },
+    {
+      "rule": "javascript:S3696",
+      "file": "web/pricing.js",
+      "line": 44,
+      "severity": "MAJOR",
+      "type": "CODE_SMELL",
+      "message": "Expected an error object to be thrown."
+    },
+    {
+      "rule": "javascript:S7741",
+      "file": "web/pricing.js",
+      "line": 52,
+      "severity": "MINOR",
+      "type": "CODE_SMELL",
+      "message": "Compare with `undefined` directly instead of using `typeof`."
+    },
+    {
+      "rule": "javascript:S3358",
+      "file": "web/pricing.js",
+      "line": 54,
+      "severity": "MAJOR",
+      "type": "CODE_SMELL",
+      "message": "Extract this nested ternary operation into an independent statement."
+    },
+    {
+      "rule": "javascript:S6661",
+      "file": "web/pricing.js",
+      "line": 58,
+      "severity": "MAJOR",
+      "type": "CODE_SMELL",
+      "message": "Use an object spread instead of `Object.assign` eg: `{ ...foo }`."
+    },
+    {
+      "rule": "javascript:S7758",
+      "file": "web/seatmap.js",
+      "line": 11,
+      "severity": "MINOR",
+      "type": "CODE_SMELL",
+      "message": "Prefer `String.fromCodePoint()` over `String.fromCharCode()`."
+    },
+    {
+      "rule": "javascript:S7765",
+      "file": "web/seatmap.js",
+      "line": 15,
+      "severity": "MINOR",
+      "type": "CODE_SMELL",
+      "message": "Use `.includes()`, rather than `.indexOf()`, when checking for existence."
+    },
+    {
+      "rule": "javascript:S3504",
+      "file": "web/seatmap.js",
+      "line": 19,
+      "severity": "CRITICAL",
+      "type": "CODE_SMELL",
+      "message": "Unexpected var, use let or const instead."
+    },
+    {
+      "rule": "javascript:S7740",
+      "file": "web/seatmap.js",
+      "line": 19,
+      "severity": "MAJOR",
+      "type": "CODE_SMELL",
+      "message": "Do not assign `this` to `self`."
+    },
+    {
+      "rule": "javascript:S3504",
+      "file": "web/seatmap.js",
+      "line": 32,
+      "severity": "CRITICAL",
+      "type": "CODE_SMELL",
+      "message": "Unexpected var, use let or const instead."
+    },
+    {
+      "rule": "javascript:S4138",
+      "file": "web/seatmap.js",
+      "line": 32,
+      "severity": "MINOR",
+      "type": "CODE_SMELL",
+      "message": "Expected a `for-of` loop instead of a `for` loop with this simple iteration."
+    },
+    {
+      "rule": "javascript:S2870",
+      "file": "web/seatmap.js",
+      "line": 41,
+      "severity": "MAJOR",
+      "type": "CODE_SMELL",
+      "message": "Remove this use of \"delete\"."
+    },
+    {
+      "rule": "javascript:S3776",
+      "file": "web/seatmap.js",
+      "line": 62,
+      "severity": "CRITICAL",
+      "type": "CODE_SMELL",
+      "message": "Refactor this function to reduce its Cognitive Complexity from 22 to the 15 allowed."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hybrid-guideline-repair"
+version = "2.0.0"
+description = "Fix coding-guideline violations file by file with a trained rule detector and an LLM, and measure the result with SonarQube."
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{ name = "Abhishek Vishal" }]
+# Version 1 (the repository root package) supplies the dataset access, analysers, Gemini
+# client and SonarQube client that this version builds on. Install it first.
+dependencies = [
+    "guideline-repair",
+    "google-genai>=1.0",
+    "joblib>=1.4",
+    "numpy>=2.0",
+    "pandas>=2.2",
+    "pyyaml>=6.0",
+    "rich>=13",
+    "scikit-learn>=1.5",
+    "scipy>=1.14",
+    "typer>=0.12",
+]
+
+[project.optional-dependencies]
+transformer = ["torch>=2.4", "transformers>=4.45"]
+dev = ["pytest>=8"]
+
+[project.scripts]
+hybrid-repair = "hybrid_repair.cli:app"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+extend-exclude = ["data", "workspace", "models"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]

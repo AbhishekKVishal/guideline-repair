@@ -1,0 +1,97 @@
+# Settings for version 2: train a rule detector on Python guideline data plus synthetic
+# JavaScript, then fix projects file by file with the detector and an LLM.
+random_seed: 20261107
+
+python_corpus:
+  # Subject projects from the Python Software Quality Dataset. Labels are the SonarQube
+  # issues the dataset recorded for each function at each sampled release.
+  projects: [click, jinja, requests, cookiecutter, seaborn, django-rest-framework, scrapy, poetry]
+  releases_per_project: 6        # evenly spaced through the project's history, newest included
+  min_function_lines: 3
+  max_function_lines: 200
+  # Projects held out entirely: test projects are only used for the reported scores, and
+  # the validation project only for choosing each rule's decision threshold.
+  test_projects: [jinja, requests]
+  validation_projects: [click]
+
+labels:
+  # How Python training labels are made (see src/hybrid_repair/data/label_cleaning.py).
+  #   dataset: only the issues the dataset recorded (the original labels)
+  #   auto:    also add the rule checker's findings for each rule whose check, on the
+  #            training projects, finds at least min_agreement of the recorded issues and
+  #            has at least min_precision where the rule was switched on
+  #   checker: add the checker's findings for every checked rule
+  python_labels: auto
+  min_recorded_positives: 10     # a rule needs this many recorded issues to measure agreement
+  min_agreement: 0.5
+  min_precision: 0.6
+
+synthetic_python:
+  # LLM-written violating/fixed pairs, kept only if the rule checker confirms them.
+  # Written by v2/scripts/generate_synthetic_python.py (needs the Gemini API key).
+  pairs_per_rule: 40             # confirmed pairs wanted per rule
+  batch_size: 8                  # pairs asked for per request
+  max_batches_per_rule: 10
+  temperature: 0.9               # high, for variety; the checker filters out mistakes
+  max_lines: 80
+  requests_per_minute: 8
+
+javascript_corpus:
+  # Synthetic pairs written by v1's scripts/generate_synthetic_javascript.py (needs the API key),
+  # checked by ESLint. Real functions from v1's held-out repositories are used only to test.
+  validation_fraction: 0.15
+  real_test_functions: 400
+
+detector:
+  deployed: tfidf                # which trained detector `hybrid-repair fix` uses: tfidf | transformer
+  min_rule_support: 15           # training positives a rule needs to get a classifier
+  default_threshold: 0.5         # used when a rule has too few validation positives to tune
+  min_validation_positives: 3
+  tfidf:
+    max_features: 60000
+    ngram_max: 2
+    regularisation_c: 0.5
+  transformer:
+    base_model: huggingface/CodeBERTa-small-v1
+    max_tokens: 256
+    epochs: 2
+    batch_size: 16
+    learning_rate: 5.0e-5
+    trainable_encoder_layers: 3
+
+repair:
+  model: gemini-3.8-flash        # override with the GUIDELINE_REPAIR_MODEL environment variable
+  temperature: 0.2
+  max_attempts: 2                # fix attempts per round when the result fails validation
+  requests_per_minute: 8
+  max_file_lines: 1500           # larger files are reported but not sent to the LLM
+  # The static checker (ESLint for JavaScript, ruff for Python; see
+  # src/hybrid_repair/analysis/static_checker.py and configs/eslint_repair.config.mjs)
+  # adds its findings to the issue list and re-checks every rewrite. While it still finds
+  # issues the LLM gets another round, up to max_rounds rewrites per file.
+  static_checker: true
+  max_rounds: 3
+  # When a fix changes a function's parameters (say, eight folded into an options object),
+  # update the calls in other files, tests included, or undo the fix.
+  update_callers: true
+  test_directories: [tests, test]
+  # Directories never fixed. Tests are not fixed so they can check that fixes keep
+  # behaviour; they are only searched for callers when update_callers is on.
+  excluded_directories:
+    - .git
+    - .venv
+    - venv
+    - node_modules
+    - __pycache__
+    - .scannerwork
+    - tests
+    - test
+  languages:
+    .py: python
+    .js: javascript
+    .mjs: javascript
+    .cjs: javascript
+
+evaluation:
+  # SonarQube is used only here, to measure the project before and after the fix.
+  sonar_exclusions: "**/tests/**,**/test/**"

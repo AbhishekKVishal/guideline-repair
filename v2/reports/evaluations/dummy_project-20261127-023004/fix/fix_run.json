@@ -1,0 +1,1405 @@
+{
+  "project": "dummy_project-20261127-023004",
+  "started": "2026-11-27T02:30:45",
+  "report_dir": "C:\\Projects\\Course projecs\\Applications of NLP\\Project\\v2\\reports\\evaluations\\dummy_project-20261127-023004\\fix",
+  "seconds": 472.9,
+  "tests_before": true,
+  "tests_after": true,
+  "status_counts": {
+    "no_issues": 1,
+    "fixed": 8
+  },
+  "model_issues": 25,
+  "llm_issues": 33,
+  "linter_issues": 68,
+  "linter_issues_remaining": 0,
+  "caller_updates": [
+    "tests/web.test.js"
+  ],
+  "usage": {
+    "calls": 19,
+    "prompt_tokens": 26944,
+    "output_tokens": 77826,
+    "seconds": 426.96974140033126,
+    "cached_calls": 9
+  },
+  "files": [
+    {
+      "path": "inventory/__init__.py",
+      "language": "python",
+      "status": "no_issues",
+      "model_issues": [],
+      "llm_issues": [],
+      "linter_issues": [],
+      "remaining_issues": [],
+      "attempts": 0,
+      "rounds": [],
+      "rejections": [],
+      "signature_changes": [],
+      "caller_updates": [],
+      "usage": {
+        "calls": 1,
+        "prompt_tokens": 233,
+        "output_tokens": 230,
+        "seconds": 0.0,
+        "cached_calls": 1
+      },
+      "note": ""
+    },
+    {
+      "path": "inventory/catalog.py",
+      "language": "python",
+      "status": "fixed",
+      "model_issues": [
+        {
+          "rule_id": "python:S1172",
+          "message": "Unused function parameters should be removed",
+          "source": "model",
+          "line": 20,
+          "end_line": 27,
+          "symbol": "Catalog.add_product",
+          "confidence": 0.806
+        },
+        {
+          "rule_id": "python:S100",
+          "message": "Method names should comply with a naming convention",
+          "source": "model",
+          "line": 29,
+          "end_line": 32,
+          "symbol": "Catalog.get",
+          "confidence": 0.654
+        },
+        {
+          "rule_id": "python:S100",
+          "message": "Method names should comply with a naming convention",
+          "source": "model",
+          "line": 34,
+          "end_line": 37,
+          "symbol": "Catalog.remove",
+          "confidence": 0.503
+        },
+        {
+          "rule_id": "python:S100",
+          "message": "Method names should comply with a naming convention",
+          "source": "model",
+          "line": 39,
+          "end_line": 46,
+          "symbol": "Catalog.restock",
+          "confidence": 0.758
+        },
+        {
+          "rule_id": "python:S100",
+          "message": "Method names should comply with a naming convention",
+          "source": "model",
+          "line": 48,
+          "end_line": 57,
+          "symbol": "Catalog.search",
+          "confidence": 0.606
+        },
+        {
+          "rule_id": "python:S117",
+          "message": "Local variable and function parameter names should comply with a naming convention",
+          "source": "model",
+          "line": 48,
+          "end_line": 57,
+          "symbol": "Catalog.search",
+          "confidence": 0.625
+        },
+        {
+          "rule_id": "python:S1763",
+          "message": "All code should be reachable",
+          "source": "model",
+          "line": 48,
+          "end_line": 57,
+          "symbol": "Catalog.search",
+          "confidence": 0.569
+        },
+        {
+          "rule_id": "python:S100",
+          "message": "Method names should comply with a naming convention",
+          "source": "model",
+          "line": 59,
+          "end_line": 65,
+          "symbol": "Catalog.low_stock",
+          "confidence": 0.581
+        }
+      ],
+      "llm_issues": [
+        {
+          "rule_id": "python:S117",
+          "message": "Local variable 'newProduct' should follow snake_case naming convention.",
+          "source": "llm",
+          "line": 25,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S1192",
+          "message": "Define a constant instead of duplicating the literal 'unknown product: ' 3 times.",
+          "source": "llm",
+          "line": 31,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S117",
+          "message": "Local variable 'productItem' should follow snake_case naming convention.",
+          "source": "llm",
+          "line": 44,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S1066",
+          "message": "Merge collapsible 'if' statements.",
+          "source": "llm",
+          "line": 53,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S125",
+          "message": "Remove this commented out code.",
+          "source": "llm",
+          "line": 56,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S1481",
+          "message": "Remove the unused local variable 'count'.",
+          "source": "llm",
+          "line": 60,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S117",
+          "message": "Local variable 'lowItems' should follow snake_case naming convention.",
+          "source": "llm",
+          "line": 61,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        }
+      ],
+      "linter_issues": [
+        {
+          "rule_id": "ruff:N806",
+          "message": "Variable `newProduct` in function should be lowercase",
+          "source": "linter",
+          "line": 25,
+          "end_line": 25,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:N806",
+          "message": "Variable `productItem` in function should be lowercase",
+          "source": "linter",
+          "line": 44,
+          "end_line": 44,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:N803",
+          "message": "Argument name `maxPrice` should be lowercase",
+          "source": "linter",
+          "line": 48,
+          "end_line": 48,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:N806",
+          "message": "Variable `lowerText` in function should be lowercase",
+          "source": "linter",
+          "line": 50,
+          "end_line": 50,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:SIM102",
+          "message": "Use a single `if` statement instead of nested `if` statements",
+          "source": "linter",
+          "line": 52,
+          "end_line": 54,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:SIM102",
+          "message": "Use a single `if` statement instead of nested `if` statements",
+          "source": "linter",
+          "line": 53,
+          "end_line": 54,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:ERA001",
+          "message": "Found commented-out code",
+          "source": "linter",
+          "line": 56,
+          "end_line": 56,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:F841",
+          "message": "Local variable `count` is assigned to but never used",
+          "source": "linter",
+          "line": 60,
+          "end_line": 60,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:N806",
+          "message": "Variable `lowItems` in function should be lowercase",
+          "source": "linter",
+          "line": 61,
+          "end_line": 61,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:E713",
+          "message": "Test for membership should be `not in`",
+          "source": "linter",
+          "line": 70,
+          "end_line": 70,
+          "symbol": "",
+          "confidence": null
+        }
+      ],
+      "remaining_issues": [],
+      "attempts": 1,
+      "rounds": [
+        0
+      ],
+      "rejections": [],
+      "signature_changes": [
+        "Catalog.search(self, text, category, maxPrice) -> Catalog.search(self, text, category, max_price)"
+      ],
+      "caller_updates": [],
+      "usage": {
+        "calls": 2,
+        "prompt_tokens": 3417,
+        "output_tokens": 6334,
+        "seconds": 24.597495200112462,
+        "cached_calls": 1
+      },
+      "note": ""
+    },
+    {
+      "path": "inventory/orders.py",
+      "language": "python",
+      "status": "fixed",
+      "model_issues": [
+        {
+          "rule_id": "python:S112",
+          "message": "\"Exception\" and \"BaseException\" should not be raised",
+          "source": "model",
+          "line": 22,
+          "end_line": 62,
+          "symbol": "OrderProcessor.place_order",
+          "confidence": 0.566
+        },
+        {
+          "rule_id": "python:S1172",
+          "message": "Unused function parameters should be removed",
+          "source": "model",
+          "line": 22,
+          "end_line": 62,
+          "symbol": "OrderProcessor.place_order",
+          "confidence": 0.585
+        },
+        {
+          "rule_id": "python:S3776",
+          "message": "Cognitive Complexity of functions should not be too high",
+          "source": "model",
+          "line": 22,
+          "end_line": 62,
+          "symbol": "OrderProcessor.place_order",
+          "confidence": 0.992
+        },
+        {
+          "rule_id": "python:S1542",
+          "message": "Function names should comply with a naming convention",
+          "source": "model",
+          "line": 64,
+          "end_line": 77,
+          "symbol": "OrderProcessor.cancel",
+          "confidence": 0.679
+        },
+        {
+          "rule_id": "python:S5754",
+          "message": "\"SystemExit\" should be re-raised",
+          "source": "model",
+          "line": 64,
+          "end_line": 77,
+          "symbol": "OrderProcessor.cancel",
+          "confidence": 1.0
+        }
+      ],
+      "llm_issues": [
+        {
+          "rule_id": "python:S1172",
+          "message": "Remove the unused function parameter 'notes'.",
+          "source": "llm",
+          "line": 20,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S5706",
+          "message": "Do not use bare 'except'; specify the exception type to catch.",
+          "source": "llm",
+          "line": 60,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S1066",
+          "message": "Merge this 'if' statement with the enclosing one.",
+          "source": "llm",
+          "line": 74,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S117",
+          "message": "Rename variable 'Result' to comply with the snake_case naming convention.",
+          "source": "llm",
+          "line": 80,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        }
+      ],
+      "linter_issues": [
+        {
+          "rule_id": "ruff:ARG002",
+          "message": "Unused method argument: `notes`",
+          "source": "linter",
+          "line": 22,
+          "end_line": 22,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:C901",
+          "message": "`place_order` is too complex (15 > 10)",
+          "source": "linter",
+          "line": 22,
+          "end_line": 22,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:TRY002",
+          "message": "Create your own exception",
+          "source": "linter",
+          "line": 24,
+          "end_line": 24,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:E722",
+          "message": "Do not use bare `except`",
+          "source": "linter",
+          "line": 67,
+          "end_line": 67,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:SIM102",
+          "message": "Use a single `if` statement instead of nested `if` statements",
+          "source": "linter",
+          "line": 81,
+          "end_line": 82,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:N806",
+          "message": "Variable `Result` in function should be lowercase",
+          "source": "linter",
+          "line": 88,
+          "end_line": 88,
+          "symbol": "",
+          "confidence": null
+        }
+      ],
+      "remaining_issues": [],
+      "attempts": 1,
+      "rounds": [
+        0
+      ],
+      "rejections": [],
+      "signature_changes": [
+        "OrderProcessor.place_order(self, order_id, customer, items, coupon, express, notes) -> OrderProcessor.place_order(self, order_id, customer, items, coupon, express)"
+      ],
+      "caller_updates": [],
+      "usage": {
+        "calls": 3,
+        "prompt_tokens": 6221,
+        "output_tokens": 10304,
+        "seconds": 56.82361790002324,
+        "cached_calls": 1
+      },
+      "note": ""
+    },
+    {
+      "path": "inventory/pricing.py",
+      "language": "python",
+      "status": "fixed",
+      "model_issues": [
+        {
+          "rule_id": "python:S905",
+          "message": "Non-empty statements should change control flow or have at least one side-effect",
+          "source": "model",
+          "line": 6,
+          "end_line": 13,
+          "symbol": "calculate_price",
+          "confidence": 0.802
+        },
+        {
+          "rule_id": "python:S1134",
+          "message": "Track uses of \"FIXME\" tags",
+          "source": "model",
+          "line": 16,
+          "end_line": 31,
+          "symbol": "shipping_cost",
+          "confidence": 0.962
+        },
+        {
+          "rule_id": "python:S1135",
+          "message": "Track uses of \"TODO\" tags",
+          "source": "model",
+          "line": 16,
+          "end_line": 31,
+          "symbol": "shipping_cost",
+          "confidence": 0.997
+        },
+        {
+          "rule_id": "python:S1172",
+          "message": "Unused function parameters should be removed",
+          "source": "model",
+          "line": 16,
+          "end_line": 31,
+          "symbol": "shipping_cost",
+          "confidence": 0.612
+        },
+        {
+          "rule_id": "python:S1244",
+          "message": "Floating point numbers should not be tested for equality",
+          "source": "model",
+          "line": 16,
+          "end_line": 31,
+          "symbol": "shipping_cost",
+          "confidence": 0.547
+        },
+        {
+          "rule_id": "python:S905",
+          "message": "Non-empty statements should change control flow or have at least one side-effect",
+          "source": "model",
+          "line": 43,
+          "end_line": 51,
+          "symbol": "bulk_discount",
+          "confidence": 0.68
+        }
+      ],
+      "llm_issues": [
+        {
+          "rule_id": "python:S117",
+          "message": "Rename variable 'taxRate' to match the snake_case naming convention.",
+          "source": "llm",
+          "line": 10,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S1871",
+          "message": "This branch has the same implementation as the branch on line 19.",
+          "source": "llm",
+          "line": 23,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S1871",
+          "message": "This branch has the same implementation as the branch on line 54.",
+          "source": "llm",
+          "line": 56,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        }
+      ],
+      "linter_issues": [
+        {
+          "rule_id": "ruff:N806",
+          "message": "Variable `taxRate` in function should be lowercase",
+          "source": "linter",
+          "line": 10,
+          "end_line": 10,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:FIX002",
+          "message": "Line contains TODO, consider resolving the issue",
+          "source": "linter",
+          "line": 17,
+          "end_line": 17,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:SIM114",
+          "message": "Combine `if` branches using logical `or` operator",
+          "source": "linter",
+          "line": 18,
+          "end_line": 27,
+          "symbol": "",
+          "confidence": null
+        }
+      ],
+      "remaining_issues": [],
+      "attempts": 1,
+      "rounds": [
+        0
+      ],
+      "rejections": [],
+      "signature_changes": [],
+      "caller_updates": [],
+      "usage": {
+        "calls": 2,
+        "prompt_tokens": 3101,
+        "output_tokens": 5790,
+        "seconds": 27.34631809988059,
+        "cached_calls": 1
+      },
+      "note": ""
+    },
+    {
+      "path": "inventory/reports.py",
+      "language": "python",
+      "status": "fixed",
+      "model_issues": [
+        {
+          "rule_id": "python:S5806",
+          "message": "Builtins should not be shadowed by local variables",
+          "source": "model",
+          "line": 8,
+          "end_line": 28,
+          "symbol": "sales_summary",
+          "confidence": 0.425
+        },
+        {
+          "rule_id": "python:S108",
+          "message": "Nested blocks of code should not be left empty",
+          "source": "model",
+          "line": 31,
+          "end_line": 46,
+          "symbol": "stock_report",
+          "confidence": 0.989
+        },
+        {
+          "rule_id": "python:S1481",
+          "message": "Unused local variables should be removed",
+          "source": "model",
+          "line": 31,
+          "end_line": 46,
+          "symbol": "stock_report",
+          "confidence": 0.582
+        },
+        {
+          "rule_id": "python:S5754",
+          "message": "\"SystemExit\" should be re-raised",
+          "source": "model",
+          "line": 31,
+          "end_line": 46,
+          "symbol": "stock_report",
+          "confidence": 0.166
+        },
+        {
+          "rule_id": "python:S5799",
+          "message": "Implicit string and byte concatenations should not be confusing",
+          "source": "model",
+          "line": 74,
+          "end_line": 81,
+          "symbol": "order_status_text",
+          "confidence": 0.626
+        }
+      ],
+      "llm_issues": [
+        {
+          "rule_id": "python:S1128",
+          "message": "Remove the unused import 'os'.",
+          "source": "llm",
+          "line": 4,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S1128",
+          "message": "Remove the unused import 'sys'.",
+          "source": "llm",
+          "line": 5,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S117",
+          "message": "Rename variable 'byCustomer' to match the snake_case naming convention.",
+          "source": "llm",
+          "line": 11,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S2486",
+          "message": "Generic exceptions should not be ignored.",
+          "source": "llm",
+          "line": 44,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S125",
+          "message": "Remove this commented-out code.",
+          "source": "llm",
+          "line": 62,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S1125",
+          "message": "Remove the redundant comparison to 'True'.",
+          "source": "llm",
+          "line": 67,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S1192",
+          "message": "Define a constant instead of duplicating this literal 'Order ' 4 times.",
+          "source": "llm",
+          "line": 76,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        }
+      ],
+      "linter_issues": [
+        {
+          "rule_id": "ruff:F401",
+          "message": "`os` imported but unused",
+          "source": "linter",
+          "line": 4,
+          "end_line": 4,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:F401",
+          "message": "`sys` imported but unused",
+          "source": "linter",
+          "line": 5,
+          "end_line": 5,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:N806",
+          "message": "Variable `byCustomer` in function should be lowercase",
+          "source": "linter",
+          "line": 11,
+          "end_line": 11,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:BLE001",
+          "message": "Do not catch blind exception: `Exception`",
+          "source": "linter",
+          "line": 44,
+          "end_line": 44,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:S110",
+          "message": "`try`-`except`-`pass` detected, consider logging the exception",
+          "source": "linter",
+          "line": 44,
+          "end_line": 45,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:ERA001",
+          "message": "Found commented-out code",
+          "source": "linter",
+          "line": 62,
+          "end_line": 62,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:E712",
+          "message": "Avoid equality comparisons to `True`; use `customer.get(\"vip\"):` for truth checks",
+          "source": "linter",
+          "line": 67,
+          "end_line": 67,
+          "symbol": "",
+          "confidence": null
+        }
+      ],
+      "remaining_issues": [],
+      "attempts": 1,
+      "rounds": [
+        0
+      ],
+      "rejections": [],
+      "signature_changes": [],
+      "caller_updates": [],
+      "usage": {
+        "calls": 2,
+        "prompt_tokens": 3433,
+        "output_tokens": 8178,
+        "seconds": 37.2845189999789,
+        "cached_calls": 1
+      },
+      "note": ""
+    },
+    {
+      "path": "inventory/validation.py",
+      "language": "python",
+      "status": "fixed",
+      "model_issues": [
+        {
+          "rule_id": "python:S1763",
+          "message": "All code should be reachable",
+          "source": "model",
+          "line": 23,
+          "end_line": 30,
+          "symbol": "parse_quantity",
+          "confidence": 0.611
+        }
+      ],
+      "llm_issues": [
+        {
+          "rule_id": "python:S1066",
+          "message": "Merge this if statement with the enclosing one.",
+          "source": "llm",
+          "line": 18,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S117",
+          "message": "Rename variable 'Sku' to match the naming convention for local variables.",
+          "source": "llm",
+          "line": 34,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S1481",
+          "message": "Remove the unused local variable 'unused_length'.",
+          "source": "llm",
+          "line": 44,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        }
+      ],
+      "linter_issues": [
+        {
+          "rule_id": "ruff:SIM102",
+          "message": "Use a single `if` statement instead of nested `if` statements",
+          "source": "linter",
+          "line": 17,
+          "end_line": 18,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:B904",
+          "message": "Within an `except` clause, raise exceptions with `raise ... from err` or `raise ... from None` to distinguish them from errors in exception handling",
+          "source": "linter",
+          "line": 27,
+          "end_line": 27,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:N806",
+          "message": "Variable `Sku` in function should be lowercase",
+          "source": "linter",
+          "line": 34,
+          "end_line": 34,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:N806",
+          "message": "Variable `Sku` in function should be lowercase",
+          "source": "linter",
+          "line": 35,
+          "end_line": 35,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:RET504",
+          "message": "Unnecessary assignment to `Sku` before `return` statement",
+          "source": "linter",
+          "line": 36,
+          "end_line": 36,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:F841",
+          "message": "Local variable `unused_length` is assigned to but never used",
+          "source": "linter",
+          "line": 44,
+          "end_line": 44,
+          "symbol": "",
+          "confidence": null
+        }
+      ],
+      "remaining_issues": [],
+      "attempts": 1,
+      "rounds": [
+        0
+      ],
+      "rejections": [],
+      "signature_changes": [],
+      "caller_updates": [],
+      "usage": {
+        "calls": 2,
+        "prompt_tokens": 1999,
+        "output_tokens": 5953,
+        "seconds": 23.993685699999332,
+        "cached_calls": 1
+      },
+      "note": ""
+    },
+    {
+      "path": "web/cart.js",
+      "language": "javascript",
+      "status": "fixed",
+      "model_issues": [],
+      "llm_issues": [
+        {
+          "rule_id": "javascript:S1126",
+          "message": "Return of boolean literal should be simplified by returning the condition directly.",
+          "source": "llm",
+          "line": 50,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "javascript:S1488",
+          "message": "Immediately return this expression instead of assigning it to the temporary variable 'result'.",
+          "source": "llm",
+          "line": 62,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        }
+      ],
+      "linter_issues": [
+        {
+          "rule_id": "eslint:no-var",
+          "message": "Unexpected var, use let or const instead.",
+          "source": "linter",
+          "line": 3,
+          "end_line": 3,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:no-var",
+          "message": "Unexpected var, use let or const instead.",
+          "source": "linter",
+          "line": 10,
+          "end_line": 10,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:@typescript-eslint/prefer-for-of",
+          "message": "Expected a `for-of` loop instead of a `for` loop with this simple iteration.",
+          "source": "linter",
+          "line": 11,
+          "end_line": 15,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:no-var",
+          "message": "Unexpected var, use let or const instead.",
+          "source": "linter",
+          "line": 11,
+          "end_line": 11,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:eqeqeq",
+          "message": "Expected '===' and instead saw '=='.",
+          "source": "linter",
+          "line": 12,
+          "end_line": 12,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:eqeqeq",
+          "message": "Expected '!==' and instead saw '!='.",
+          "source": "linter",
+          "line": 16,
+          "end_line": 16,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:no-var",
+          "message": "Unexpected var, use let or const instead.",
+          "source": "linter",
+          "line": 25,
+          "end_line": 25,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:no-unused-vars",
+          "message": "'removed' is assigned a value but never used.",
+          "source": "linter",
+          "line": 26,
+          "end_line": 26,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:no-var",
+          "message": "Unexpected var, use let or const instead.",
+          "source": "linter",
+          "line": 26,
+          "end_line": 26,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:no-var",
+          "message": "Unexpected var, use let or const instead.",
+          "source": "linter",
+          "line": 27,
+          "end_line": 27,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:no-var",
+          "message": "Unexpected var, use let or const instead.",
+          "source": "linter",
+          "line": 40,
+          "end_line": 40,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:eqeqeq",
+          "message": "Expected '===' and instead saw '=='.",
+          "source": "linter",
+          "line": 44,
+          "end_line": 44,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:no-nested-ternary",
+          "message": "Do not nest ternary expressions.",
+          "source": "linter",
+          "line": 44,
+          "end_line": 44,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:no-var",
+          "message": "Unexpected var, use let or const instead.",
+          "source": "linter",
+          "line": 44,
+          "end_line": 44,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:sonarjs/no-nested-conditional",
+          "message": "Extract this nested ternary operation into an independent statement.",
+          "source": "linter",
+          "line": 44,
+          "end_line": 44,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:no-var",
+          "message": "Unexpected var, use let or const instead.",
+          "source": "linter",
+          "line": 45,
+          "end_line": 45,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:sonarjs/prefer-single-boolean-return",
+          "message": "Replace this if-then-else flow by a single return statement.",
+          "source": "linter",
+          "line": 50,
+          "end_line": 54,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:sonarjs/prefer-immediate-return",
+          "message": "Immediately return this expression instead of assigning it to the temporary variable \"result\".",
+          "source": "linter",
+          "line": 62,
+          "end_line": 62,
+          "symbol": "",
+          "confidence": null
+        }
+      ],
+      "remaining_issues": [],
+      "attempts": 1,
+      "rounds": [
+        0
+      ],
+      "rejections": [],
+      "signature_changes": [],
+      "caller_updates": [],
+      "usage": {
+        "calls": 2,
+        "prompt_tokens": 2588,
+        "output_tokens": 5458,
+        "seconds": 26.11795959994197,
+        "cached_calls": 1
+      },
+      "note": ""
+    },
+    {
+      "path": "web/checkout.js",
+      "language": "javascript",
+      "status": "fixed",
+      "model_issues": [],
+      "llm_issues": [
+        {
+          "rule_id": "sonarjs:S1066",
+          "message": "Merge this if statement with the nested one.",
+          "source": "llm",
+          "line": 11,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:max-params",
+          "message": "Function 'shippingOption' has 8 parameters, which exceeds the default limit.",
+          "source": "llm",
+          "line": 18,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "sonarjs:S1192",
+          "message": "Define a constant instead of duplicating this literal 'payment pending' 3 times.",
+          "source": "llm",
+          "line": 59,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:no-empty",
+          "message": "Empty catch block statement.",
+          "source": "llm",
+          "line": 61,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:no-var",
+          "message": "Unexpected var, use let or const instead.",
+          "source": "llm",
+          "line": 67,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:eqeqeq",
+          "message": "Expected '!==' and instead saw '!='.",
+          "source": "llm",
+          "line": 70,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        }
+      ],
+      "linter_issues": [
+        {
+          "rule_id": "eslint:no-throw-literal",
+          "message": "Expected an error object to be thrown.",
+          "source": "linter",
+          "line": 6,
+          "end_line": 6,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:sonarjs/no-collapsible-if",
+          "message": "Merge this if statement with the nested one.",
+          "source": "linter",
+          "line": 11,
+          "end_line": 11,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:max-params",
+          "message": "Function 'shippingOption' has too many parameters (8). Maximum allowed is 7.",
+          "source": "linter",
+          "line": 19,
+          "end_line": 19,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:sonarjs/cognitive-complexity",
+          "message": "Refactor this function to reduce its Cognitive Complexity from 21 to the 15 allowed.",
+          "source": "linter",
+          "line": 19,
+          "end_line": 19,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:no-lonely-if",
+          "message": "Unexpected if as the only statement in an else block.",
+          "source": "linter",
+          "line": 25,
+          "end_line": 29,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:no-lonely-if",
+          "message": "Unexpected if as the only statement in an else block.",
+          "source": "linter",
+          "line": 32,
+          "end_line": 38,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:sonarjs/no-redundant-assignments",
+          "message": "Review this redundant assignment: \"cost\" already holds the assigned value along all execution paths.",
+          "source": "linter",
+          "line": 33,
+          "end_line": 33,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:sonarjs/no-duplicate-string",
+          "message": "Define a constant instead of duplicating this literal 3 times.",
+          "source": "linter",
+          "line": 60,
+          "end_line": 60,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:no-empty",
+          "message": "Empty block statement.",
+          "source": "linter",
+          "line": 63,
+          "end_line": 64,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:no-unused-vars",
+          "message": "'error' is defined but never used.",
+          "source": "linter",
+          "line": 63,
+          "end_line": 63,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:sonarjs/no-ignored-exceptions",
+          "message": "Handle this exception or don't catch it at all.",
+          "source": "linter",
+          "line": 63,
+          "end_line": 64,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:no-var",
+          "message": "Unexpected var, use let or const instead.",
+          "source": "linter",
+          "line": 69,
+          "end_line": 69,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:unicorn/prefer-single-call",
+          "message": "Do not call `Array#push()` multiple times.",
+          "source": "linter",
+          "line": 71,
+          "end_line": 71,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:eqeqeq",
+          "message": "Expected '!==' and instead saw '!='.",
+          "source": "linter",
+          "line": 72,
+          "end_line": 72,
+          "symbol": "",
+          "confidence": null
+        }
+      ],
+      "remaining_issues": [],
+      "attempts": 1,
+      "rounds": [
+        0
+      ],
+      "rejections": [],
+      "signature_changes": [
+        "shippingOption(order, address, express, weekend, member, fragile, insured, signature) -> shippingOption(order, address, options = {}, ...rest)"
+      ],
+      "caller_updates": [
+        "tests/web.test.js"
+      ],
+      "usage": {
+        "calls": 3,
+        "prompt_tokens": 4581,
+        "output_tokens": 32955,
+        "seconds": 223.03620060021058,
+        "cached_calls": 1
+      },
+      "note": ""
+    },
+    {
+      "path": "web/format.js",
+      "language": "javascript",
+      "status": "fixed",
+      "model_issues": [],
+      "llm_issues": [
+        {
+          "rule_id": "javascript:S125",
+          "message": "Remove this commented out code.",
+          "source": "llm",
+          "line": 26,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        }
+      ],
+      "linter_issues": [
+        {
+          "rule_id": "eslint:no-unused-vars",
+          "message": "'weekday' is assigned a value but never used.",
+          "source": "linter",
+          "line": 14,
+          "end_line": 14,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:sonarjs/no-dead-store",
+          "message": "Remove this useless assignment to variable \"weekday\".",
+          "source": "linter",
+          "line": 14,
+          "end_line": 14,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:@typescript-eslint/prefer-optional-chain",
+          "message": "Prefer using an optional chain expression instead, as it's more concise and easier to read.",
+          "source": "linter",
+          "line": 19,
+          "end_line": 19,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:sonarjs/no-commented-code",
+          "message": "Remove this commented out code.",
+          "source": "linter",
+          "line": 26,
+          "end_line": 26,
+          "symbol": "",
+          "confidence": null
+        }
+      ],
+      "remaining_issues": [],
+      "attempts": 1,
+      "rounds": [
+        0
+      ],
+      "rejections": [],
+      "signature_changes": [],
+      "caller_updates": [],
+      "usage": {
+        "calls": 2,
+        "prompt_tokens": 1371,
+        "output_tokens": 2624,
+        "seconds": 7.76994530018419,
+        "cached_calls": 1
+      },
+      "note": ""
+    }
+  ]
+}

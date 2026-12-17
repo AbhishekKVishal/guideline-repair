@@ -1,0 +1,144 @@
+[
+  {
+    "project": "click",
+    "releases_in_dataset": 16,
+    "releases_used": 16,
+    "releases_censored": 3,
+    "commits_missing_from_mirror": 0,
+    "issue_observations": 2246,
+    "issue_lineages": 251,
+    "function_level_findings": 245,
+    "functions": 242,
+    "positive_rate": 0.2857,
+    "disappearance_kinds": {
+      "survived": 175,
+      "file_removed": 47,
+      "fixed_in_place": 16,
+      "function_removed": 7
+    }
+  },
+  {
+    "project": "jinja",
+    "releases_in_dataset": 15,
+    "releases_used": 15,
+    "releases_censored": 3,
+    "commits_missing_from_mirror": 0,
+    "issue_observations": 3175,
+    "issue_lineages": 374,
+    "function_level_findings": 357,
+    "functions": 337,
+    "positive_rate": 0.1709,
+    "disappearance_kinds": {
+      "survived": 296,
+      "fixed_in_place": 29,
+      "file_removed": 27,
+      "function_removed": 5
+    }
+  },
+  {
+    "project": "requests",
+    "releases_in_dataset": 8,
+    "releases_used": 8,
+    "releases_censored": 3,
+    "commits_missing_from_mirror": 0,
+    "issue_observations": 555,
+    "issue_lineages": 122,
+    "function_level_findings": 119,
+    "functions": 112,
+    "positive_rate": 0.1008,
+    "disappearance_kinds": {
+      "survived": 107,
+      "fixed_in_place": 12
+    }
+  },
+  {
+    "project": "cookiecutter",
+    "releases_in_dataset": 28,
+    "releases_used": 28,
+    "releases_censored": 3,
+    "commits_missing_from_mirror": 0,
+    "issue_observations": 1297,
+    "issue_lineages": 199,
+    "function_level_findings": 194,
+    "functions": 170,
+    "positive_rate": 0.4588,
+    "disappearance_kinds": {
+      "survived": 105,
+      "file_removed": 36,
+      "function_removed": 34,
+      "fixed_in_place": 19
+    }
+  },
+  {
+    "project": "seaborn",
+    "releases_in_dataset": 24,
+    "releases_used": 24,
+    "releases_censored": 3,
+    "commits_missing_from_mirror": 0,
+    "issue_observations": 7421,
+    "issue_lineages": 1201,
+    "function_level_findings": 1035,
+    "functions": 842,
+    "positive_rate": 0.2647,
+    "disappearance_kinds": {
+      "survived": 761,
+      "function_removed": 135,
+      "fixed_in_place": 109,
+      "file_removed": 30
+    }
+  },
+  {
+    "project": "django-rest-framework",
+    "releases_in_dataset": 17,
+    "releases_used": 17,
+    "releases_censored": 3,
+    "commits_missing_from_mirror": 0,
+    "issue_observations": 6534,
+    "issue_lineages": 638,
+    "function_level_findings": 565,
+    "functions": 521,
+    "positive_rate": 0.0761,
+    "disappearance_kinds": {
+      "survived": 522,
+      "function_removed": 22,
+      "fixed_in_place": 20,
+      "file_removed": 1
+    }
+  },
+  {
+    "project": "scrapy",
+    "releases_in_dataset": 35,
+    "releases_used": 35,
+    "releases_censored": 3,
+    "commits_missing_from_mirror": 0,
+    "issue_observations": 24598,
+    "issue_lineages": 2126,
+    "function_level_findings": 1908,
+    "functions": 1723,
+    "positive_rate": 0.468,
+    "disappearance_kinds": {
+      "survived": 1015,
+      "function_removed": 361,
+      "file_removed": 329,
+      "fixed_in_place": 203
+    }
+  },
+  {
+    "project": "poetry",
+    "releases_in_dataset": 93,
+    "releases_used": 93,
+    "releases_censored": 3,
+    "commits_missing_from_mirror": 0,
+    "issue_observations": 20781,
+    "issue_lineages": 857,
+    "function_level_findings": 808,
+    "functions": 783,
+    "positive_rate": 0.1819,
+    "disappearance_kinds": {
+      "survived": 661,
+      "fixed_in_place": 55,
+      "file_removed": 53,
+      "function_removed": 39
+    }
+  }
+]

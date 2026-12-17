@@ -1,0 +1,1583 @@
+{
+  "project": "dummy_project_3-20261128-011052",
+  "started": "2026-11-28T01:11:31",
+  "report_dir": "C:\\Projects\\Course projecs\\Applications of NLP\\Project\\v2\\reports\\evaluations\\dummy_project_3-20261128-011052\\fix",
+  "seconds": 1128.4,
+  "tests_before": true,
+  "tests_after": true,
+  "status_counts": {
+    "no_issues": 1,
+    "fixed": 9
+  },
+  "model_issues": 11,
+  "llm_issues": 43,
+  "linter_issues": 89,
+  "linter_issues_remaining": 0,
+  "caller_updates": [
+    "tests/test_tickets.py"
+  ],
+  "usage": {
+    "calls": 22,
+    "prompt_tokens": 37295,
+    "output_tokens": 150008,
+    "seconds": 1053.5237277001143,
+    "cached_calls": 0
+  },
+  "files": [
+    {
+      "path": "tickets/__init__.py",
+      "language": "python",
+      "status": "no_issues",
+      "model_issues": [],
+      "llm_issues": [],
+      "linter_issues": [],
+      "remaining_issues": [],
+      "attempts": 0,
+      "rounds": [],
+      "rejections": [],
+      "signature_changes": [],
+      "caller_updates": [],
+      "usage": {
+        "calls": 1,
+        "prompt_tokens": 336,
+        "output_tokens": 141,
+        "seconds": 3.1488110998179764,
+        "cached_calls": 0
+      },
+      "note": ""
+    },
+    {
+      "path": "tickets/accounts.py",
+      "language": "python",
+      "status": "fixed",
+      "model_issues": [
+        {
+          "rule_id": "python:S1172",
+          "message": "Unused function parameters should be removed",
+          "source": "model",
+          "line": 22,
+          "end_line": 35,
+          "symbol": "Accounts.register",
+          "confidence": 0.555
+        },
+        {
+          "rule_id": "python:S1172",
+          "message": "Unused function parameters should be removed",
+          "source": "model",
+          "line": 37,
+          "end_line": 43,
+          "symbol": "Accounts.login",
+          "confidence": 0.827
+        },
+        {
+          "rule_id": "python:S1172",
+          "message": "Unused function parameters should be removed",
+          "source": "model",
+          "line": 61,
+          "end_line": 66,
+          "symbol": "Accounts.finish_reset",
+          "confidence": 0.651
+        }
+      ],
+      "llm_issues": [
+        {
+          "rule_id": "python:S2068",
+          "message": "Hard-coded credentials should not be stored in source code.",
+          "source": "llm",
+          "line": 9,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S4790",
+          "message": "SHA-1 is a weak cryptographic hash function and should not be used for hashing passwords.",
+          "source": "llm",
+          "line": 27,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S4790",
+          "message": "SHA-1 is a weak cryptographic hash function and should not be used for hashing passwords.",
+          "source": "llm",
+          "line": 33,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S2245",
+          "message": "Pseudorandom number generators should not be used to generate security-sensitive tokens such as reset codes.",
+          "source": "llm",
+          "line": 49,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S4790",
+          "message": "SHA-1 is a weak cryptographic hash function and should not be used for hashing passwords.",
+          "source": "llm",
+          "line": 56,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        }
+      ],
+      "linter_issues": [
+        {
+          "rule_id": "ruff:S105",
+          "message": "Possible hardcoded password assigned to: \"SMTP_PASSWORD\"",
+          "source": "linter",
+          "line": 9,
+          "end_line": 9,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:S324",
+          "message": "Probable use of insecure hash functions in `hashlib`: `sha1`",
+          "source": "linter",
+          "line": 32,
+          "end_line": 32,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:S324",
+          "message": "Probable use of insecure hash functions in `hashlib`: `sha1`",
+          "source": "linter",
+          "line": 39,
+          "end_line": 39,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:S311",
+          "message": "Standard pseudo-random generators are not suitable for cryptographic purposes",
+          "source": "linter",
+          "line": 57,
+          "end_line": 57,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:S324",
+          "message": "Probable use of insecure hash functions in `hashlib`: `sha1`",
+          "source": "linter",
+          "line": 64,
+          "end_line": 64,
+          "symbol": "",
+          "confidence": null
+        }
+      ],
+      "remaining_issues": [],
+      "attempts": 1,
+      "rounds": [
+        0
+      ],
+      "rejections": [],
+      "signature_changes": [],
+      "caller_updates": [],
+      "usage": {
+        "calls": 2,
+        "prompt_tokens": 3106,
+        "output_tokens": 18921,
+        "seconds": 137.64855380007066,
+        "cached_calls": 0
+      },
+      "note": ""
+    },
+    {
+      "path": "tickets/events.py",
+      "language": "python",
+      "status": "fixed",
+      "model_issues": [
+        {
+          "rule_id": "python:S112",
+          "message": "\"Exception\" and \"BaseException\" should not be raised",
+          "source": "model",
+          "line": 56,
+          "end_line": 60,
+          "symbol": "parse_day",
+          "confidence": 0.988
+        }
+      ],
+      "llm_issues": [
+        {
+          "rule_id": "python:S1542",
+          "message": "Rename function 'isWeekend' to follow snake_case naming convention.",
+          "source": "llm",
+          "line": 23,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S1066",
+          "message": "Merge this 'if' statement with the nested 'if' statement.",
+          "source": "llm",
+          "line": 40,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S1066",
+          "message": "Merge this 'if' statement with the nested 'if' statement.",
+          "source": "llm",
+          "line": 66,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        }
+      ],
+      "linter_issues": [
+        {
+          "rule_id": "ruff:A002",
+          "message": "Function argument `id` is shadowing a Python builtin",
+          "source": "linter",
+          "line": 9,
+          "end_line": 9,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S116",
+          "message": "an instance attribute `self.x = ...` whose name does not match ^[_a-z][_a-z0-9]*$",
+          "source": "linter",
+          "line": 15,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S100",
+          "message": "a method whose name does not match ^[a-z_][a-z0-9_]*$ (e.g. camelCase), in a class without a base class",
+          "source": "linter",
+          "line": 23,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:N802",
+          "message": "Function name `isWeekend` should be lowercase",
+          "source": "linter",
+          "line": 23,
+          "end_line": 23,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S3776",
+          "message": "a function with cognitive complexity above 15",
+          "source": "linter",
+          "line": 26,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:C901",
+          "message": "`price_for` is too complex (12 > 10)",
+          "source": "linter",
+          "line": 26,
+          "end_line": 26,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S112",
+          "message": "`raise Exception(...)` or `raise BaseException(...)`",
+          "source": "linter",
+          "line": 28,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:TRY002",
+          "message": "Create your own exception",
+          "source": "linter",
+          "line": 28,
+          "end_line": 28,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:SIM114",
+          "message": "Combine `if` branches using logical `or` operator",
+          "source": "linter",
+          "line": 34,
+          "end_line": 37,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:SIM102",
+          "message": "Use a single `if` statement instead of nested `if` statements",
+          "source": "linter",
+          "line": 40,
+          "end_line": 41,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S1481",
+          "message": "a local variable never read: assigned, unpacked, a loop or comprehension variable, or an `except ... as` name",
+          "source": "linter",
+          "line": 59,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:BLE001",
+          "message": "Do not catch blind exception: `Exception`",
+          "source": "linter",
+          "line": 59,
+          "end_line": 59,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:F841",
+          "message": "Local variable `e` is assigned to but never used",
+          "source": "linter",
+          "line": 59,
+          "end_line": 59,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S112",
+          "message": "`raise Exception(...)` or `raise BaseException(...)`",
+          "source": "linter",
+          "line": 60,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:B904",
+          "message": "Within an `except` clause, raise exceptions with `raise ... from err` or `raise ... from None` to distinguish them from errors in exception handling",
+          "source": "linter",
+          "line": 60,
+          "end_line": 60,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:TRY002",
+          "message": "Create your own exception",
+          "source": "linter",
+          "line": 60,
+          "end_line": 60,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:SIM102",
+          "message": "Use a single `if` statement instead of nested `if` statements",
+          "source": "linter",
+          "line": 66,
+          "end_line": 67,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:SIM118",
+          "message": "Use `key in dict` instead of `key in dict.keys()`",
+          "source": "linter",
+          "line": 75,
+          "end_line": 75,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S3358",
+          "message": "a conditional expression nested inside another; use an if statement",
+          "source": "linter",
+          "line": 85,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        }
+      ],
+      "remaining_issues": [],
+      "attempts": 1,
+      "rounds": [
+        0
+      ],
+      "rejections": [],
+      "signature_changes": [
+        "Event.__init__(self, id, name, venue, day, capacity, price) -> Event.__init__(self, event_id, name, venue, day, capacity, price)",
+        "Event.isWeekend renamed to Event.is_weekend",
+        "the attribute Event.basePrice renamed to Event.base_price"
+      ],
+      "caller_updates": [
+        "tests/test_tickets.py"
+      ],
+      "usage": {
+        "calls": 3,
+        "prompt_tokens": 7061,
+        "output_tokens": 26988,
+        "seconds": 175.31082309992053,
+        "cached_calls": 0
+      },
+      "note": ""
+    },
+    {
+      "path": "tickets/orders.py",
+      "language": "python",
+      "status": "fixed",
+      "model_issues": [
+        {
+          "rule_id": "python:S112",
+          "message": "\"Exception\" and \"BaseException\" should not be raised",
+          "source": "model",
+          "line": 18,
+          "end_line": 22,
+          "symbol": "BoxOffice.event",
+          "confidence": 0.809
+        },
+        {
+          "rule_id": "python:S1481",
+          "message": "Unused local variables should be removed",
+          "source": "model",
+          "line": 30,
+          "end_line": 41,
+          "symbol": "BoxOffice.available_seats",
+          "confidence": 0.476
+        },
+        {
+          "rule_id": "python:S1763",
+          "message": "All code should be reachable",
+          "source": "model",
+          "line": 30,
+          "end_line": 41,
+          "symbol": "BoxOffice.available_seats",
+          "confidence": 0.51
+        },
+        {
+          "rule_id": "python:S1172",
+          "message": "Unused function parameters should be removed",
+          "source": "model",
+          "line": 43,
+          "end_line": 62,
+          "symbol": "BoxOffice.buy",
+          "confidence": 0.865
+        },
+        {
+          "rule_id": "python:S112",
+          "message": "\"Exception\" and \"BaseException\" should not be raised",
+          "source": "model",
+          "line": 64,
+          "end_line": 74,
+          "symbol": "BoxOffice.refund",
+          "confidence": 0.719
+        },
+        {
+          "rule_id": "python:S117",
+          "message": "Local variable and function parameter names should comply with a naming convention",
+          "source": "model",
+          "line": 76,
+          "end_line": 96,
+          "symbol": "BoxOffice.summary",
+          "confidence": 0.515
+        }
+      ],
+      "llm_issues": [
+        {
+          "rule_id": "python:S6974",
+          "message": "Iterate directly over 'ROWS' instead of using 'range(len(...))'.",
+          "source": "llm",
+          "line": 34,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S1066",
+          "message": "Merge this 'if' statement with the enclosing one.",
+          "source": "llm",
+          "line": 38,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S112",
+          "message": "Raise a specific exception instead of the generic 'Exception'.",
+          "source": "llm",
+          "line": 56,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S1172",
+          "message": "Remove the unused function parameter 'reason'.",
+          "source": "llm",
+          "line": 63,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S2115",
+          "message": "Use identity comparison 'is None' instead of equality operator '== None'.",
+          "source": "llm",
+          "line": 65,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S125",
+          "message": "Remove this commented-out code.",
+          "source": "llm",
+          "line": 84,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        }
+      ],
+      "linter_issues": [
+        {
+          "rule_id": "python:S112",
+          "message": "`raise Exception(...)` or `raise BaseException(...)`",
+          "source": "linter",
+          "line": 21,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:TRY002",
+          "message": "Create your own exception",
+          "source": "linter",
+          "line": 21,
+          "end_line": 21,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:SIM102",
+          "message": "Use a single `if` statement instead of nested `if` statements",
+          "source": "linter",
+          "line": 38,
+          "end_line": 39,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S112",
+          "message": "`raise Exception(...)` or `raise BaseException(...)`",
+          "source": "linter",
+          "line": 57,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:TRY002",
+          "message": "Create your own exception",
+          "source": "linter",
+          "line": 57,
+          "end_line": 57,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S1172",
+          "message": "a function or method parameter (including *args/**kwargs) never used in the body; not self, not in special or overriding methods, callbacks or test functions",
+          "source": "linter",
+          "line": 64,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:ARG002",
+          "message": "Unused method argument: `reason`",
+          "source": "linter",
+          "line": 64,
+          "end_line": 64,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:E711",
+          "message": "Comparison to `None` should be `cond is None`",
+          "source": "linter",
+          "line": 66,
+          "end_line": 66,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S112",
+          "message": "`raise Exception(...)` or `raise BaseException(...)`",
+          "source": "linter",
+          "line": 67,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:TRY002",
+          "message": "Create your own exception",
+          "source": "linter",
+          "line": 67,
+          "end_line": 67,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:ERA001",
+          "message": "Found commented-out code",
+          "source": "linter",
+          "line": 89,
+          "end_line": 89,
+          "symbol": "",
+          "confidence": null
+        }
+      ],
+      "remaining_issues": [],
+      "attempts": 1,
+      "rounds": [
+        0
+      ],
+      "rejections": [],
+      "signature_changes": [
+        "BoxOffice.refund(self, ticket_id, reason) -> BoxOffice.refund(self, ticket_id)"
+      ],
+      "caller_updates": [],
+      "usage": {
+        "calls": 3,
+        "prompt_tokens": 7462,
+        "output_tokens": 17587,
+        "seconds": 115.99319629999809,
+        "cached_calls": 0
+      },
+      "note": ""
+    },
+    {
+      "path": "tickets/reports.py",
+      "language": "python",
+      "status": "fixed",
+      "model_issues": [
+        {
+          "rule_id": "python:S1763",
+          "message": "All code should be reachable",
+          "source": "model",
+          "line": 61,
+          "end_line": 68,
+          "symbol": "text_report",
+          "confidence": 0.771
+        }
+      ],
+      "llm_issues": [
+        {
+          "rule_id": "python:S5443",
+          "message": "Using '/tmp' or other shared temporary directories is security-sensitive.",
+          "source": "llm",
+          "line": 7,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S5727",
+          "message": "Comparison to None should use 'is' rather than '=='.",
+          "source": "llm",
+          "line": 19,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S2095",
+          "message": "Use a 'with' statement when opening files to ensure resources are properly closed.",
+          "source": "llm",
+          "line": 22,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S2076",
+          "message": "Executing OS commands constructed from string concatenation is vulnerable to command injection.",
+          "source": "llm",
+          "line": 54,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S1643",
+          "message": "Strings should not be concatenated using '+' in a loop; consider using 'str.join'.",
+          "source": "llm",
+          "line": 59,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        }
+      ],
+      "linter_issues": [
+        {
+          "rule_id": "ruff:S108",
+          "message": "Probable insecure usage of temporary file or directory: \"/tmp/ticket-reports\"",
+          "source": "linter",
+          "line": 7,
+          "end_line": 7,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:E711",
+          "message": "Comparison to `None` should be `cond is None`",
+          "source": "linter",
+          "line": 19,
+          "end_line": 19,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:SIM115",
+          "message": "Use a context manager for opening files",
+          "source": "linter",
+          "line": 22,
+          "end_line": 22,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:S605",
+          "message": "Starting a process with a shell, possible injection detected",
+          "source": "linter",
+          "line": 58,
+          "end_line": 58,
+          "symbol": "",
+          "confidence": null
+        }
+      ],
+      "remaining_issues": [],
+      "attempts": 1,
+      "rounds": [
+        0
+      ],
+      "rejections": [],
+      "signature_changes": [],
+      "caller_updates": [],
+      "usage": {
+        "calls": 2,
+        "prompt_tokens": 2739,
+        "output_tokens": 12991,
+        "seconds": 96.65290370001458,
+        "cached_calls": 0
+      },
+      "note": ""
+    },
+    {
+      "path": "tickets/storage.py",
+      "language": "python",
+      "status": "fixed",
+      "model_issues": [],
+      "llm_issues": [
+        {
+          "rule_id": "python:S2068",
+          "message": "Hard-coded credentials and tokens should not be stored in source code.",
+          "source": "llm",
+          "line": 7,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S2077",
+          "message": "Use parameterized queries instead of formatting SQL queries with f-strings.",
+          "source": "llm",
+          "line": 26,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S2077",
+          "message": "Use parameterized queries instead of string concatenation to format SQL queries.",
+          "source": "llm",
+          "line": 34,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S5727",
+          "message": "Comparison to 'None' should be performed using 'is' instead of '=='.",
+          "source": "llm",
+          "line": 35,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S2077",
+          "message": "Use parameterized queries instead of string concatenation to format SQL queries.",
+          "source": "llm",
+          "line": 44,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S2077",
+          "message": "Use parameterized queries instead of '%' formatting in SQL queries.",
+          "source": "llm",
+          "line": 49,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S2077",
+          "message": "Use parameterized queries instead of f-strings to format SQL queries.",
+          "source": "llm",
+          "line": 59,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S2077",
+          "message": "Use parameterized queries instead of f-strings to format SQL queries.",
+          "source": "llm",
+          "line": 62,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S2077",
+          "message": "Use parameterized queries instead of '%' formatting in SQL queries.",
+          "source": "llm",
+          "line": 66,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S2612",
+          "message": "Setting loose file permissions (0o666) is security-sensitive.",
+          "source": "llm",
+          "line": 75,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "python:S5720",
+          "message": "Deserializing untrusted data with pickle is security-sensitive.",
+          "source": "llm",
+          "line": 79,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        }
+      ],
+      "linter_issues": [
+        {
+          "rule_id": "ruff:S105",
+          "message": "Possible hardcoded password assigned to: \"ADMIN_TOKEN\"",
+          "source": "linter",
+          "line": 7,
+          "end_line": 7,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:S608",
+          "message": "Possible SQL injection vector through string-based query construction",
+          "source": "linter",
+          "line": 29,
+          "end_line": 30,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:S608",
+          "message": "Possible SQL injection vector through string-based query construction",
+          "source": "linter",
+          "line": 36,
+          "end_line": 36,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:E711",
+          "message": "Comparison to `None` should be `cond is None`",
+          "source": "linter",
+          "line": 37,
+          "end_line": 37,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:S608",
+          "message": "Possible SQL injection vector through string-based query construction",
+          "source": "linter",
+          "line": 52,
+          "end_line": 53,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:S608",
+          "message": "Possible SQL injection vector through string-based query construction",
+          "source": "linter",
+          "line": 59,
+          "end_line": 59,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:S608",
+          "message": "Possible SQL injection vector through string-based query construction",
+          "source": "linter",
+          "line": 65,
+          "end_line": 65,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:S608",
+          "message": "Possible SQL injection vector through string-based query construction",
+          "source": "linter",
+          "line": 69,
+          "end_line": 69,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:S103",
+          "message": "`os.chmod` setting a permissive mask `0o666` on file or directory",
+          "source": "linter",
+          "line": 79,
+          "end_line": 79,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "ruff:S301",
+          "message": "`pickle` and modules that wrap it can be unsafe when used to deserialize untrusted data, possible security issue",
+          "source": "linter",
+          "line": 83,
+          "end_line": 83,
+          "symbol": "",
+          "confidence": null
+        }
+      ],
+      "remaining_issues": [],
+      "attempts": 1,
+      "rounds": [
+        0
+      ],
+      "rejections": [],
+      "signature_changes": [],
+      "caller_updates": [],
+      "usage": {
+        "calls": 2,
+        "prompt_tokens": 4222,
+        "output_tokens": 14346,
+        "seconds": 96.59246239997447,
+        "cached_calls": 0
+      },
+      "note": ""
+    },
+    {
+      "path": "web/auth.js",
+      "language": "javascript",
+      "status": "fixed",
+      "model_issues": [],
+      "llm_issues": [
+        {
+          "rule_id": "sonarjs:S6437",
+          "message": "Hard-coded credentials or secrets should not be used.",
+          "source": "llm",
+          "line": 5,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "sonarjs:S5804",
+          "message": "Comparing cryptographic signatures with standard equality operators is vulnerable to timing attacks; use 'crypto.timingSafeEqual' instead.",
+          "source": "llm",
+          "line": 34,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "sonarjs:S2245",
+          "message": "Using pseudorandom number generator 'Math.random' for security-sensitive tokens is not safe.",
+          "source": "llm",
+          "line": 38,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "sonarjs:S4790",
+          "message": "Weak cryptographic hashing algorithm 'sha1' should not be used.",
+          "source": "llm",
+          "line": 42,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:no-param-reassign",
+          "message": "Assignment to function parameter 'now'.",
+          "source": "llm",
+          "line": 50,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        }
+      ],
+      "linter_issues": [
+        {
+          "rule_id": "eslint:unicorn/prefer-node-protocol",
+          "message": "Prefer `node:crypto` over `crypto`.",
+          "source": "linter",
+          "line": 3,
+          "end_line": 3,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:unicorn/prefer-string-replace-all",
+          "message": "Prefer `String#replaceAll()` over `String#replace()`.",
+          "source": "linter",
+          "line": 8,
+          "end_line": 8,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:sonarjs/hardcoded-secret-signatures",
+          "message": "Revoke and change this password, as it is compromised.",
+          "source": "linter",
+          "line": 14,
+          "end_line": 15,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:unicorn/prefer-string-replace-all",
+          "message": "Prefer `String#replaceAll()` over `String#replace()`.",
+          "source": "linter",
+          "line": 18,
+          "end_line": 18,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:unicorn/prefer-string-replace-all",
+          "message": "Prefer `String#replaceAll()` over `String#replace()`.",
+          "source": "linter",
+          "line": 19,
+          "end_line": 19,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:unicorn/prefer-string-replace-all",
+          "message": "Prefer `String#replaceAll()` over `String#replace()`.",
+          "source": "linter",
+          "line": 20,
+          "end_line": 20,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:eqeqeq",
+          "message": "Expected '!==' and instead saw '!='.",
+          "source": "linter",
+          "line": 26,
+          "end_line": 26,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:unicorn/prefer-string-replace-all",
+          "message": "Prefer `String#replaceAll()` over `String#replace()`.",
+          "source": "linter",
+          "line": 27,
+          "end_line": 27,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:eqeqeq",
+          "message": "Expected '!==' and instead saw '!='.",
+          "source": "linter",
+          "line": 32,
+          "end_line": 32,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:eqeqeq",
+          "message": "Expected '===' and instead saw '=='.",
+          "source": "linter",
+          "line": 34,
+          "end_line": 34,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:sonarjs/pseudo-random",
+          "message": "Make sure that using this pseudorandom number generator is safe here.",
+          "source": "linter",
+          "line": 38,
+          "end_line": 38,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:sonarjs/hashing",
+          "message": "Make sure this weak hash algorithm is not used in a sensitive context here.",
+          "source": "linter",
+          "line": 42,
+          "end_line": 42,
+          "symbol": "",
+          "confidence": null
+        }
+      ],
+      "remaining_issues": [],
+      "attempts": 1,
+      "rounds": [
+        0
+      ],
+      "rejections": [],
+      "signature_changes": [],
+      "caller_updates": [],
+      "usage": {
+        "calls": 2,
+        "prompt_tokens": 2667,
+        "output_tokens": 26844,
+        "seconds": 192.9935764002148,
+        "cached_calls": 0
+      },
+      "note": ""
+    },
+    {
+      "path": "web/dates.js",
+      "language": "javascript",
+      "status": "fixed",
+      "model_issues": [],
+      "llm_issues": [],
+      "linter_issues": [
+        {
+          "rule_id": "eslint:no-var",
+          "message": "Unexpected var, use let or const instead.",
+          "source": "linter",
+          "line": 15,
+          "end_line": 15,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:eqeqeq",
+          "message": "Expected '===' and instead saw '=='.",
+          "source": "linter",
+          "line": 17,
+          "end_line": 17,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:eqeqeq",
+          "message": "Expected '===' and instead saw '=='.",
+          "source": "linter",
+          "line": 18,
+          "end_line": 18,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:unicorn/no-this-assignment",
+          "message": "Do not assign `this` to `context`.",
+          "source": "linter",
+          "line": 27,
+          "end_line": 27,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:eqeqeq",
+          "message": "Expected '===' and instead saw '=='.",
+          "source": "linter",
+          "line": 38,
+          "end_line": 38,
+          "symbol": "",
+          "confidence": null
+        }
+      ],
+      "remaining_issues": [],
+      "attempts": 1,
+      "rounds": [
+        0
+      ],
+      "rejections": [],
+      "signature_changes": [],
+      "caller_updates": [],
+      "usage": {
+        "calls": 2,
+        "prompt_tokens": 1918,
+        "output_tokens": 4936,
+        "seconds": 36.42035020003095,
+        "cached_calls": 0
+      },
+      "note": ""
+    },
+    {
+      "path": "web/pricing.js",
+      "language": "javascript",
+      "status": "fixed",
+      "model_issues": [],
+      "llm_issues": [
+        {
+          "rule_id": "eslint:eqeqeq",
+          "message": "Expected '===' and instead saw '=='.",
+          "source": "llm",
+          "line": 37,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:no-throw-literal",
+          "message": "Expected an Error object to be thrown.",
+          "source": "llm",
+          "line": 42,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:no-nested-ternary",
+          "message": "Do not nest ternary expressions.",
+          "source": "llm",
+          "line": 52,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:eqeqeq",
+          "message": "Expected '===' and instead saw '=='.",
+          "source": "llm",
+          "line": 52,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        }
+      ],
+      "linter_issues": [
+        {
+          "rule_id": "eslint:sonarjs/no-redundant-assignments",
+          "message": "Review this redundant assignment: \"discount\" already holds the assigned value along all execution paths.",
+          "source": "linter",
+          "line": 23,
+          "end_line": 23,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:unicorn/prefer-math-min-max",
+          "message": "Prefer `Math.min()` to simplify ternary expressions.",
+          "source": "linter",
+          "line": 25,
+          "end_line": 25,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:unicorn/prefer-array-some",
+          "message": "Prefer `.some(\u2026)` over non-zero length check from `.filter(\u2026)`.",
+          "source": "linter",
+          "line": 33,
+          "end_line": 33,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:eqeqeq",
+          "message": "Expected '===' and instead saw '=='.",
+          "source": "linter",
+          "line": 39,
+          "end_line": 39,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:sonarjs/no-redundant-boolean",
+          "message": "Refactor the code to avoid using this boolean literal.",
+          "source": "linter",
+          "line": 39,
+          "end_line": 39,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:no-throw-literal",
+          "message": "Expected an error object to be thrown.",
+          "source": "linter",
+          "line": 44,
+          "end_line": 44,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:unicorn/no-typeof-undefined",
+          "message": "Compare with `undefined` directly instead of using `typeof`.",
+          "source": "linter",
+          "line": 52,
+          "end_line": 52,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:eqeqeq",
+          "message": "Expected '===' and instead saw '=='.",
+          "source": "linter",
+          "line": 54,
+          "end_line": 54,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:no-nested-ternary",
+          "message": "Do not nest ternary expressions.",
+          "source": "linter",
+          "line": 54,
+          "end_line": 54,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:sonarjs/no-nested-conditional",
+          "message": "Extract this nested ternary operation into an independent statement.",
+          "source": "linter",
+          "line": 54,
+          "end_line": 54,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:prefer-object-spread",
+          "message": "Use an object spread instead of `Object.assign` eg: `{ ...foo }`.",
+          "source": "linter",
+          "line": 58,
+          "end_line": 58,
+          "symbol": "",
+          "confidence": null
+        }
+      ],
+      "remaining_issues": [],
+      "attempts": 1,
+      "rounds": [
+        0
+      ],
+      "rejections": [],
+      "signature_changes": [],
+      "caller_updates": [],
+      "usage": {
+        "calls": 2,
+        "prompt_tokens": 2904,
+        "output_tokens": 14728,
+        "seconds": 109.32949709985405,
+        "cached_calls": 0
+      },
+      "note": ""
+    },
+    {
+      "path": "web/seatmap.js",
+      "language": "javascript",
+      "status": "fixed",
+      "model_issues": [],
+      "llm_issues": [
+        {
+          "rule_id": "eslint:no-array-constructor",
+          "message": "The array literal notation '[]' is preferable.",
+          "source": "llm",
+          "line": 7,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:no-var",
+          "message": "Unexpected var, use let or const instead.",
+          "source": "llm",
+          "line": 31,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "sonarjs:S3046",
+          "message": "The 'delete' operator should not be used on arrays as it leaves empty slots.",
+          "source": "llm",
+          "line": 41,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:no-prototype-builtins",
+          "message": "Do not access Object.prototype method 'hasOwnProperty' from target object.",
+          "source": "llm",
+          "line": 83,
+          "end_line": null,
+          "symbol": "",
+          "confidence": null
+        }
+      ],
+      "linter_issues": [
+        {
+          "rule_id": "eslint:unicorn/prefer-code-point",
+          "message": "Prefer `String.fromCodePoint()` over `String.fromCharCode()`.",
+          "source": "linter",
+          "line": 11,
+          "end_line": 11,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:eqeqeq",
+          "message": "Expected '===' and instead saw '=='.",
+          "source": "linter",
+          "line": 15,
+          "end_line": 15,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:unicorn/prefer-includes",
+          "message": "Use `.includes()`, rather than `.indexOf()`, when checking for existence.",
+          "source": "linter",
+          "line": 15,
+          "end_line": 15,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:no-var",
+          "message": "Unexpected var, use let or const instead.",
+          "source": "linter",
+          "line": 19,
+          "end_line": 19,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:unicorn/no-this-assignment",
+          "message": "Do not assign `this` to `self`.",
+          "source": "linter",
+          "line": 19,
+          "end_line": 19,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:@typescript-eslint/prefer-for-of",
+          "message": "Expected a `for-of` loop instead of a `for` loop with this simple iteration.",
+          "source": "linter",
+          "line": 32,
+          "end_line": 34,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:no-var",
+          "message": "Unexpected var, use let or const instead.",
+          "source": "linter",
+          "line": 32,
+          "end_line": 32,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:sonarjs/no-array-delete",
+          "message": "Remove this use of \"delete\".",
+          "source": "linter",
+          "line": 41,
+          "end_line": 41,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:sonarjs/cognitive-complexity",
+          "message": "Refactor this function to reduce its Cognitive Complexity from 22 to the 15 allowed.",
+          "source": "linter",
+          "line": 62,
+          "end_line": 62,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:eqeqeq",
+          "message": "Expected '===' and instead saw '=='.",
+          "source": "linter",
+          "line": 75,
+          "end_line": 75,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:eqeqeq",
+          "message": "Expected '!==' and instead saw '!='.",
+          "source": "linter",
+          "line": 80,
+          "end_line": 80,
+          "symbol": "",
+          "confidence": null
+        },
+        {
+          "rule_id": "eslint:no-prototype-builtins",
+          "message": "Do not access Object.prototype method 'hasOwnProperty' from target object.",
+          "source": "linter",
+          "line": 92,
+          "end_line": 92,
+          "symbol": "",
+          "confidence": null
+        }
+      ],
+      "remaining_issues": [],
+      "attempts": 2,
+      "rounds": [
+        1,
+        0
+      ],
+      "rejections": [],
+      "signature_changes": [],
+      "caller_updates": [],
+      "usage": {
+        "calls": 3,
+        "prompt_tokens": 4880,
+        "output_tokens": 12526,
+        "seconds": 89.43355360021815,
+        "cached_calls": 0
+      },
+      "note": ""
+    }
+  ]
+}
